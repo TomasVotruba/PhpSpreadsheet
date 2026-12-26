@@ -2484,9 +2484,8 @@ class Calculation extends CalculationLocale
         }
         /** @var array<string, array<int, mixed>|false|string> */
         $output = $stack->pop();
-        $output = $output['value'];
 
-        return $output;
+        return $output['value'];
     }
 
     private function validateBinaryOperand(mixed &$operand, Stack &$stack): bool

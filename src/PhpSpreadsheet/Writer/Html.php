@@ -2043,9 +2043,8 @@ class Html extends BaseWriter
         foreach ($values as $property => $value) {
             $pairs[] = $property . ':' . $value;
         }
-        $string = implode('; ', $pairs);
 
-        return $string;
+        return implode('; ', $pairs);
     }
 
     /**

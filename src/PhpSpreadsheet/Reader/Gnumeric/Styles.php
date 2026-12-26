@@ -163,9 +163,8 @@ class Styles
         if ($rotation >= 270 && $rotation <= 360) {
             $rotation -= 360;
         }
-        $rotation = (abs($rotation) > 90) ? 0 : $rotation;
 
-        return $rotation;
+        return (abs($rotation) > 90) ? 0 : $rotation;
     }
 
     /** @param array<array<mixed>|string> $styleArray */
@@ -241,9 +240,8 @@ class Styles
         $endColumn = Coordinate::stringFromColumnIndex($endColumn + 1);
 
         $endRow = 1 + (($styleAttributes['endRow'] > $maxRow) ? $maxRow : (int) $styleAttributes['endRow']);
-        $cellRange = $startColumn . $startRow . ':' . $endColumn . $endRow;
 
-        return $cellRange;
+        return $startColumn . $startRow . ':' . $endColumn . $endRow;
     }
 
     /**
