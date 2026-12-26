@@ -865,10 +865,10 @@ class Calculation extends CalculationLocale
             $resize = 1;
         }
 
-        if ($resize == 2) {
+        if ($resize === 2) {
             //    Given two matrices of (potentially) unequal size, convert the smaller in each dimension to match the larger
             self::resizeMatricesExtend($operand1, $operand2, $matrix1Rows, $matrix1Columns, $matrix2Rows, $matrix2Columns);
-        } elseif ($resize == 1) {
+        } elseif ($resize === 1) {
             //    Given two matrices of (potentially) unequal size, convert the larger in each dimension to match the smaller
             /** @var mixed[][] $operand1 */
             /** @var mixed[][] $operand2 */
@@ -1006,7 +1006,7 @@ class Calculation extends CalculationLocale
     {
         if ($this->debugLog->getWriteDebugLog()) {
             $testArray = Functions::flattenArray($value);
-            if (count($testArray) == 1) {
+            if (count($testArray) === 1) {
                 $value = array_pop($testArray);
             }
 
@@ -1045,7 +1045,7 @@ class Calculation extends CalculationLocale
     {
         if ($this->debugLog->getWriteDebugLog()) {
             $testArray = Functions::flattenArray($value);
-            if (count($testArray) == 1) {
+            if (count($testArray) === 1) {
                 $value = array_pop($testArray);
             }
 
@@ -1666,7 +1666,7 @@ class Calculation extends CalculationLocale
                 return $this->raiseFormulaError('Formula Error: An unexpected error occurred');
             }
             //    Test for end of formula string
-            if ($index == strlen($formula)) {
+            if ($index === strlen($formula)) {
                 //    Did we end with an operator?.
                 //    Only valid for the % unary operator
                 if ((isset(self::CALCULATION_OPERATORS[$opCharacter])) && ($opCharacter != '%')) {
@@ -1966,9 +1966,9 @@ class Calculation extends CalculationLocale
                             if ($operand1Data['reference'] === null && $cell !== null) {
                                 if (is_array($operand1Data['value'])) {
                                     $operand1Data['reference'] = $cell->getCoordinate();
-                                } elseif ((trim($operand1Data['value']) != '') && (is_numeric($operand1Data['value']))) {
+                                } elseif ((trim($operand1Data['value']) !== '') && (is_numeric($operand1Data['value']))) {
                                     $operand1Data['reference'] = $cell->getColumn() . $operand1Data['value'];
-                                } elseif (trim($operand1Data['value']) == '') {
+                                } elseif (trim($operand1Data['value']) === '') {
                                     $operand1Data['reference'] = $cell->getCoordinate();
                                 } else {
                                     $operand1Data['reference'] = $operand1Data['value'] . $cell->getRow();
@@ -1978,9 +1978,9 @@ class Calculation extends CalculationLocale
                             if ($operand2Data['reference'] === null && $cell !== null) {
                                 if (is_array($operand2Data['value'])) {
                                     $operand2Data['reference'] = $cell->getCoordinate();
-                                } elseif ((trim($operand2Data['value']) != '') && (is_numeric($operand2Data['value']))) {
+                                } elseif ((trim($operand2Data['value']) !== '') && (is_numeric($operand2Data['value']))) {
                                     $operand2Data['reference'] = $cell->getColumn() . $operand2Data['value'];
-                                } elseif (trim($operand2Data['value']) == '') {
+                                } elseif (trim($operand2Data['value']) === '') {
                                     $operand2Data['reference'] = $cell->getCoordinate();
                                 } else {
                                     $operand2Data['reference'] = $operand2Data['value'] . $cell->getRow();
@@ -2479,7 +2479,7 @@ class Calculation extends CalculationLocale
             }
         }
         // when we're out of tokens, the stack should have a single element, the final result
-        if ($stack->count() != 1) {
+        if ($stack->count() !== 1) {
             return $this->raiseFormulaError('internal error');
         }
         /** @var array<string, array<int, mixed>|false|string> */
@@ -2492,7 +2492,7 @@ class Calculation extends CalculationLocale
     private function validateBinaryOperand(mixed &$operand, Stack &$stack): bool
     {
         if (is_array($operand)) {
-            if ((count($operand, COUNT_RECURSIVE) - count($operand)) == 1) {
+            if ((count($operand, COUNT_RECURSIVE) - count($operand)) === 1) {
                 do {
                     $operand = array_pop($operand);
                 } while (is_array($operand));
