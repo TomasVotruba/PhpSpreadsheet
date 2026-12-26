@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xls;
 use PhpOffice\PhpSpreadsheet\Reader\Xls;
 use PHPUnit\Framework\TestCase;
 
-class WholeRowAndColumnTest extends TestCase
+final class WholeRowAndColumnTest extends TestCase
 {
     /**
      * Test that selection uses PhpSpreadsheet limits, not Xls limits.

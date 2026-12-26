@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class OddTest extends AllSetupTeardown
+final class OddTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerODD')]
     public function testODD(int|string $expectedResult, float|int|string $value): void

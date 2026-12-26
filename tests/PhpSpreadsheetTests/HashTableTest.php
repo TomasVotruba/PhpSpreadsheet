@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Comment; // need Comparable object
 use PhpOffice\PhpSpreadsheet\HashTable;
 use PHPUnit\Framework\TestCase;
 
-class HashTableTest extends TestCase
+final class HashTableTest extends TestCase
 {
     /** @return array{Comment, Comment} */
     public static function createArray(): array

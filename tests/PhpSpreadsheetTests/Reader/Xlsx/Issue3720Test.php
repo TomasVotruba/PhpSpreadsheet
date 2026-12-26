@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\Style\Protection;
 use PhpOffice\PhpSpreadsheet\Worksheet\Drawing;
 
-class Issue3720Test extends \PHPUnit\Framework\TestCase
+final class Issue3720Test extends \PHPUnit\Framework\TestCase
 {
     private static string $testbook = 'tests/data/Reader/XLSX/issue.3720.xlsx';
 

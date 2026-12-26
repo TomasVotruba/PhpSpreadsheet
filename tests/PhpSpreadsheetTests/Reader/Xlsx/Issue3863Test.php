@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\Cell\DataValidator;
 use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 
-class Issue3863Test extends \PHPUnit\Framework\TestCase
+final class Issue3863Test extends \PHPUnit\Framework\TestCase
 {
     private static string $testbook = 'tests/data/Reader/XLSX/issue.3863.xlsx';
 

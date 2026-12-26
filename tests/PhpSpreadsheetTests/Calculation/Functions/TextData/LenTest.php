@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\TextData;
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class LenTest extends AllSetupTeardown
+final class LenTest extends AllSetupTeardown
 {
     #[DataProvider('providerLEN')]
     public function testLEN(mixed $expectedResult, mixed $str = 'omitted'): void

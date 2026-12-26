@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class Issue4049Test extends AbstractFunctional
+final class Issue4049Test extends AbstractFunctional
 {
     public function testColorScale(): void
     {

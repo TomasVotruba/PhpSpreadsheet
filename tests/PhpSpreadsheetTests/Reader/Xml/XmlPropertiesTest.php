@@ -8,7 +8,7 @@ use DateTimeImmutable;
 use PhpOffice\PhpSpreadsheet\Reader\Xml;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class XmlPropertiesTest extends AbstractFunctional
+final class XmlPropertiesTest extends AbstractFunctional
 {
     private string $filename = 'tests/data/Reader/Xml/hyperlinkbase.xml';
 

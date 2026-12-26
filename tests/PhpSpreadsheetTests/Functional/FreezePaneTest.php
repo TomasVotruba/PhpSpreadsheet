@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Pane;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 
-class FreezePaneTest extends AbstractFunctional
+final class FreezePaneTest extends AbstractFunctional
 {
     public static function providerFormats(): array
     {

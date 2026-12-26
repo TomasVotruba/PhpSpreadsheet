@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Ods as OdsReader;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class Leading0Test extends AbstractFunctional
+final class Leading0Test extends AbstractFunctional
 {
     public function testReadAlignmentStyles(): void
     {

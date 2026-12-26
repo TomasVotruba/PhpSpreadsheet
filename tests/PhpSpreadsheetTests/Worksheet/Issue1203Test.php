@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Worksheet;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class Issue1203Test extends TestCase
+final class Issue1203Test extends TestCase
 {
     public static function testCopyFormula(): void
     {

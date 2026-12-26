@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheet\Shared\OLE\PPS\Root;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class PPSTest extends TestCase
+final class PPSTest extends TestCase
 {
     public function testSiblingTreeUsesCfbNameOrderAndRedBlackColors(): void
     {

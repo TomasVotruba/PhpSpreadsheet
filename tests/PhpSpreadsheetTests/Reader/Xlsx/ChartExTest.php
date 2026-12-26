@@ -7,7 +7,7 @@ use PhpOffice\PhpSpreadsheet\Chart\BoxWhiskerSeries;
 use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 use PHPUnit\Framework\TestCase;
 
-class ChartExTest extends TestCase
+final class ChartExTest extends TestCase
 {
     private const FILENAME = 'tests/data/Reader/XLSX/ChartExBoxWhisker.xlsx';
 

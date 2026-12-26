@@ -14,7 +14,7 @@ use PHPUnit\Framework\TestCase;
  * Same as CsvNumberFormatLocaleTest, except that
  * instance properties are used rather than static/locale.
  */
-class CsvNumberFormatInstanceTest extends TestCase
+final class CsvNumberFormatInstanceTest extends TestCase
 {
     protected string $filename = 'tests/data/Reader/CSV/NumberFormatTest.de.csv';
 

@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 use PhpOffice\PhpSpreadsheet\Calculation\MathTrig;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class MInverseTest extends AllSetupTeardown
+final class MInverseTest extends AllSetupTeardown
 {
     /** @param mixed[] $args */
     #[DataProvider('providerMINVERSE')]

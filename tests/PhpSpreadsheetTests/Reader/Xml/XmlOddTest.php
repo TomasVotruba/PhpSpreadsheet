@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xml;
 use PhpOffice\PhpSpreadsheet\Shared\File;
 use PHPUnit\Framework\TestCase;
 
-class XmlOddTest extends TestCase
+final class XmlOddTest extends TestCase
 {
     private string $filename = '';
 

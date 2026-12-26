@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class HourTest extends TestCase
+final class HourTest extends TestCase
 {
     #[DataProvider('providerHOUR')]
     public function testDirectCallToHOUR(mixed $expectedResult, mixed ...$args): void

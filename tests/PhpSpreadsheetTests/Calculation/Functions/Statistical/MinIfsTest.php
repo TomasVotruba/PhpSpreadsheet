@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
-class MinIfsTest extends AllSetupTeardown
+final class MinIfsTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerMINIFS')]
     public function testMINIFS(mixed $expectedResult, mixed ...$args): void

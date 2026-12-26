@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Financial;
 
-class CumIpmtTest extends AllSetupTeardown
+final class CumIpmtTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerCUMIPMT')]
     public function testCUMIPMT(mixed $expectedResult, mixed ...$args): void

@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Shared\StringHelper;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class FormattedNumberSlashTest extends TestCase
+final class FormattedNumberSlashTest extends TestCase
 {
     protected function tearDown(): void
     {

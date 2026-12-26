@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class WeekDayTest extends TestCase
+final class WeekDayTest extends TestCase
 {
     private int $excelCalendar;
 

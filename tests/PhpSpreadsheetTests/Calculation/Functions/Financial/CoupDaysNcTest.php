@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Financial;
 
-class CoupDaysNcTest extends AllSetupTeardown
+final class CoupDaysNcTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerCOUPDAYSNC')]
     public function testCOUPDAYSNC(mixed $expectedResult, mixed ...$args): void

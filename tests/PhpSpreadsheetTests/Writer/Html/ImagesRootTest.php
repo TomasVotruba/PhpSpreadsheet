@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Html;
 use PhpOffice\PhpSpreadsheetTests\Functional;
 
-class ImagesRootTest extends Functional\AbstractFunctional
+final class ImagesRootTest extends Functional\AbstractFunctional
 {
     private string $curdir = '';
 

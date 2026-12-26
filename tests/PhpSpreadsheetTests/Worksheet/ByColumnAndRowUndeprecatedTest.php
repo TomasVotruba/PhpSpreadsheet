@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\TestCase;
 
-class ByColumnAndRowUndeprecatedTest extends TestCase
+final class ByColumnAndRowUndeprecatedTest extends TestCase
 {
     private ?Spreadsheet $spreadsheet = null;
 

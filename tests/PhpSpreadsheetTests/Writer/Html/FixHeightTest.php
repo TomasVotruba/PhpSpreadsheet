@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Html as Writer;
 use PHPUnit\Framework\TestCase;
 
-class FixHeightTest extends TestCase
+final class FixHeightTest extends TestCase
 {
     public function testFixHeight(): void
     {

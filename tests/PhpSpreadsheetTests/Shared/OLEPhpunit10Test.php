@@ -13,7 +13,7 @@ use PHPUnit\Framework\TestCase;
  * There were problems running these tests in OLETest with PhpUnit 10.
  * These replacements seem to work.
  */
-class OLEPhpunit10Test extends TestCase
+final class OLEPhpunit10Test extends TestCase
 {
     private static string $errorString;
 

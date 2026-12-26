@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xls\Color\BIFF8;
 use PhpOffice\PhpSpreadsheet\Reader\Xls\Color\BuiltIn;
 use PHPUnit\Framework\TestCase;
 
-class ColorMapTest extends TestCase
+final class ColorMapTest extends TestCase
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('colorMapProvider')]
     public function testColorMap(int $index, string $expectedBiff5, string $expectedBiff8, string $expectedBuiltin): void

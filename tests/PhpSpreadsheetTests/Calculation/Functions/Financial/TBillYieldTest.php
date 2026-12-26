@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Financial;
 
-class TBillYieldTest extends AllSetupTeardown
+final class TBillYieldTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerTBILLYIELD')]
     public function testTBILLYIELD(mixed $expectedResult, mixed ...$args): void

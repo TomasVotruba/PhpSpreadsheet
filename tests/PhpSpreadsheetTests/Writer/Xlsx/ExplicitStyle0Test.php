@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Style\Alignment;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\TestCase;
 
-class ExplicitStyle0Test extends TestCase
+final class ExplicitStyle0Test extends TestCase
 {
     private string $outputFile = '';
 

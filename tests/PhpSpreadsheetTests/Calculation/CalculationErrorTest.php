@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PhpOffice\PhpSpreadsheet\Calculation\Exception as CalcException;
 use PHPUnit\Framework\TestCase;
 
-class CalculationErrorTest extends TestCase
+final class CalculationErrorTest extends TestCase
 {
     public function testCalculationExceptionSuppressed(): void
     {

@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Exception as ReaderException;
 use PhpOffice\PhpSpreadsheet\Reader\Xml;
 use PHPUnit\Framework\TestCase;
 
-class XmlTest extends TestCase
+final class XmlTest extends TestCase
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerInvalidSimpleXML')]
     public function testInvalidSimpleXML(string $filename): void

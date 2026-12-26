@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 use PHPUnit\Framework\TestCase;
 
-class WorksheetInfoNamesTest extends TestCase
+final class WorksheetInfoNamesTest extends TestCase
 {
     public function testListWorksheetInfo(): void
     {

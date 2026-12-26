@@ -8,7 +8,7 @@ use DateTime;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class EpochTest extends AbstractFunctional
+final class EpochTest extends AbstractFunctional
 {
     public static function providerFormats(): array
     {

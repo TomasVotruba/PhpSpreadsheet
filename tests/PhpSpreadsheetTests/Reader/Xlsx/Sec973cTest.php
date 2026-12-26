@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Exception as ReaderException;
 use PhpOffice\PhpSpreadsheet\Reader\Xlsx as XlsxReader;
 use PHPUnit\Framework\TestCase;
 
-class Sec973cTest extends TestCase
+final class Sec973cTest extends TestCase
 {
     public function test937c(): void
     {

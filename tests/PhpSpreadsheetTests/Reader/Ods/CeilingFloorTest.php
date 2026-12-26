@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Ods as OdsReader;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class CeilingFloorTest extends AbstractFunctional
+final class CeilingFloorTest extends AbstractFunctional
 {
     private const INFILE = 'tests/data/Reader/Ods/issue.407.ods';
 

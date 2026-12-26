@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Worksheet\Table;
 use PHPUnit\Framework\TestCase;
 
-class StructuredReferenceSlashTest extends TestCase
+final class StructuredReferenceSlashTest extends TestCase
 {
     protected ?Spreadsheet $spreadSheet;
 

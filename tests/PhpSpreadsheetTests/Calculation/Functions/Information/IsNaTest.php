@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Information\ErrorValue;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class IsNaTest extends TestCase
+final class IsNaTest extends TestCase
 {
     public function testIsNaNoArgument(): void
     {

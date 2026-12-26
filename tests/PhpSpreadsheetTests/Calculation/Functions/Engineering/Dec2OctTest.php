@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Exception as CalculationException;
 use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class Dec2OctTest extends AllSetupTeardown
+final class Dec2OctTest extends AllSetupTeardown
 {
     #[DataProvider('providerDEC2OCT')]
     public function testDirectCallToDEC2OCT(mixed $expectedResult, bool|float|int|string $value, ?int $digits = null): void

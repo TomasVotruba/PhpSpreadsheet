@@ -14,7 +14,7 @@ use PhpOffice\PhpSpreadsheet\Chart\Title;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class ChartMethodTest extends TestCase
+final class ChartMethodTest extends TestCase
 {
     public function testMethodVsConstructor(): void
     {

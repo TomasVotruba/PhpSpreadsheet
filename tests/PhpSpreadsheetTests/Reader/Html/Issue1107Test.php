@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Html as HtmlWriter;
 use PHPUnit\Framework\TestCase;
 
-class Issue1107Test extends TestCase
+final class Issue1107Test extends TestCase
 {
     private string $outfile = '';
 

@@ -18,7 +18,7 @@ use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 use Throwable;
 
-class DateTest extends TestCase
+final class DateTest extends TestCase
 {
     private int $excelCalendar;
 

@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\TextData;
 
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 
-class ConcatTest extends AllSetupTeardown
+final class ConcatTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerCONCAT')]
     public function testCONCAT(mixed $expectedResult, mixed ...$args): void

@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\NamedRange;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class Issue4356Test extends AbstractFunctional
+final class Issue4356Test extends AbstractFunctional
 {
     public function testIssue4356(): void
     {

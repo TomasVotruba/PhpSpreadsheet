@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Html;
 use PHPUnit\Framework\TestCase;
 
-class HideTest extends TestCase
+final class HideTest extends TestCase
 {
     public function testHide(): void
     {

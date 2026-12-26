@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xlsx as XlsxReader;
 use PhpOffice\PhpSpreadsheet\Worksheet\Drawing;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class Issue3843Test extends AbstractFunctional
+final class Issue3843Test extends AbstractFunctional
 {
     private const DIRECTORY = 'tests/data/Writer/XLSX/';
     private const TEMPLATE = self::DIRECTORY . 'issue.3843a.template.xlsx';

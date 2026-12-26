@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\TextData;
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class ReplaceTest extends AllSetupTeardown
+final class ReplaceTest extends AllSetupTeardown
 {
     #[DataProvider('providerREPLACE')]
     public function testREPLACE(mixed $expectedResult, mixed $oldText = 'omitted', mixed $start = 'omitted', mixed $count = 'omitted', mixed $newText = 'omitted'): void

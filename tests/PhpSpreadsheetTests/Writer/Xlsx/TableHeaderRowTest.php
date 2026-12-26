@@ -15,7 +15,7 @@ use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
  * headings it writes the table over the row below as well, leaving that row without a cell. The
  * writer does the same — unless that row already holds something.
  */
-class TableHeaderRowTest extends AbstractFunctional
+final class TableHeaderRowTest extends AbstractFunctional
 {
     private ?Spreadsheet $spreadsheet = null;
 

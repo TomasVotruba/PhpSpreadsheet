@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Style\Color;
 use PhpOffice\PhpSpreadsheet\Style\Conditional;
 use PhpOffice\PhpSpreadsheet\Style\Fill;
 
-class XlfnFunctionsTest extends \PHPUnit\Framework\TestCase
+final class XlfnFunctionsTest extends \PHPUnit\Framework\TestCase
 {
     public function testXlfn(): void
     {

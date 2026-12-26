@@ -16,7 +16,7 @@ use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 use ReflectionMethod;
 
-class DrawingTest extends TestCase
+final class DrawingTest extends TestCase
 {
     public function testCloningWorksheetWithImages(): void
     {

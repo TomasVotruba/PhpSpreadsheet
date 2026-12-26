@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xls;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class LoadSheetsOnlyTest extends TestCase
+final class LoadSheetsOnlyTest extends TestCase
 {
     private ?Spreadsheet $spreadsheet = null;
 

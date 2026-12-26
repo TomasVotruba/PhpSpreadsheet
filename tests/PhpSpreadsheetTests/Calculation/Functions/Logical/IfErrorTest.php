@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Logical;
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class IfErrorTest extends AllSetupTeardown
+final class IfErrorTest extends AllSetupTeardown
 {
     #[DataProvider('providerIFERROR')]
     public function testIFERROR(mixed $expectedResult, mixed ...$args): void

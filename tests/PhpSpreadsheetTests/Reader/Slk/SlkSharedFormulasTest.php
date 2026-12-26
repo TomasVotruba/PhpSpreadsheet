@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Slk;
 
 use PhpOffice\PhpSpreadsheet\Reader\Slk;
 
-class SlkSharedFormulasTest extends \PHPUnit\Framework\TestCase
+final class SlkSharedFormulasTest extends \PHPUnit\Framework\TestCase
 {
     public function testComments(): void
     {

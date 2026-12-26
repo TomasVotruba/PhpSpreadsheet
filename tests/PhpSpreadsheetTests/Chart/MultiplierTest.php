@@ -15,7 +15,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\TestCase;
 
-class MultiplierTest extends TestCase
+final class MultiplierTest extends TestCase
 {
     public function testMultiplier(): void
     {

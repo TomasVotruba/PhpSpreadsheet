@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Chart\Exception as ChartException;
 use PhpOffice\PhpSpreadsheet\Chart\PlotArea;
 use PHPUnit\Framework\TestCase;
 
-class PlotAreaTest extends TestCase
+final class PlotAreaTest extends TestCase
 {
     public function testPlotArea(): void
     {

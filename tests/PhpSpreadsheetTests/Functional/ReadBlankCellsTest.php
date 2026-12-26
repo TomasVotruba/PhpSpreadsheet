@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Functional;
 
 use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 
-class ReadBlankCellsTest extends AbstractFunctional
+final class ReadBlankCellsTest extends AbstractFunctional
 {
     public static function providerSheetFormat(): array
     {

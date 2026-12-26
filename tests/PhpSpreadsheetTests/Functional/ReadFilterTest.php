@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\IReader;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class ReadFilterTest extends AbstractFunctional
+final class ReadFilterTest extends AbstractFunctional
 {
     public static function providerCellsValues(): array
     {

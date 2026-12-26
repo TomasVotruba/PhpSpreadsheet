@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 
-class GcdTest extends AllSetupTeardown
+final class GcdTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerGCD')]
     public function testGCD(mixed $expectedResult, mixed ...$args): void

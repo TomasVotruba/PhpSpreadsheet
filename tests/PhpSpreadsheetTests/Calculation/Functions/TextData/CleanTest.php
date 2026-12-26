@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\TextData;
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class CleanTest extends AllSetupTeardown
+final class CleanTest extends AllSetupTeardown
 {
     #[DataProvider('providerCLEAN')]
     public function testCLEAN(mixed $expectedResult, mixed $value = 'omitted'): void

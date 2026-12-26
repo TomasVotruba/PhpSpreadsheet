@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Shared\StringHelper;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class StringHelperInvalidCharTest extends TestCase
+final class StringHelperInvalidCharTest extends TestCase
 {
     public function testInvalidChar(): void
     {

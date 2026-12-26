@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Financial;
 
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class RriTest extends AllSetupTeardown
+final class RriTest extends AllSetupTeardown
 {
     /** @param mixed[] $args */
     #[DataProvider('providerRRI')]

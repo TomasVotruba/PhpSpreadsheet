@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Worksheet\Column;
 use PHPUnit\Framework\TestCase;
 
-class ColumnTest extends TestCase
+final class ColumnTest extends TestCase
 {
     public function testInstantiateColumnDefault(): void
     {

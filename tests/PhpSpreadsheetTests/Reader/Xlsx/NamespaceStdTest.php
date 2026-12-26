@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Style\Border;
 use PhpOffice\PhpSpreadsheet\Style\Fill;
 use PhpOffice\PhpSpreadsheet\Style\Font;
 
-class NamespaceStdTest extends \PHPUnit\Framework\TestCase
+final class NamespaceStdTest extends \PHPUnit\Framework\TestCase
 {
     private static string $testbook = 'tests/data/Reader/XLSX/namespacestd.xlsx';
 

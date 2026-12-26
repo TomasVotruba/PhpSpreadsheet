@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Logical;
 
-class OrTest extends AllSetupTeardown
+final class OrTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerOR')]
     public function testOR(mixed $expectedResult, mixed ...$args): void

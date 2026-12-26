@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 use ReflectionMethod;
 
-class Issue4451Test extends TestCase
+final class Issue4451Test extends TestCase
 {
     public static function testReflectExtend1(): void
     {

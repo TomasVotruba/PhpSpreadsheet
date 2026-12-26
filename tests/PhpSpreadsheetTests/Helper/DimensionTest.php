@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Helper\Size;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class DimensionTest extends TestCase
+final class DimensionTest extends TestCase
 {
     #[DataProvider('providerCellWidth')]
     public function testCreateDimension(float $expectedResult, string $dimension): void

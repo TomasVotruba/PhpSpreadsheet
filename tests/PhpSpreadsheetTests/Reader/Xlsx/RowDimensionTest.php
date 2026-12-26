@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\Reader\Xlsx as XlsxReader;
 use PHPUnit\Framework\TestCase;
 
-class RowDimensionTest extends TestCase
+final class RowDimensionTest extends TestCase
 {
     public function testRowDimension(): void
     {

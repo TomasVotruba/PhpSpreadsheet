@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class Issue347Test extends AbstractFunctional
+final class Issue347Test extends AbstractFunctional
 {
     public function readerPreserveCr(BaseReader $reader): void
     {

@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class BesselITest extends TestCase
+final class BesselITest extends TestCase
 {
     const BESSEL_PRECISION = 1E-9;
 

@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Html;
 use PhpOffice\PhpSpreadsheet\Reader\Html;
 use PHPUnit\Framework\TestCase;
 
-class Issue2029Test extends TestCase
+final class Issue2029Test extends TestCase
 {
     public function testIssue2029(): void
     {

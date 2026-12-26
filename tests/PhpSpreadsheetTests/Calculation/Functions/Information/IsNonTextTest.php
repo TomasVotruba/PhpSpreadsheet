@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Information\Value;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class IsNonTextTest extends TestCase
+final class IsNonTextTest extends TestCase
 {
     public function testIsNonTextNoArgument(): void
     {

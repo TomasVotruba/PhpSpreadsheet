@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
-class PercentileTest extends AllSetupTeardown
+final class PercentileTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerPERCENTILE')]
     public function testPERCENTILE(mixed $expectedResult, mixed ...$args): void

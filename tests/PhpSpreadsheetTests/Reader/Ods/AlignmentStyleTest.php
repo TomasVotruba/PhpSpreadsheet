@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Style\Alignment;
 use PhpOffice\PhpSpreadsheet\Style\Fill;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class AlignmentStyleTest extends AbstractFunctional
+final class AlignmentStyleTest extends AbstractFunctional
 {
     public function testReadAlignmentStyles(): void
     {

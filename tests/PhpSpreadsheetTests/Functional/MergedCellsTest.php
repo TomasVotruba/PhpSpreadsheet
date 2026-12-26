@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Functional;
 
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 
-class MergedCellsTest extends AbstractFunctional
+final class MergedCellsTest extends AbstractFunctional
 {
     public static function providerFormats(): array
     {

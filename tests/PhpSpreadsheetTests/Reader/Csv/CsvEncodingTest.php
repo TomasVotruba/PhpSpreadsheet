@@ -11,7 +11,7 @@ use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 use ReflectionMethod;
 
-class CsvEncodingTest extends TestCase
+final class CsvEncodingTest extends TestCase
 {
     #[DataProvider('providerEncodings')]
     public function testEncodings(string $filename, string $encoding): void

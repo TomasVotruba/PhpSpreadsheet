@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Table;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class TableTotalsRowFormulaTest extends AbstractFunctional
+final class TableTotalsRowFormulaTest extends AbstractFunctional
 {
     private const EXCEL_FILE = 'tests/data/Reader/XLSX/TableWithoutFilter.xlsx';
 

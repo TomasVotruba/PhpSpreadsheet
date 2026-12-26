@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class CombinATest extends AllSetupTeardown
+final class CombinATest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerCOMBINA')]
     public function testCOMBINA(mixed $expectedResult, mixed $numObjs, mixed $numInSet): void

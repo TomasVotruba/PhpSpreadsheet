@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Drawing;
 use PhpOffice\PhpSpreadsheet\Writer\Ods as OdsWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class DrawingTest extends AbstractFunctional
+final class DrawingTest extends AbstractFunctional
 {
     public function testDrawing(): void
     {

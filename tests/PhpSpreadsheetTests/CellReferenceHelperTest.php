@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\CellReferenceHelper;
 use PhpOffice\PhpSpreadsheet\Exception as SpreadsheetException;
 use PHPUnit\Framework\TestCase;
 
-class CellReferenceHelperTest extends TestCase
+final class CellReferenceHelperTest extends TestCase
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('cellReferenceHelperInsertColumnsProvider')]
     public function testCellReferenceHelperInsertColumns(string $expectedResult, string $cellAddress): void

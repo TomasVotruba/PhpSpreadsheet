@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Worksheet;
 use PhpOffice\PhpSpreadsheet\Worksheet\Protection;
 use PHPUnit\Framework\TestCase;
 
-class ProtectionTest extends TestCase
+final class ProtectionTest extends TestCase
 {
     public function testVerifyPassword(): void
     {

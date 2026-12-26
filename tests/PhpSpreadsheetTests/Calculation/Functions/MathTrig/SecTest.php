@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class SecTest extends AllSetupTeardown
+final class SecTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerSEC')]
     public function testSEC(float|int|string $expectedResult, float|int|string $angle): void

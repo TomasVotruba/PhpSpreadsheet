@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Cell\DataValidation;
 use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 use PHPUnit\Framework\TestCase;
 
-class DataValidationTest extends TestCase
+final class DataValidationTest extends TestCase
 {
     public function testLoadXlsxDataValidation(): void
     {

@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Logical;
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class IfNaTest extends AllSetupTeardown
+final class IfNaTest extends AllSetupTeardown
 {
     #[DataProvider('providerIFNA')]
     public function testIFNA(mixed $expectedResult, mixed ...$args): void

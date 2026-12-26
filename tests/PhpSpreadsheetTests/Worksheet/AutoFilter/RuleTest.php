@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\AutoFilter\Column;
 use PhpOffice\PhpSpreadsheet\Worksheet\AutoFilter\Column\Rule;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 
-class RuleTest extends SetupTeardown
+final class RuleTest extends SetupTeardown
 {
     protected function initSheet(): Worksheet
     {

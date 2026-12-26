@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\AutoFilter\Column\Rule;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class AutoFilterAverageTop10Test extends SetupTeardown
+final class AutoFilterAverageTop10Test extends SetupTeardown
 {
     public function initsheet(): Worksheet
     {

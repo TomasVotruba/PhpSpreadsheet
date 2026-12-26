@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Drawing;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as Writer;
 use PHPUnit\Framework\TestCase;
 
-class Unparsed2396Test extends TestCase
+final class Unparsed2396Test extends TestCase
 {
     private string $filename = '';
 

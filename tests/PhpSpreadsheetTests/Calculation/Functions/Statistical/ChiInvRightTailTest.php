@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class ChiInvRightTailTest extends AllSetupTeardown
+final class ChiInvRightTailTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerCHIINV')]
     public function testCHIINV(mixed $expectedResult, mixed ...$args): void

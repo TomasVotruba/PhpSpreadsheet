@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\IOFactory;
 use PhpOffice\PhpSpreadsheet\Reader\Csv;
 use PHPUnit\Framework\TestCase;
 
-class CsvCallbackTest extends TestCase
+final class CsvCallbackTest extends TestCase
 {
     protected function tearDown(): void
     {

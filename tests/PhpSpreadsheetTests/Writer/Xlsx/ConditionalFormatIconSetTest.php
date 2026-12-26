@@ -14,7 +14,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Xlsx;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class ConditionalFormatIconSetTest extends AbstractFunctional
+final class ConditionalFormatIconSetTest extends AbstractFunctional
 {
     private const COORDINATE = 'A1:A3';
 

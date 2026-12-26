@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Writer\Ods;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class Issue4454Test extends AbstractFunctional
+final class Issue4454Test extends AbstractFunctional
 {
     /**
      * Cell references and commas inside string literals must survive a round trip,

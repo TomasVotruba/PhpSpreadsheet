@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class NormSDistTest extends AllSetupTeardown
+final class NormSDistTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerNORMSDIST')]
     public function testNORMSDIST(mixed $expectedResult, mixed ...$args): void

@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PhpOffice\PhpSpreadsheetTests\Custom\ComplexAssert;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class ImCoshTest extends ComplexAssert
+final class ImCoshTest extends ComplexAssert
 {
     #[DataProvider('providerIMCOSH')]
     public function testDirectCallToIMCOSH(string $expectedResult, string $arg): void

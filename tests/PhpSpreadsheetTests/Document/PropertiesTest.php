@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Shared\Date;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class PropertiesTest extends TestCase
+final class PropertiesTest extends TestCase
 {
     private Properties $properties;
 

@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\LookupRef;
 use PhpOffice\PhpSpreadsheet\NamedRange;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class OffsetTest extends AllSetupTeardown
+final class OffsetTest extends AllSetupTeardown
 {
     #[DataProvider('providerOFFSET')]
     public function testOFFSET(mixed $expectedResult, null|string $cellReference = null): void

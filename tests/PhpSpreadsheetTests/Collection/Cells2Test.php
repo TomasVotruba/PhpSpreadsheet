@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Collection\Cells;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\TestCase;
 
-class Cells2Test extends TestCase
+final class Cells2Test extends TestCase
 {
     public function testThrowsWhenCellCannotBeStoredInClonedCache(): void
     {

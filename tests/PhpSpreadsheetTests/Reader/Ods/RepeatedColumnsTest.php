@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\IReadFilter;
 use PhpOffice\PhpSpreadsheet\Reader\Ods;
 use PHPUnit\Framework\TestCase;
 
-class RepeatedColumnsTest extends TestCase
+final class RepeatedColumnsTest extends TestCase
 {
     public function testDefinedNames(): void
     {

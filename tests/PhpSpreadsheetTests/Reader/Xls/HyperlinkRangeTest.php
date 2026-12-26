@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Xls as XlsWriter;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class HyperlinkRangeTest extends TestCase
+final class HyperlinkRangeTest extends TestCase
 {
     private const URL = 'https://www.example.com/';
 

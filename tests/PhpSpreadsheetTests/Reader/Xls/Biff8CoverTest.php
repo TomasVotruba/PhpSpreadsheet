@@ -6,7 +6,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xls;
 use PhpOffice\PhpSpreadsheet\Shared\Date;
 use PHPUnit\Framework\TestCase;
 
-class Biff8CoverTest extends TestCase
+final class Biff8CoverTest extends TestCase
 {
     protected function tearDown(): void
     {

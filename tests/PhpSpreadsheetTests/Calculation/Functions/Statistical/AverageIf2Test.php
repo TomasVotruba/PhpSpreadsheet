@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class AverageIf2Test extends TestCase
+final class AverageIf2Test extends TestCase
 {
     public function testAVERAGEIF(): void
     {

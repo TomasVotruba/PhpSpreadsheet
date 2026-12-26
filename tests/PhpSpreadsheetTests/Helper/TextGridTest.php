@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class TextGridTest extends TestCase
+final class TextGridTest extends TestCase
 {
     /** @param mixed[] $expected */
     #[DataProvider('providerTextGrid')]

@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\TextData;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class CharNonPrintableTest extends AbstractFunctional
+final class CharNonPrintableTest extends AbstractFunctional
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerType')]
     public function testNotPrintable(string $type): void

@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Document\Properties;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class ViewportTest extends AbstractFunctional
+final class ViewportTest extends AbstractFunctional
 {
     public function testViewport(): void
     {

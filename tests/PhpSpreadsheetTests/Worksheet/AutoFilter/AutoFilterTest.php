@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\AutoFilter;
 use PhpOffice\PhpSpreadsheet\Worksheet\AutoFilter\Column;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 
-class AutoFilterTest extends SetupTeardown
+final class AutoFilterTest extends SetupTeardown
 {
     private const INITIAL_RANGE = 'H2:O256';
 

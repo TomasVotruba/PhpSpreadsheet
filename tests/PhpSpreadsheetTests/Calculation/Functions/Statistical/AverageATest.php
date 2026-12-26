@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
 use PhpOffice\PhpSpreadsheet\Cell\DataType;
 
-class AverageATest extends AllSetupTeardown
+final class AverageATest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerAVERAGEA')]
     public function testAVERAGEA(mixed $expectedResult, mixed ...$args): void

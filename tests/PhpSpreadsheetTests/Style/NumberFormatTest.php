@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Style\NumberFormat\NumberFormatter;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class NumberFormatTest extends TestCase
+final class NumberFormatTest extends TestCase
 {
     private string $compatibilityMode;
 

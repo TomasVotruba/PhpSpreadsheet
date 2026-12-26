@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Style\Conditional;
 use PhpOffice\PhpSpreadsheet\Style\Fill;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class ConditionalPriorityTest extends AbstractFunctional
+final class ConditionalPriorityTest extends AbstractFunctional
 {
     public function testConditionalPriority(): void
     {

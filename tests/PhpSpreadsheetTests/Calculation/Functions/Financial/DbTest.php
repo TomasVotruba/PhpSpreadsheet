@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Financial;
 
-class DbTest extends AllSetupTeardown
+final class DbTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerDB')]
     public function testDB(mixed $expectedResult, mixed ...$args): void

@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Information;
 use PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
 use PHPUnit\Framework\TestCase;
 
-class RefTest extends TestCase
+final class RefTest extends TestCase
 {
     public function testREF(): void
     {

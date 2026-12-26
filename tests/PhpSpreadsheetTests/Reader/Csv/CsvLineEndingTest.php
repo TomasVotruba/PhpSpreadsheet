@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Shared\File;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class CsvLineEndingTest extends TestCase
+final class CsvLineEndingTest extends TestCase
 {
     private string $tempFile = '';
 

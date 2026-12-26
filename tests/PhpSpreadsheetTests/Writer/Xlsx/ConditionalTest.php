@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheet\Style\Style;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class ConditionalTest extends AbstractFunctional
+final class ConditionalTest extends AbstractFunctional
 {
     protected string $cellRange;
 

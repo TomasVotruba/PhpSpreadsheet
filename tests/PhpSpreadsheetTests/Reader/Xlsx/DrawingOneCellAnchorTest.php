@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\IOFactory;
 use PhpOffice\PhpSpreadsheet\Worksheet\BaseDrawing;
 use PHPUnit\Framework\TestCase;
 
-class DrawingOneCellAnchorTest extends TestCase
+final class DrawingOneCellAnchorTest extends TestCase
 {
     public function testGetDrawing(): void
     {

@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Database\DGet;
 use PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class DGetTest extends SetupTeardownDatabases
+final class DGetTest extends SetupTeardownDatabases
 {
     /**
      * @param mixed[] $database

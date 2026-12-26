@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class Issue4696Test extends TestCase
+final class Issue4696Test extends TestCase
 {
     private ?Spreadsheet $spreadsheet = null;
 

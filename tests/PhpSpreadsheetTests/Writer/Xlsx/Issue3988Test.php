@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Table;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\TestCase;
 
-class Issue3988Test extends TestCase
+final class Issue3988Test extends TestCase
 {
     public function testIssue3988(): void
     {

@@ -16,7 +16,7 @@ use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 use ReflectionMethod;
 
-class AccountingTest extends TestCase
+final class AccountingTest extends TestCase
 {
     protected function tearDown(): void
     {

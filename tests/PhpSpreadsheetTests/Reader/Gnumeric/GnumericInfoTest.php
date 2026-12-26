@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Exception as ReaderException;
 use PhpOffice\PhpSpreadsheet\Reader\Gnumeric;
 use PHPUnit\Framework\TestCase;
 
-class GnumericInfoTest extends TestCase
+final class GnumericInfoTest extends TestCase
 {
     public function testListNames(): void
     {

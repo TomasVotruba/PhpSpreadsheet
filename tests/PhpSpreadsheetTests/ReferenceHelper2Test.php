@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\ReferenceHelper;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class ReferenceHelper2Test extends TestCase
+final class ReferenceHelper2Test extends TestCase
 {
     public function testNoClone(): void
     {

@@ -16,7 +16,7 @@ use PhpOffice\PhpSpreadsheet\Style\NumberFormat;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\TestCase;
 
-class Issue2077Test extends TestCase
+final class Issue2077Test extends TestCase
 {
     public function testPercentLabels(): void
     {

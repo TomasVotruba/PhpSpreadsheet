@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class ReuseDisconnectTest extends TestCase
+final class ReuseDisconnectTest extends TestCase
 {
     public function testDisconnectThenReuse(): void
     {

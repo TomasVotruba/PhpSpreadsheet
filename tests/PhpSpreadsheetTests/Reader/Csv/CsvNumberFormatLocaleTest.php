@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Shared\StringHelper;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class CsvNumberFormatLocaleTest extends TestCase
+final class CsvNumberFormatLocaleTest extends TestCase
 {
     private bool $localeAdjusted;
 

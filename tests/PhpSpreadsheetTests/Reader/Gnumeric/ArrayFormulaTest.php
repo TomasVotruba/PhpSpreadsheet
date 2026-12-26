@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Gnumeric;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class ArrayFormulaTest extends TestCase
+final class ArrayFormulaTest extends TestCase
 {
     /** @param float|mixed[] $expectedValue */
     #[DataProvider('arrayFormulaReaderProvider')]

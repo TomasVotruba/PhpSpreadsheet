@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Worksheet\Table;
 use PhpOffice\PhpSpreadsheet\Worksheet\Table;
 use PhpOffice\PhpSpreadsheet\Worksheet\Table\TableStyle;
 
-class TableStyleTest extends SetupTeardown
+final class TableStyleTest extends SetupTeardown
 {
     private const INITIAL_RANGE = 'H2:O256';
 

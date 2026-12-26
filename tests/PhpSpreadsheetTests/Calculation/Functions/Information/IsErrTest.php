@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Information\ErrorValue;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class IsErrTest extends TestCase
+final class IsErrTest extends TestCase
 {
     public function testIsErrNoArgument(): void
     {

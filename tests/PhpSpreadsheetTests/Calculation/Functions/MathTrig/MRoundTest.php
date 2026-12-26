@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class MRoundTest extends AllSetupTeardown
+final class MRoundTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerMROUND')]
     public function testMROUND(float|int|string $expectedResult, string $formula): void

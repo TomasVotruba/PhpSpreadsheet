@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Style\Fill;
 use PhpOffice\PhpSpreadsheet\Style\NumberFormat;
 use PHPUnit\Framework\TestCase;
 
-class StyleTest extends TestCase
+final class StyleTest extends TestCase
 {
     public function testStyleOddMethods(): void
     {

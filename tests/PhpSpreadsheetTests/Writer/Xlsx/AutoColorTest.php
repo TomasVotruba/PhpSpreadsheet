@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\TestCase;
 
-class AutoColorTest extends TestCase
+final class AutoColorTest extends TestCase
 {
     private string $outputFile = '';
 

@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class MergeBehaviourTest extends AbstractFunctional
+final class MergeBehaviourTest extends AbstractFunctional
 {
     private const TEST_DATA_RAW = [
         [1.1, 2.2, '=ROUND(A1+B1, 1)'],

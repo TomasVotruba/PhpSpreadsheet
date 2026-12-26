@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 
-class MultinomialTest extends AllSetupTeardown
+final class MultinomialTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerMULTINOMIAL')]
     public function testMULTINOMIAL(mixed $expectedResult, mixed ...$args): void

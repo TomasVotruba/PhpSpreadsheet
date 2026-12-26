@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Html;
 use PhpOffice\PhpSpreadsheet\Worksheet\Drawing;
 use PHPUnit\Framework\TestCase;
 
-class HtmlImageTest extends TestCase
+final class HtmlImageTest extends TestCase
 {
     public function testCanInsertImage(): void
     {

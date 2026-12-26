@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Ods as OdsWriter;
 use PhpOffice\PhpSpreadsheet\Writer\Ods\Cell\Style;
 use PHPUnit\Framework\TestCase;
 
-class NumberFormatCallbackTest extends TestCase
+final class NumberFormatCallbackTest extends TestCase
 {
     private string $tempfile = '';
 

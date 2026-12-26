@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xml as XmlReader;
 use PhpOffice\PhpSpreadsheet\Shared\StringHelper;
 use PHPUnit\Framework\TestCase;
 
-class ColspanTest extends TestCase
+final class ColspanTest extends TestCase
 {
     public static function testColspans1(): void
     {

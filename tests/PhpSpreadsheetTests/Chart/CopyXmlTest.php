@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xlsx as XlsxReader;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\TestCase;
 
-class CopyXmlTest extends TestCase
+final class CopyXmlTest extends TestCase
 {
     public function testCopyXml(): void
     {

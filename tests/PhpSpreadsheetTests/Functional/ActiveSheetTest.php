@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Functional;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Style\Protection;
 
-class ActiveSheetTest extends AbstractFunctional
+final class ActiveSheetTest extends AbstractFunctional
 {
     public static function providerFormats(): array
     {

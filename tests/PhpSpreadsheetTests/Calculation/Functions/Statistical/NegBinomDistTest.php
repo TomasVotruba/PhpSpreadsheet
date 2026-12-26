@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class NegBinomDistTest extends AllSetupTeardown
+final class NegBinomDistTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerNEGBINOMDIST')]
     public function testNEGBINOMDIST(mixed $expectedResult, mixed ...$args): void

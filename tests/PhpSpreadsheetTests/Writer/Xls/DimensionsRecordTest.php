@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xls;
 use PHPUnit\Framework\TestCase;
 
-class DimensionsRecordTest extends TestCase
+final class DimensionsRecordTest extends TestCase
 {
     /**
      * Test that DIMENSIONS record uses 0-based indices for both rows and columns.

@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xml;
 use PhpOffice\PhpSpreadsheet\Style\Border;
 use PHPUnit\Framework\TestCase;
 
-class XmlIssue4000Test extends TestCase
+final class XmlIssue4000Test extends TestCase
 {
     public function testFontBoldItalic(): void
     {

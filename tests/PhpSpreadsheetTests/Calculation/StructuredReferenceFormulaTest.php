@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\IOFactory;
 use PhpOffice\PhpSpreadsheet\Worksheet\Table;
 use PHPUnit\Framework\TestCase;
 
-class StructuredReferenceFormulaTest extends TestCase
+final class StructuredReferenceFormulaTest extends TestCase
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('structuredReferenceProvider')]
     public function testStructuredReferences(float $expectedValue, string $cellAddress): void

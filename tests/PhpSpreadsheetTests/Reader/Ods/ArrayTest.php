@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class ArrayTest extends AbstractFunctional
+final class ArrayTest extends AbstractFunctional
 {
     public function testSaveAndLoadHyperlinks(): void
     {

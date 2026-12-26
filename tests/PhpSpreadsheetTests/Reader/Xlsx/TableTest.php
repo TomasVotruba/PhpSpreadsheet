@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Table;
 use PhpOffice\PhpSpreadsheet\Worksheet\Table\TableStyle;
 use PHPUnit\Framework\TestCase;
 
-class TableTest extends TestCase
+final class TableTest extends TestCase
 {
     public function testLoadTable(): void
     {

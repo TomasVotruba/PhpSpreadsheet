@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Style\NumberFormat;
 use PHPUnit\Framework\TestCase;
 
-class ArrayFunctionsSpillTest extends TestCase
+final class ArrayFunctionsSpillTest extends TestCase
 {
     public function testArrayOutput(): void
     {

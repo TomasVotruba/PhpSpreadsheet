@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Worksheet\Drawing;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class TransparentDrawingsTest extends AbstractFunctional
+final class TransparentDrawingsTest extends AbstractFunctional
 {
     /**
      * Save and load XLSX with 2-cell anchor drawing with transparency.

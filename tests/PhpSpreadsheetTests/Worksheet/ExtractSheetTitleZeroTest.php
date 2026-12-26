@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class ExtractSheetTitleZeroTest extends TestCase
+final class ExtractSheetTitleZeroTest extends TestCase
 {
     public function testZeroIsNotEmpty(): void
     {

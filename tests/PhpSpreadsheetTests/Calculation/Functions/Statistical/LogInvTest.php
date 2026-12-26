@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class LogInvTest extends AllSetupTeardown
+final class LogInvTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerLOGINV')]
     public function testLOGINV(mixed $expectedResult, mixed ...$args): void

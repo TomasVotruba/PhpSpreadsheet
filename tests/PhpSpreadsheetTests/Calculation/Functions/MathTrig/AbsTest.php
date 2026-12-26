@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class AbsTest extends AllSetupTeardown
+final class AbsTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerAbs')]
     public function testAbs(mixed $expectedResult, mixed $number = 'omitted'): void

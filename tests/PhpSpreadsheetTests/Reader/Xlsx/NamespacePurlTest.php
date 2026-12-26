@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xlsx;
 
 use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 
-class NamespacePurlTest extends \PHPUnit\Framework\TestCase
+final class NamespacePurlTest extends \PHPUnit\Framework\TestCase
 {
     private static string $testbook = 'tests/data/Reader/XLSX/namespacepurl.xlsx';
 

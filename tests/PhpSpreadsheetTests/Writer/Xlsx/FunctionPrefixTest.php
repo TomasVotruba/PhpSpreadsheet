@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Xlsx\FunctionPrefix;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class FunctionPrefixTest extends TestCase
+final class FunctionPrefixTest extends TestCase
 {
     #[DataProvider('functionPrefixProvider')]
     public function testFunctionPrefix(string $expectedResult, string $functionString): void

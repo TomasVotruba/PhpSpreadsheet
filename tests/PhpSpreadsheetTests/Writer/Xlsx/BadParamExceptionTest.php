@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\TestCase;
 use ReflectionMethod;
 
-class BadParamExceptionTest extends TestCase
+final class BadParamExceptionTest extends TestCase
 {
     public function testBadAddToXmlWorkbook(): void
     {

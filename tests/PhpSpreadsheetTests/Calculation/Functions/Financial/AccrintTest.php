@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Financial;
 
-class AccrintTest extends AllSetupTeardown
+final class AccrintTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerACCRINT')]
     public function testACCRINT(mixed $expectedResult, mixed ...$args): void

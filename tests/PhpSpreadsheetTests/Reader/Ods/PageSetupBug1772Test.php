@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Ods;
 use PhpOffice\PhpSpreadsheet\Worksheet\PageSetup;
 use PHPUnit\Framework\TestCase;
 
-class PageSetupBug1772Test extends TestCase
+final class PageSetupBug1772Test extends TestCase
 {
     private const MARGIN_PRECISION = 0.00000001;
 

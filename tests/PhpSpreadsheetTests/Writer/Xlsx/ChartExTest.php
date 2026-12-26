@@ -18,7 +18,7 @@ use PHPUnit\Framework\TestCase;
 use stdClass;
 use ZipArchive;
 
-class ChartExTest extends TestCase
+final class ChartExTest extends TestCase
 {
     public function testBoxWhiskerIsWrittenAsChartEx(): void
     {

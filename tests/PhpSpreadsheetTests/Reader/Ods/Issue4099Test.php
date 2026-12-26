@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Ods;
 use PhpOffice\PhpSpreadsheet\Reader\Ods as OdsReader;
 use PHPUnit\Framework\TestCase;
 
-class Issue4099Test extends TestCase
+final class Issue4099Test extends TestCase
 {
     private string $file = 'tests/data/Reader/Ods/issue.4099.ods';
 

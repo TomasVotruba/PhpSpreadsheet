@@ -15,7 +15,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\Attributes\DataProvider;
 use ZipArchive;
 
-class DocumentLanguageTest extends AbstractFunctional
+final class DocumentLanguageTest extends AbstractFunctional
 {
     // Converted by LibreOffice 26.8 from a Xlsx with no language: the default style says fo:language="en" fo:country="US"
     private const LIBREOFFICE_FILE = 'tests/data/Reader/Ods/DefaultLanguage.ods';

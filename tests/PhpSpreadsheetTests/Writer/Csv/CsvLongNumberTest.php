@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Csv;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class CsvLongNumberTest extends TestCase
+final class CsvLongNumberTest extends TestCase
 {
     private static function saveToString(Spreadsheet $spreadsheet): string
     {

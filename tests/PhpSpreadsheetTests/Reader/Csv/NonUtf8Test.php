@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Csv;
 use PhpOffice\PhpSpreadsheet\Reader\Csv;
 use PHPUnit\Framework\TestCase;
 
-class NonUtf8Test extends TestCase
+final class NonUtf8Test extends TestCase
 {
     public function testUtf16LineBreak(): void
     {

@@ -14,7 +14,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class AdvancedValueBinderTest extends TestCase
+final class AdvancedValueBinderTest extends TestCase
 {
     const AVB_PRECISION = 1.0E-8;
 

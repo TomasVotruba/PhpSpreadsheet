@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Ods as OdsWriter;
 use PHPUnit\Framework\TestCase;
 
-class Issue4584Test extends TestCase
+final class Issue4584Test extends TestCase
 {
     public function testWriteRowDimensions(): void
     {

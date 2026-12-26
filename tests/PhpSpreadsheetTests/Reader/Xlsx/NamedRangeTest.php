@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 use PHPUnit\Framework\TestCase;
 
-class NamedRangeTest extends TestCase
+final class NamedRangeTest extends TestCase
 {
     public static function testBug1686b(): void
     {

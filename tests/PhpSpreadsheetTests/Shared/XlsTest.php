@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Shared\Xls as SharedXls;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class XlsTest extends TestCase
+final class XlsTest extends TestCase
 {
     public function testSizes(): void
     {

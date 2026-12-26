@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Shared\StringHelper;
 use PhpOffice\PhpSpreadsheet\Style\ConditionalFormatting\IconSetValues;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class ConditionalIconSetTest extends AbstractFunctional
+final class ConditionalIconSetTest extends AbstractFunctional
 {
     public function testIconSet(): void
     {

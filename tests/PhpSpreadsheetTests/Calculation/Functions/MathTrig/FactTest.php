@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class FactTest extends AllSetupTeardown
+final class FactTest extends AllSetupTeardown
 {
     const FACT_PRECISION = 1E-12;
 

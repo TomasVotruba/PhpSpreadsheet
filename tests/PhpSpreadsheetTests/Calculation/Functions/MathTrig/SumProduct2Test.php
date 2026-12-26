@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 
 use PhpOffice\PhpSpreadsheet\Reader\Xlsx as XlsxReader;
 
-class SumProduct2Test extends AllSetupTeardown
+final class SumProduct2Test extends AllSetupTeardown
 {
     public function testSUMPRODUCT(): void
     {

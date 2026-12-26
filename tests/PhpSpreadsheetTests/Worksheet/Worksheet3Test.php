@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Worksheet;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\TestCase;
 
-class Worksheet3Test extends TestCase
+final class Worksheet3Test extends TestCase
 {
     // All these tests involve setting one property to a
     //    non-default value. They should be reviewed if defaults change.

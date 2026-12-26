@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class CsvArrayTest extends AbstractFunctional
+final class CsvArrayTest extends AbstractFunctional
 {
     public function testArray(): void
     {

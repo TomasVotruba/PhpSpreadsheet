@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Style\NumberFormat;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class Date2Test extends TestCase
+final class Date2Test extends TestCase
 {
     private ?Spreadsheet $spreadsheet = null;
 

@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\NamedRange;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class Issue4656Test extends TestCase
+final class Issue4656Test extends TestCase
 {
     public function testIssue4656(): void
     {

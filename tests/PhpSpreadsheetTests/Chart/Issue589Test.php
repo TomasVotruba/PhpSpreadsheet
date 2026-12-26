@@ -17,7 +17,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Xlsx as Writer;
 use PHPUnit\Framework\TestCase;
 use ZipArchive;
 
-class Issue589Test extends TestCase
+final class Issue589Test extends TestCase
 {
     /**
      * Build a testable chart in a spreadsheet and set fill color for series.

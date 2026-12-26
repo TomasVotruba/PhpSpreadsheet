@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\IOFactory;
 use PHPUnit\Framework\TestCase;
 
-class OctothorpeTest extends TestCase
+final class OctothorpeTest extends TestCase
 {
     public function testOctothorpeInName(): void
     {

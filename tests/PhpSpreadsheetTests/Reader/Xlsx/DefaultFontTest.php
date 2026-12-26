@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\IOFactory;
 use PHPUnit\Framework\TestCase;
 
-class DefaultFontTest extends TestCase
+final class DefaultFontTest extends TestCase
 {
     public function testDefaultConditionalFont(): void
     {

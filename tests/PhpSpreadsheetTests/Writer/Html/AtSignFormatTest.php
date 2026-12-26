@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Html as HtmlWriter;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class AtSignFormatTest extends TestCase
+final class AtSignFormatTest extends TestCase
 {
     #[DataProvider('providerFormat')]
     public function testAtSignFormat(string $formatCode): void

@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\MemoryDrawing;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class XlsGifBmpTest extends AbstractFunctional
+final class XlsGifBmpTest extends AbstractFunctional
 {
     private string $filename = '';
 

@@ -18,7 +18,7 @@ use PhpOffice\PhpSpreadsheet\Style\NumberFormat;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class LegendColorTest extends AbstractFunctional
+final class LegendColorTest extends AbstractFunctional
 {
     // based on 33_Chart_create_stock
     public function readCharts(XlsxReader $reader): void

@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Worksheet\PageSetup;
 use PHPUnit\Framework\TestCase;
 
-class DefaultPaperSizeTest extends TestCase
+final class DefaultPaperSizeTest extends TestCase
 {
     private int $paperSize;
 

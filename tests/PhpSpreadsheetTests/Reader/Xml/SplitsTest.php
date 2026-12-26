@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xml;
 use PhpOffice\PhpSpreadsheet\Reader\Xml;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class SplitsTest extends AbstractFunctional
+final class SplitsTest extends AbstractFunctional
 {
     private static string $testbook = 'tests/data/Reader/Xml/splits.xml';
 

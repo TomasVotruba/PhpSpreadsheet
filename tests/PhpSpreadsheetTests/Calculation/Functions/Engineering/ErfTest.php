@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Exception as CalculationException;
 use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class ErfTest extends AllSetupTeardown
+final class ErfTest extends AllSetupTeardown
 {
     const ERF_PRECISION = 1E-14;
 

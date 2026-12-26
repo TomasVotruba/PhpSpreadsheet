@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
  * Many of these tests are derived from
  * https://exceljet.net/functions/hstack-function.
  */
-class HStackTest extends AllSetupTeardown
+final class HStackTest extends AllSetupTeardown
 {
     public static function testHstack1(): void
     {

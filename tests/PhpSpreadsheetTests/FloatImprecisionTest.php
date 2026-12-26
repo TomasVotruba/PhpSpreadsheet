@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class FloatImprecisionTest extends TestCase
+final class FloatImprecisionTest extends TestCase
 {
     #[DataProvider('providerFloats')]
     public function testCompareFloats(float $float1, float $float2): void

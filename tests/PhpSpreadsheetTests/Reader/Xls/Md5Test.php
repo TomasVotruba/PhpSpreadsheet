@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xls;
 use PhpOffice\PhpSpreadsheet\Reader\Xls\MD5;
 use PHPUnit\Framework\TestCase;
 
-class Md5Test extends TestCase
+final class Md5Test extends TestCase
 {
     public function testMd5(): void
     {

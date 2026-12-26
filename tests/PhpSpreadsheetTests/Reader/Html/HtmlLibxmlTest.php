@@ -20,7 +20,7 @@ use PHPUnit\Framework\TestCase;
  * <meta charset='UTF-8'>\xFF\xFE
  * and some others which I won't list here.
  */
-class HtmlLibxmlTest extends TestCase
+final class HtmlLibxmlTest extends TestCase
 {
     public function testLoadInvalidString(): void
     {

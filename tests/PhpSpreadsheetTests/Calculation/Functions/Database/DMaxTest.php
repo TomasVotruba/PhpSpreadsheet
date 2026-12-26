@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Database\DMax;
 use PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class DMaxTest extends SetupTeardownDatabases
+final class DMaxTest extends SetupTeardownDatabases
 {
     /**
      * @param mixed[] $database

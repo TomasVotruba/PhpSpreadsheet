@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\TextData;
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class NumberValueTest extends AllSetupTeardown
+final class NumberValueTest extends AllSetupTeardown
 {
     const NV_PRECISION = 1.0E-8;
 

@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xls;
 use PhpOffice\PhpSpreadsheet\Reader\Xls\ErrorCode;
 use PHPUnit\Framework\TestCase;
 
-class ErrorCodeMapTest extends TestCase
+final class ErrorCodeMapTest extends TestCase
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('errorCodeMapProvider')]
     public function testErrorCode(bool|string $expected, int $index): void

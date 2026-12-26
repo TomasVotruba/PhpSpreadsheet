@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Pdf\Mpdf;
 use PHPUnit\Framework\TestCase;
 
-class TextRotationTest extends TestCase
+final class TextRotationTest extends TestCase
 {
     public function testTextRotation(): void
     {

@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Helper\Sample;
 use PHPUnit\Framework\Attributes;
 use PHPUnit\Framework\TestCase;
 
-class SampleTest extends TestCase
+final class SampleTest extends TestCase
 {
     protected static bool $alwaysTrue = true;
 

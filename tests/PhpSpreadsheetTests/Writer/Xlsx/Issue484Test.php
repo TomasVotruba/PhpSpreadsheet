@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\HeaderFooterDrawing;
 use PhpOffice\PhpSpreadsheet\Worksheet\SheetView;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class Issue484Test extends AbstractFunctional
+final class Issue484Test extends AbstractFunctional
 {
     public function testHeaderFooter(): void
     {

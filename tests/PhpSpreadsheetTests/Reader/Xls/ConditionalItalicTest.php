@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Style\Conditional;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class ConditionalItalicTest extends AbstractFunctional
+final class ConditionalItalicTest extends AbstractFunctional
 {
     public function testFormulas(): void
     {

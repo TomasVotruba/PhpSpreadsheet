@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Shared\Drawing;
 use PhpOffice\PhpSpreadsheet\Style\Font;
 use PHPUnit\Framework\TestCase;
 
-class DrawingTest extends TestCase
+final class DrawingTest extends TestCase
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerPixelsToCellDimension')]
     public function testPixelsToCellDimension(

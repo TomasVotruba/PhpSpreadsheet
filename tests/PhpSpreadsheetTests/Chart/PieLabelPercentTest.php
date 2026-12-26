@@ -17,7 +17,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class PieLabelPercentTest extends TestCase
+final class PieLabelPercentTest extends TestCase
 {
     protected function tearDown(): void
     {

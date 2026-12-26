@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xml as XmlReader;
 use PhpOffice\PhpSpreadsheet\Style\Alignment;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class ReadOrderTest extends AbstractFunctional
+final class ReadOrderTest extends AbstractFunctional
 {
     public function testReadOrder(): void
     {

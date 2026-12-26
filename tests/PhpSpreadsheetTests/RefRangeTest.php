@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class RefRangeTest extends TestCase
+final class RefRangeTest extends TestCase
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerRefRange')]
     public function testRefRange(int|string $expectedResult, string $rangeString): void

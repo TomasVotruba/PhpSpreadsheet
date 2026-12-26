@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Ods;
 use PhpOffice\PhpSpreadsheet\Reader\Ods as OdsReader;
 use PHPUnit\Framework\TestCase;
 
-class NestedTableRowTest extends TestCase
+final class NestedTableRowTest extends TestCase
 {
     public function testTableHeaderRows(): void
     {

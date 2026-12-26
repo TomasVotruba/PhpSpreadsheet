@@ -16,7 +16,7 @@ use ZipArchive;
 
 // All tests must run in separate process due to set_time_limit
 #[Attributes\RunTestsInSeparateProcesses]
-class IgnoredErrorsLargeRangeTest extends TestCase
+final class IgnoredErrorsLargeRangeTest extends TestCase
 {
     private const CELLS = ['A1', 'B2', 'C3', 'AA5', 'XFD1048576'];
 

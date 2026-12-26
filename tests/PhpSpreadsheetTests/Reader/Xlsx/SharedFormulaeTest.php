@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\IOFactory;
 use PHPUnit\Framework\TestCase;
 
-class SharedFormulaeTest extends TestCase
+final class SharedFormulaeTest extends TestCase
 {
     public function testSharedFormulae(): void
     {

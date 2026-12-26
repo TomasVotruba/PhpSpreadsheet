@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Html;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class Issue1284Test extends AbstractFunctional
+final class Issue1284Test extends AbstractFunctional
 {
     public function testIssue1284(): void
     {

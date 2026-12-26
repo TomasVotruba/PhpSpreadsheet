@@ -9,7 +9,7 @@ use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
 // TODO Run test in spreadsheet context
-class GrowthTest extends TestCase
+final class GrowthTest extends TestCase
 {
     /**
      * @param mixed[] $yValues

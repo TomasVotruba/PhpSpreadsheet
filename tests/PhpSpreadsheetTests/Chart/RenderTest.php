@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xlsx as XlsxReader;
 use PhpOffice\PhpSpreadsheet\Settings;
 use PHPUnit\Framework\TestCase;
 
-class RenderTest extends TestCase
+final class RenderTest extends TestCase
 {
     protected function tearDown(): void
     {

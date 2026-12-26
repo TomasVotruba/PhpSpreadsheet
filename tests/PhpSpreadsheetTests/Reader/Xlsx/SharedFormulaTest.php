@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\IOFactory;
 use PhpOffice\PhpSpreadsheet\Reader\IReader;
 use PHPUnit\Framework\TestCase;
 
-class SharedFormulaTest extends TestCase
+final class SharedFormulaTest extends TestCase
 {
     private static string $testbook = 'samples/templates/32readwriteAreaChart1.xlsx';
 

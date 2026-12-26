@@ -15,7 +15,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class Issue562Test extends AbstractFunctional
+final class Issue562Test extends AbstractFunctional
 {
     // based on 33_Char_create_area
     // test for chart borders

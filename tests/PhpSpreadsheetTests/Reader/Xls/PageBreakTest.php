@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\PageSetup;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class PageBreakTest extends AbstractFunctional
+final class PageBreakTest extends AbstractFunctional
 {
     public function testPageBreak(): void
     {

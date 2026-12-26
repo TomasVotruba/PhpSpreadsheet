@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\LookupRef;
 use PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
 use PhpOffice\PhpSpreadsheet\Calculation\LookupRef;
 
-class HyperlinkTest extends AllSetupTeardown
+final class HyperlinkTest extends AllSetupTeardown
 {
     protected bool $issue2464 = false;
 

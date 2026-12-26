@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Xlsx as Writer;
 use PHPUnit\Framework\TestCase;
 use ZipArchive;
 
-class StartsWithHashTest extends TestCase
+final class StartsWithHashTest extends TestCase
 {
     public function testStartWithHash(): void
     {

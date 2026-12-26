@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Exception as CalcException;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class CyclicTest extends TestCase
+final class CyclicTest extends TestCase
 {
     public function testCyclicReference(): void
     {

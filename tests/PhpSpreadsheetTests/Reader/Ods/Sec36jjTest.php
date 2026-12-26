@@ -12,7 +12,7 @@ use PHPUnit\Framework\TestCase;
 
 // All tests must run in separate process due to ini_set
 #[Attributes\RunTestsInSeparateProcesses]
-class Sec36jjTest extends TestCase
+final class Sec36jjTest extends TestCase
 {
     private const ODS_FILE = 'tests/data/Reader/Ods/sec36jj.bomb-rels';
     private const ODS_FILE2 = 'tests/data/Reader/Ods/sec36jj.bomb.meta';

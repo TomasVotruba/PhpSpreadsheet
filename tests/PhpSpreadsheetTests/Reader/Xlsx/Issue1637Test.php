@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 use PHPUnit\Framework\TestCase;
 
-class Issue1637Test extends TestCase
+final class Issue1637Test extends TestCase
 {
     private static string $testbook = 'tests/data/Reader/XLSX/issue.1637.xlsx';
 

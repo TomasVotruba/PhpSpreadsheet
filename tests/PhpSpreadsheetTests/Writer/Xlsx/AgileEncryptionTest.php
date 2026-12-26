@@ -15,7 +15,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Exception as WriterException;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx;
 use PHPUnit\Framework\TestCase;
 
-class AgileEncryptionTest extends TestCase
+final class AgileEncryptionTest extends TestCase
 {
     public function testWriterUsesConfiguredEncryptionProfile(): void
     {

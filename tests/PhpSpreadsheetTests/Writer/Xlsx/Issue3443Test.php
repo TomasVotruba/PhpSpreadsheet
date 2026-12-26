@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Style\Alignment;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class Issue3443Test extends AbstractFunctional
+final class Issue3443Test extends AbstractFunctional
 {
     public function testNonDefaultAlign(): void
     {

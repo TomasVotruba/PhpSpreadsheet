@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Worksheet\PageSetup;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class PageSetupTest extends AbstractFunctional
+final class PageSetupTest extends AbstractFunctional
 {
     private const MARGIN_PRECISION = 0.00000001;
 

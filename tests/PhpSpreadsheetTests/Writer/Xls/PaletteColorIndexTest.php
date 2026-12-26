@@ -14,7 +14,7 @@ use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 use ReflectionClass;
 
-class PaletteColorIndexTest extends TestCase
+final class PaletteColorIndexTest extends TestCase
 {
     private ?Spreadsheet $spreadsheet = null;
 

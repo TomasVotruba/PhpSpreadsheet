@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Statistical;
 
-class SumIfsTest extends AllSetupTeardown
+final class SumIfsTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerSUMIFS')]
     public function testSUMIFS(mixed $expectedResult, mixed ...$args): void

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Financial;
 
-class ReceivedTest extends AllSetupTeardown
+final class ReceivedTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerRECEIVED')]
     public function testRECEIVED(mixed $expectedResult, mixed ...$args): void

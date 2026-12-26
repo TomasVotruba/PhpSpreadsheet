@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 use PHPUnit\Framework\TestCase;
 
-class AbsolutePathTest extends TestCase
+final class AbsolutePathTest extends TestCase
 {
     public static function testPr1869(): void
     {

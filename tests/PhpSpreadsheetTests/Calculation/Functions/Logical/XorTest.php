@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Logical;
 
-class XorTest extends AllSetupTeardown
+final class XorTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerXOR')]
     public function testXOR(mixed $expectedResult, mixed ...$args): void

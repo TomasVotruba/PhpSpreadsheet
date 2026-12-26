@@ -15,7 +15,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Drawing;
 use PhpOffice\PhpSpreadsheet\Worksheet\MemoryDrawing;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class DrawingsTest extends AbstractFunctional
+final class DrawingsTest extends AbstractFunctional
 {
     /**
      * Test save and load XLSX file with drawing on 2nd worksheet.

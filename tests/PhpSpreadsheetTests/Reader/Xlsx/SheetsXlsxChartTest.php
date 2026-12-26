@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\IOFactory;
 use PhpOffice\PhpSpreadsheet\Reader\IReader;
 use PHPUnit\Framework\TestCase;
 
-class SheetsXlsxChartTest extends TestCase
+final class SheetsXlsxChartTest extends TestCase
 {
     public function testLoadSheetsXlsxChart(): void
     {

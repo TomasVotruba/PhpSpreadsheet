@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Exception as PhpSpreadsheetException;
 use PhpOffice\PhpSpreadsheet\Worksheet\SheetView;
 use PHPUnit\Framework\TestCase;
 
-class SheetViewTest extends TestCase
+final class SheetViewTest extends TestCase
 {
     public function testView(): void
     {

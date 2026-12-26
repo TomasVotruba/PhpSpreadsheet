@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class BetaInvTest extends AllSetupTeardown
+final class BetaInvTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerBETAINV')]
     public function testBETAINV(mixed $expectedResult, mixed ...$args): void

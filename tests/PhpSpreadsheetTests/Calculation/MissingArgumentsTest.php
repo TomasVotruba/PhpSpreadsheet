@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Exception as CalcExp;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class MissingArgumentsTest extends TestCase
+final class MissingArgumentsTest extends TestCase
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerMissingArguments')]
     public function testMissingArguments(mixed $expected, string $formula): void

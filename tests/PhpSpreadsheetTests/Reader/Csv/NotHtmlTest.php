@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Csv as CsvReader;
 use PhpOffice\PhpSpreadsheet\Shared\File;
 use PHPUnit\Framework\TestCase;
 
-class NotHtmlTest extends TestCase
+final class NotHtmlTest extends TestCase
 {
     private string $tempFile = '';
 

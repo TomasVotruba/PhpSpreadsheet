@@ -15,7 +15,7 @@ use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class DateDifTest extends TestCase
+final class DateDifTest extends TestCase
 {
     /** @param array<mixed>|int|string $expectedResult */
     #[DataProvider('providerDATEDIF')]

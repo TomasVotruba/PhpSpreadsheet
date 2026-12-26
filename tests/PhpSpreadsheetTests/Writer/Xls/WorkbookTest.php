@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Xls\Workbook;
 use PHPUnit\Framework\TestCase;
 use ReflectionClass;
 
-class WorkbookTest extends TestCase
+final class WorkbookTest extends TestCase
 {
     private Workbook $workbook;
 

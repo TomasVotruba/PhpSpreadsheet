@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Style\Borders;
 use PhpOffice\PhpSpreadsheet\Style\Color;
 use PHPUnit\Framework\TestCase;
 
-class BorderTest extends TestCase
+final class BorderTest extends TestCase
 {
     public function testAllBorders(): void
     {

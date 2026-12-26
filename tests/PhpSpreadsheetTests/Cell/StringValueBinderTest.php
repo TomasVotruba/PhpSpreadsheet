@@ -15,7 +15,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class StringValueBinderTest extends TestCase
+final class StringValueBinderTest extends TestCase
 {
     private \PhpOffice\PhpSpreadsheet\Cell\IValueBinder $valueBinder;
 

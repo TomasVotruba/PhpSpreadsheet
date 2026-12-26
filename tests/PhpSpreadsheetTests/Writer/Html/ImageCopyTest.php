@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Html;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional;
 
-class ImageCopyTest extends Functional\AbstractFunctional
+final class ImageCopyTest extends Functional\AbstractFunctional
 {
     private string $xlsxFile = '';
 

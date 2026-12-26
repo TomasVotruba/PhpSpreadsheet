@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PhpOffice\PhpSpreadsheet\Settings;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class UpperTest extends AllSetupTeardown
+final class UpperTest extends AllSetupTeardown
 {
     #[DataProvider('providerUPPER')]
     public function testUPPER(mixed $expectedResult, mixed $str = 'omitted'): void

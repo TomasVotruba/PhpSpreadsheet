@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Cell\DataValidation;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class Issue5073Test extends TestCase
+final class Issue5073Test extends TestCase
 {
     public function testSecondRangeValidation(): void
     {

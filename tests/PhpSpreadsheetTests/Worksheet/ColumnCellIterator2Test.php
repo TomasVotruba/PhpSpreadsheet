@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\ColumnCellIterator;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class ColumnCellIterator2Test extends TestCase
+final class ColumnCellIterator2Test extends TestCase
 {
     #[DataProvider('providerExistingCell')]
     public function testEndRange(?bool $existing, string $expectedResultFirst, string $expectedResultLast): void

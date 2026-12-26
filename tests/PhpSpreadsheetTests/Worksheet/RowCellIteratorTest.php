@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\RowCellIterator;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\TestCase;
 
-class RowCellIteratorTest extends TestCase
+final class RowCellIteratorTest extends TestCase
 {
     private const CELL_VALUES
         = [

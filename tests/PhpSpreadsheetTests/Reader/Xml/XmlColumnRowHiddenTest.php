@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xml;
 use PhpOffice\PhpSpreadsheet\Reader\Xml;
 use PHPUnit\Framework\TestCase;
 
-class XmlColumnRowHiddenTest extends TestCase
+final class XmlColumnRowHiddenTest extends TestCase
 {
     public function testColumnRowHidden(): void
     {

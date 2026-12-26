@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class Discussion1950Test extends TestCase
+final class Discussion1950Test extends TestCase
 {
     public function testMultipleUnions(): void
     {

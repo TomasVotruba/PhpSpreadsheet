@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class DefinedNameBoolTest extends TestCase
+final class DefinedNameBoolTest extends TestCase
 {
     private string $locale;
 

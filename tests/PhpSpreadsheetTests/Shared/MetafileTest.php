@@ -10,7 +10,7 @@ use PhpOffice\WMF\Exception\WMFException;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class MetafileTest extends TestCase
+final class MetafileTest extends TestCase
 {
     private const DIRECTORY = 'tests/data/Worksheet/Metafile/';
 

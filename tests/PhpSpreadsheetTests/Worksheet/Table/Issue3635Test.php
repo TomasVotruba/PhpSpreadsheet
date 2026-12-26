@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Worksheet\Table;
 
 use PhpOffice\PhpSpreadsheet\Worksheet\Table;
 
-class Issue3635Test extends SetupTeardown
+final class Issue3635Test extends SetupTeardown
 {
     public function testNewExample(): void
     {

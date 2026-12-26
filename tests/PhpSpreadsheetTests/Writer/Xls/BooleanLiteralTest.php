@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Writer\Xls;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class BooleanLiteralTest extends AbstractFunctional
+final class BooleanLiteralTest extends AbstractFunctional
 {
     public function testBooleanLiteral(): void
     {

@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheet\Style\Alignment;
 use PhpOffice\PhpSpreadsheet\Style\Color;
 use PHPUnit\Framework\TestCase;
 
-class CommentTest extends TestCase
+final class CommentTest extends TestCase
 {
     public function testCreateComment(): void
     {

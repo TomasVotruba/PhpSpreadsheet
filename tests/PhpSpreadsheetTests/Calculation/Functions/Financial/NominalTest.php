@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Financial;
 
-class NominalTest extends AllSetupTeardown
+final class NominalTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerNOMINAL')]
     public function testNOMINAL(mixed $expectedResult, mixed ...$args): void

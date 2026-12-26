@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Csv;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class CsvContiguousTest extends TestCase
+final class CsvContiguousTest extends TestCase
 {
     private string $inputFileName = 'samples/Reader/sampleData/example2.csv';
 

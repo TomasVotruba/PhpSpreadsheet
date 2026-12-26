@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xls as XlsWriter;
 use PHPUnit\Framework\TestCase;
 
-class RichTextTest extends TestCase
+final class RichTextTest extends TestCase
 {
     private string $filename = '';
 

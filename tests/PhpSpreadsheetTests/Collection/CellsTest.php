@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\TestCase;
 
-class CellsTest extends TestCase
+final class CellsTest extends TestCase
 {
     public function testCollectionCell(): void
     {

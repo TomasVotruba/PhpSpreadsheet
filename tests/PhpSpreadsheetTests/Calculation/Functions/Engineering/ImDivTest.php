@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PhpOffice\PhpSpreadsheetTests\Custom\ComplexAssert;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class ImDivTest extends ComplexAssert
+final class ImDivTest extends ComplexAssert
 {
     #[DataProvider('providerIMDIV')]
     public function testDirectCallToIMDIV(string $expectedResult, string $dividend, string $divisor): void

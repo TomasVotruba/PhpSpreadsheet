@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Style\Color;
 use PhpOffice\PhpSpreadsheet\Writer\Pdf\Dompdf;
 use PHPUnit\Framework\TestCase;
 
-class HideMergeTest extends TestCase
+final class HideMergeTest extends TestCase
 {
     public function testHideWithMerge(): void
     {

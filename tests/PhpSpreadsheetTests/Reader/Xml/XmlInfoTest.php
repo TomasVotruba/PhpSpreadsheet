@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Exception as ReaderException;
 use PhpOffice\PhpSpreadsheet\Reader\Xml;
 use PHPUnit\Framework\TestCase;
 
-class XmlInfoTest extends TestCase
+final class XmlInfoTest extends TestCase
 {
     public function testListNames(): void
     {

@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class SteyxTest extends AllSetupTeardown
+final class SteyxTest extends AllSetupTeardown
 {
     /**
      * @param mixed[] $xargs

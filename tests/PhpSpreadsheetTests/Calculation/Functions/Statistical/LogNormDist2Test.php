@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class LogNormDist2Test extends AllSetupTeardown
+final class LogNormDist2Test extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerLOGNORMDIST2')]
     public function testLOGNORMDIST2(mixed $expectedResult, mixed ...$args): void

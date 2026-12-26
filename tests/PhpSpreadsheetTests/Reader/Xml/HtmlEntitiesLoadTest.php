@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xml;
 use PhpOffice\PhpSpreadsheet\Reader\Xml as XmlReader;
 use PHPUnit\Framework\TestCase;
 
-class HtmlEntitiesLoadTest extends TestCase
+final class HtmlEntitiesLoadTest extends TestCase
 {
     public function testIssue2157(): void
     {

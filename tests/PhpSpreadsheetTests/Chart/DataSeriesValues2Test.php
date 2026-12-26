@@ -15,7 +15,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class DataSeriesValues2Test extends AbstractFunctional
+final class DataSeriesValues2Test extends AbstractFunctional
 {
     public function readCharts(XlsxReader $reader): void
     {

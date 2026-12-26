@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\TextData;
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class UnicharTest extends AllSetupTeardown
+final class UnicharTest extends AllSetupTeardown
 {
     #[DataProvider('providerCHAR')]
     public function testCHAR(mixed $expectedResult, mixed $character = 'omitted'): void

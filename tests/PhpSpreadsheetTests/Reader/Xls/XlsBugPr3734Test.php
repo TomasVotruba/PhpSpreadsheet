@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xls;
 use PhpOffice\PhpSpreadsheet\IOFactory;
 use PHPUnit\Framework\TestCase;
 
-class XlsBugPr3734Test extends TestCase
+final class XlsBugPr3734Test extends TestCase
 {
     /**
      * Test XLS file including data with missing fonts?

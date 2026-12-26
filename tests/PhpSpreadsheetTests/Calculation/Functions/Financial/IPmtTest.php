@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Financial;
 
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class IPmtTest extends AllSetupTeardown
+final class IPmtTest extends AllSetupTeardown
 {
     /** @param mixed[] $args */
     #[DataProvider('providerIPMT')]

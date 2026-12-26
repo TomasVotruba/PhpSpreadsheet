@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\TestCase;
 
-class CheckBoxStyleTest extends TestCase
+final class CheckBoxStyleTest extends TestCase
 {
     private string $outputFile = '';
 

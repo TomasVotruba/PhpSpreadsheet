@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Drawing;
 use PhpOffice\PhpSpreadsheet\Writer\Html as HtmlWriter;
 use PHPUnit\Framework\TestCase;
 
-class ImageEmbedTest extends TestCase
+final class ImageEmbedTest extends TestCase
 {
     public function testImageEmbed(): void
     {

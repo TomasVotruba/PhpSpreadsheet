@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Worksheet\Table;
 
 use PhpOffice\PhpSpreadsheet\Worksheet\Table;
 
-class RemoveTableTest extends SetupTeardown
+final class RemoveTableTest extends SetupTeardown
 {
     private const INITIAL_RANGE = 'H2:O256';
 

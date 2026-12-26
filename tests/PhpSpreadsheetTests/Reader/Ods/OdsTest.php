@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Style\Font;
 use PHPUnit\Framework\TestCase;
 
-class OdsTest extends TestCase
+final class OdsTest extends TestCase
 {
     private const ODS_TEST_FILE = 'samples/templates/OOCalcTest.ods';
 

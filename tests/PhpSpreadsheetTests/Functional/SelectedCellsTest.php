@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Functional;
 
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 
-class SelectedCellsTest extends AbstractFunctional
+final class SelectedCellsTest extends AbstractFunctional
 {
     public static function providerFormats(): array
     {

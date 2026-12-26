@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Worksheet;
 use PhpOffice\PhpSpreadsheet\Worksheet\PageMargins;
 use PHPUnit\Framework\TestCase;
 
-class PageMarginsTest extends TestCase
+final class PageMarginsTest extends TestCase
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerPointsAndInches')]
     public function testPointsToInches(float $value, float $expectedResult): void

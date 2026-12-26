@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Html as HtmlWriter;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class Secm9g5Test extends TestCase
+final class Secm9g5Test extends TestCase
 {
     public static function testCrazyFontName(): void
     {

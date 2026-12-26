@@ -18,7 +18,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\Attributes\DataProvider;
 use ZipArchive;
 
-class DecorativeDrawingTest extends AbstractFunctional
+final class DecorativeDrawingTest extends AbstractFunctional
 {
     private static function spreadsheet(): Spreadsheet
     {

@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\ColumnDimension;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class PreCalcTest extends AbstractFunctional
+final class PreCalcTest extends AbstractFunctional
 {
     private string $outfile = '';
 

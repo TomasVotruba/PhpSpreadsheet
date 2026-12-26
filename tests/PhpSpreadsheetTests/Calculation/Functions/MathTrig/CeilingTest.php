@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class CeilingTest extends AllSetupTeardown
+final class CeilingTest extends AllSetupTeardown
 {
     #[DataProvider('providerCEILING')]
     public function testCEILING(mixed $expectedResult, string $formula): void

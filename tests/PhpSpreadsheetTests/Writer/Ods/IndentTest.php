@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Ods;
 use PhpOffice\PhpSpreadsheet\Writer\Ods\Content;
 use PHPUnit\Framework\TestCase;
 
-class IndentTest extends TestCase
+final class IndentTest extends TestCase
 {
     private string $compatibilityMode;
 

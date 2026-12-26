@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Html;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class ColumnDimension2Test extends AbstractFunctional
+final class ColumnDimension2Test extends AbstractFunctional
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerType')]
     public function testSetsAndDefaults(string $type): void

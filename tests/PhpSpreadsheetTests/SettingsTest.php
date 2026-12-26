@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Exception as SpException;
 use PhpOffice\PhpSpreadsheet\Settings;
 use PHPUnit\Framework\TestCase;
 
-class SettingsTest extends TestCase
+final class SettingsTest extends TestCase
 {
     protected function tearDown(): void
     {

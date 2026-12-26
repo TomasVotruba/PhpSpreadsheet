@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class ArabicTest extends AllSetupTeardown
+final class ArabicTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerARABIC')]
     public function testARABIC(mixed $expectedResult, string $romanNumeral): void

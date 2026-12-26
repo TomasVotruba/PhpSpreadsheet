@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 
 use PhpOffice\PhpSpreadsheet\Calculation\MathTrig\MatrixFunctions;
 
-class MUnitTest extends AllSetupTeardown
+final class MUnitTest extends AllSetupTeardown
 {
     const MU_PRECISION = 1.0E-12;
 

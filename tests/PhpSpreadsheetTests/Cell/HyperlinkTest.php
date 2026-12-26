@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Cell;
 use PhpOffice\PhpSpreadsheet\Cell\Hyperlink;
 use PHPUnit\Framework\TestCase;
 
-class HyperlinkTest extends TestCase
+final class HyperlinkTest extends TestCase
 {
     public function testGetUrl(): void
     {

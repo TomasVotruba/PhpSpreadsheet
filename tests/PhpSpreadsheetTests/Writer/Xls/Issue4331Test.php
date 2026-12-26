@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Writer\Xls;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class Issue4331Test extends AbstractFunctional
+final class Issue4331Test extends AbstractFunctional
 {
     public function testIssue4331(): void
     {

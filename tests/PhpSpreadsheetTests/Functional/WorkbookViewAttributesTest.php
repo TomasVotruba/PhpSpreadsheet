@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Functional;
 
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 
-class WorkbookViewAttributesTest extends AbstractFunctional
+final class WorkbookViewAttributesTest extends AbstractFunctional
 {
     public static function providerFormats(): array
     {

@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Information\Value;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class IsLogicalTest extends TestCase
+final class IsLogicalTest extends TestCase
 {
     public function testIsLogicalNoArgument(): void
     {

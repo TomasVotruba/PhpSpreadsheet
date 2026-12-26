@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Cell\DataValidation;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class DataValidationTest extends AbstractFunctional
+final class DataValidationTest extends AbstractFunctional
 {
     public function testWholeRow(): void
     {

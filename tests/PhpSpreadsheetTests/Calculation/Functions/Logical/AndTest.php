@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Logical;
 
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class AndTest extends AllSetupTeardown
+final class AndTest extends AllSetupTeardown
 {
     #[DataProvider('providerAND')]
     public function testAND(mixed $expectedResult, mixed ...$args): void

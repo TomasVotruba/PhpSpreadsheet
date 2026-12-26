@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class ColumnIteratorEmptyTest extends TestCase
+final class ColumnIteratorEmptyTest extends TestCase
 {
     private static function getPopulatedSheet(Spreadsheet $spreadsheet): Worksheet
     {

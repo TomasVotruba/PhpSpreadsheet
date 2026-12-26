@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Drawing;
 use PhpOffice\PhpSpreadsheet\Writer\Html;
 use PhpOffice\PhpSpreadsheetTests\Functional;
 
-class ExtendForChartsAndImagesTest extends Functional\AbstractFunctional
+final class ExtendForChartsAndImagesTest extends Functional\AbstractFunctional
 {
     public function testEmptySheet(): void
     {

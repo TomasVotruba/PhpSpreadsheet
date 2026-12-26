@@ -10,7 +10,7 @@ use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
 // TODO Run test in spreadsheet context.
-class TrendTest extends TestCase
+final class TrendTest extends TestCase
 {
     /**
      * @param mixed[] $yValues

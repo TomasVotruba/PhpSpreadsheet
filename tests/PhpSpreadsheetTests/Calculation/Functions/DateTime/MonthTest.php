@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class MonthTest extends TestCase
+final class MonthTest extends TestCase
 {
     #[DataProvider('providerMONTH')]
     public function testDirectCallToMONTH(mixed $expectedResultExcel, mixed ...$args): void

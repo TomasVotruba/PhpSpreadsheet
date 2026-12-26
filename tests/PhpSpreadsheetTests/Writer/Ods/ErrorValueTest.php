@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Ods as OdsWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class ErrorValueTest extends AbstractFunctional
+final class ErrorValueTest extends AbstractFunctional
 {
     #[DataProvider('providerErrorValues')]
     public function testErrorValue(string $error): void

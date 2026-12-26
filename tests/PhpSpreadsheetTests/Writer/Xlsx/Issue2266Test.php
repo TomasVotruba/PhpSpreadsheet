@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Writer\Xlsx;
 use PhpOffice\PhpSpreadsheet\Reader\Xlsx as Reader;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class Issue2266Test extends AbstractFunctional
+final class Issue2266Test extends AbstractFunctional
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerType')]
     public function testIssue2266(string $type): void

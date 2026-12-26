@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Writer\Xlsx;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class ThemeFontsTest extends AbstractFunctional
+final class ThemeFontsTest extends AbstractFunctional
 {
     public function testFont2(): void
     {

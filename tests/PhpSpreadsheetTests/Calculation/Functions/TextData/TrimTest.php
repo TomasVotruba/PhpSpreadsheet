@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\TextData;
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class TrimTest extends AllSetupTeardown
+final class TrimTest extends AllSetupTeardown
 {
     #[DataProvider('providerTRIM')]
     public function testTRIM(mixed $expectedResult, mixed $character = 'omitted'): void

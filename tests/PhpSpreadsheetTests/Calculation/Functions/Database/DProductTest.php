@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\Helpers as DateTimeHelper
 use PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class DProductTest extends SetupTeardownDatabases
+final class DProductTest extends SetupTeardownDatabases
 {
     /**
      * @param mixed[] $database

@@ -7,7 +7,7 @@ use PhpOffice\PhpSpreadsheet\Exception;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class CellArrayFormulaTest extends TestCase
+final class CellArrayFormulaTest extends TestCase
 {
     protected bool $skipUpdateInSpillageRange = true;
 

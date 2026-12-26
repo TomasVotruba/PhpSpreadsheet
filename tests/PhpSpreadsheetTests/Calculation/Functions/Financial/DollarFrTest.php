@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Financial;
 
-class DollarFrTest extends AllSetupTeardown
+final class DollarFrTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerDOLLARFR')]
     public function testDOLLARFR(mixed $expectedResult, mixed ...$args): void

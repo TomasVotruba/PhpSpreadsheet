@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
-class StDevPTest extends AllSetupTeardown
+final class StDevPTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerSTDEVP')]
     public function testSTDEVP(mixed $expectedResult, mixed ...$args): void

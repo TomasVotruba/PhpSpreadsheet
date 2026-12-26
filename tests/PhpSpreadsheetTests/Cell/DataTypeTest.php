@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Cell\DataType;
 use PhpOffice\PhpSpreadsheet\RichText\RichText;
 use PHPUnit\Framework\TestCase;
 
-class DataTypeTest extends TestCase
+final class DataTypeTest extends TestCase
 {
     public function testGetErrorCodes(): void
     {

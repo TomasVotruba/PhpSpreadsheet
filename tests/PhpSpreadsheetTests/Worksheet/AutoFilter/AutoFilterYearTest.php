@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\AutoFilter\Column;
 use PhpOffice\PhpSpreadsheet\Worksheet\AutoFilter\Column\Rule;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class AutoFilterYearTest extends SetupTeardown
+final class AutoFilterYearTest extends SetupTeardown
 {
     public static function providerYear(): array
     {

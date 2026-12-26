@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\NamedRange;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class NonLatinFormulasTest extends AbstractFunctional
+final class NonLatinFormulasTest extends AbstractFunctional
 {
     public function testNonLatin(): void
     {

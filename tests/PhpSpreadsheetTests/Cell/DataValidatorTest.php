@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\NamedRange;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class DataValidatorTest extends TestCase
+final class DataValidatorTest extends TestCase
 {
     public function testNoValidation(): void
     {

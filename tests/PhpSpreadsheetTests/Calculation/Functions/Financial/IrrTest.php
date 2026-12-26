@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Financial;
 
 use PhpOffice\PhpSpreadsheet\Shared\StringHelper;
 
-class IrrTest extends AllSetupTeardown
+final class IrrTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerIRR')]
     public function testIRR(mixed $expectedResult, mixed $values = null, mixed $guess = null): void

@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Ods;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class MultiLineCommentTest extends AbstractFunctional
+final class MultiLineCommentTest extends AbstractFunctional
 {
     public function testMultipleParagraphs(): void
     {

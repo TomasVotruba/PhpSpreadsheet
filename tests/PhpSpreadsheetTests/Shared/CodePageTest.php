@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Shared\CodePage;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class CodePageTest extends TestCase
+final class CodePageTest extends TestCase
 {
     /**
      * @param string|string[] $expectedResult

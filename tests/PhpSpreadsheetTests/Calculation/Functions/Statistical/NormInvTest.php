@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class NormInvTest extends AllSetupTeardown
+final class NormInvTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerNORMINV')]
     public function testNORMINV(mixed $expectedResult, mixed ...$args): void

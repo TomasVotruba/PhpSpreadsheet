@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Worksheet\ColumnDimension;
 use PHPUnit\Framework\TestCase;
 
-class ColumnDimensionTest extends TestCase
+final class ColumnDimensionTest extends TestCase
 {
     public function testInstantiateColumnDimensionDefault(): void
     {

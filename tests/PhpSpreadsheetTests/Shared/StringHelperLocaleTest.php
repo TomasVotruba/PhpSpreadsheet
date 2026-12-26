@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Shared;
 use PhpOffice\PhpSpreadsheet\Shared\StringHelper;
 use PHPUnit\Framework\TestCase;
 
-class StringHelperLocaleTest extends TestCase
+final class StringHelperLocaleTest extends TestCase
 {
     /**
      * @var false|string

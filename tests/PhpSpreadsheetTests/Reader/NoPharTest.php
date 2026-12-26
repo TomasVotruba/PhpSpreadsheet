@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Shared\File;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class NoPharTest extends TestCase
+final class NoPharTest extends TestCase
 {
     /**
      * @param class-string<IReader> $readerx

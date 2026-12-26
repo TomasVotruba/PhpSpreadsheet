@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\DateParts;
 use PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\TimeParts;
 use PHPUnit\Framework\TestCase;
 
-class TodayTest extends TestCase
+final class TodayTest extends TestCase
 {
     private function assertions(DateTimeImmutable $dtStart, mixed $result): void
     {

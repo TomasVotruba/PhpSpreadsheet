@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Logical;
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class NotTest extends AllSetupTeardown
+final class NotTest extends AllSetupTeardown
 {
     #[DataProvider('providerNOT')]
     public function testNOT(mixed $expectedResult, mixed ...$args): void

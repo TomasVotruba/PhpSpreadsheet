@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Exception as ReaderException;
 use PhpOffice\PhpSpreadsheet\Reader\Ods;
 use PHPUnit\Framework\TestCase;
 
-class InvalidFileTest extends TestCase
+final class InvalidFileTest extends TestCase
 {
     public function testInvalidFileLoad(): void
     {

@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 use PHPUnit\Framework\TestCase;
 
-class ColorTabTest extends TestCase
+final class ColorTabTest extends TestCase
 {
     public function testIssue2316(): void
     {

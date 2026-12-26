@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Cell\Coordinate;
 use PhpOffice\PhpSpreadsheet\NamedRange;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class HLookupTest extends AllSetupTeardown
+final class HLookupTest extends AllSetupTeardown
 {
     /** @param mixed[] $values */
     #[DataProvider('providerHLOOKUP')]

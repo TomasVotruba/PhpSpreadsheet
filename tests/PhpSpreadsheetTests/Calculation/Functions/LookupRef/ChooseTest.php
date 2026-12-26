@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\LookupRef;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class ChooseTest extends TestCase
+final class ChooseTest extends TestCase
 {
     #[DataProvider('providerCHOOSE')]
     public function testCHOOSE(mixed $expectedResult, mixed ...$args): void

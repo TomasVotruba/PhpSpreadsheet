@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Exception as SpreadsheetException;
 use PhpOffice\PhpSpreadsheet\Reader\Xml as XmlReader;
 use PHPUnit\Framework\TestCase;
 
-class RowDimensionTest extends TestCase
+final class RowDimensionTest extends TestCase
 {
     public function testRowDimension(): void
     {

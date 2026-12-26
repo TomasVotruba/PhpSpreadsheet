@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Web;
 use PhpOffice\PhpSpreadsheet\Calculation\Web\Service;
 use PHPUnit\Framework\TestCase;
 
-class UrlEncodeTest extends TestCase
+final class UrlEncodeTest extends TestCase
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerURLENCODE')]
     public function testURLENCODE(string $expectedResult, mixed $text): void

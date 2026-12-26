@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Style\Border;
 use PhpOffice\PhpSpreadsheet\Style\Conditional;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class ConditionalBorderTest extends AbstractFunctional
+final class ConditionalBorderTest extends AbstractFunctional
 {
     public function testFormulas(): void
     {

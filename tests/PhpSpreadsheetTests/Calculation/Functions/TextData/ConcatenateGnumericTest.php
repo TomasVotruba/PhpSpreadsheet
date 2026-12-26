@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\TextData;
 
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 
-class ConcatenateGnumericTest extends AllSetupTeardown
+final class ConcatenateGnumericTest extends AllSetupTeardown
 {
     /**
      * Gnumeric, unlike Excel or LibreOffice, implements CONCATENATE like CONCAT.

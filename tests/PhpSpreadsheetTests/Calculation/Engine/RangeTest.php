@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class RangeTest extends TestCase
+final class RangeTest extends TestCase
 {
     private ?Spreadsheet $spreadSheet = null;
 

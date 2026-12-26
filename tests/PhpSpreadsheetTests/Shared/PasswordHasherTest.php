@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Exception as SpException;
 use PhpOffice\PhpSpreadsheet\Shared\PasswordHasher;
 use PHPUnit\Framework\TestCase;
 
-class PasswordHasherTest extends TestCase
+final class PasswordHasherTest extends TestCase
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerHashPassword')]
     public function testHashPassword(

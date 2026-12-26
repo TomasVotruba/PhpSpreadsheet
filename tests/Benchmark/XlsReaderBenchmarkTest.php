@@ -20,7 +20,7 @@ use PHPUnit\Framework\TestCase;
  * Run with: vendor/bin/phpunit --testsuite Benchmark --filter XlsReaderBenchmarkTest --stderr
  */
 #[Group('benchmark')]
-class XlsReaderBenchmarkTest extends TestCase
+final class XlsReaderBenchmarkTest extends TestCase
 {
     private const XLS_FIXTURES_DIR = 'tests/data/Reader/XLS';
 

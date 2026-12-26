@@ -6,7 +6,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class OldCalculatedTest extends AbstractFunctional
+final class OldCalculatedTest extends AbstractFunctional
 {
     #[DataProvider('oldCalcProvider')]
     public function testOldCalc(

@@ -17,7 +17,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\TestCase;
 
-class Charts32CatAxValAxTest extends TestCase
+final class Charts32CatAxValAxTest extends TestCase
 {
     // These tests can only be performed by examining xml.
     // They are based on sample 33_Chart_Create_Scatter2.

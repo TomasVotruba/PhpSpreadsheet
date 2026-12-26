@@ -13,7 +13,7 @@ use PhpOffice\PhpSpreadsheet\Style\Fill;
 use PhpOffice\PhpSpreadsheet\Style\Font;
 use PHPUnit\Framework\TestCase;
 
-class XmlStylesTest extends TestCase
+final class XmlStylesTest extends TestCase
 {
     public function testBorders(): void
     {

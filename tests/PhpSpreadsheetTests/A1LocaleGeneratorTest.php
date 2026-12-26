@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PhpOffice\PhpSpreadsheetInfra\LocaleGenerator;
 use PHPUnit\Framework\TestCase;
 
-class A1LocaleGeneratorTest extends TestCase
+final class A1LocaleGeneratorTest extends TestCase
 {
     public function testLocaleGenerator(): void
     {

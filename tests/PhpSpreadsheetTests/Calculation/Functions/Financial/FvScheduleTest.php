@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Financial;
 
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class FvScheduleTest extends AllSetupTeardown
+final class FvScheduleTest extends AllSetupTeardown
 {
     /** @param null|mixed[] $schedule */
     #[DataProvider('providerFVSCHEDULE')]

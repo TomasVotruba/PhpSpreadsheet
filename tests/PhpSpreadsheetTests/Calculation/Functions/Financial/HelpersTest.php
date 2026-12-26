@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Financial;
 use PhpOffice\PhpSpreadsheet\Calculation\Financial\Helpers;
 use PHPUnit\Framework\TestCase;
 
-class HelpersTest extends TestCase
+final class HelpersTest extends TestCase
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerDaysPerYear')]
     public function testDaysPerYear(mixed $expectedResult, int $year, int|string $basis): void

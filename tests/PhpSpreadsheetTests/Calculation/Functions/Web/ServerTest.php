@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\Process\Process;
 
-class ServerTest extends TestCase
+final class ServerTest extends TestCase
 {
     private static Process $httpServer;
 

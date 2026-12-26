@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\TestCase;
 
-class PageBreakTest extends TestCase
+final class PageBreakTest extends TestCase
 {
     public function testBreaksString(): void
     {

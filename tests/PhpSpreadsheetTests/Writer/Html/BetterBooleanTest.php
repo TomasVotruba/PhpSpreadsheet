@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Html as HtmlWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional;
 
-class BetterBooleanTest extends Functional\AbstractFunctional
+final class BetterBooleanTest extends Functional\AbstractFunctional
 {
     private string $locale;
 

@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\TextData;
 use PhpOffice\PhpSpreadsheet\Calculation\TextData\Format;
 use PhpOffice\PhpSpreadsheet\RichText\RichText;
 
-class ValueToTextTest extends AllSetupTeardown
+final class ValueToTextTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerVALUE')]
     public function testVALUETOTEXT(mixed $expectedResult, mixed $value, int|string $format): void

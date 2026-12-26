@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class BinomDistTest extends AllSetupTeardown
+final class BinomDistTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerBINOMDIST')]
     public function testBINOMDIST(mixed $expectedResult, mixed ...$args): void

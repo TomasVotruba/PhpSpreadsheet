@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Worksheet\AutoFilter;
 
-class DeleteAutoFilterTest extends SetupTeardown
+final class DeleteAutoFilterTest extends SetupTeardown
 {
     public function testDelete(): void
     {

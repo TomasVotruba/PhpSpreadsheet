@@ -13,7 +13,7 @@ use PHPUnit\Framework\TestCase;
 // All tests must run in separate process due to ini_set,
 // which is needed because xdebug may fail the test prematurely.
 #[Attributes\RunTestsInSeparateProcesses]
-class EscherNestingTest extends TestCase
+final class EscherNestingTest extends TestCase
 {
     private const INI_NESTING = 'xdebug.max_nesting_level';
     private const NEW_VALUE = '1024';

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
-class VarPATest extends AllSetupTeardown
+final class VarPATest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerVARPA')]
     public function testVARPA(mixed $expectedResult, mixed ...$args): void

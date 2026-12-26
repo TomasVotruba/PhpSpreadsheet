@@ -13,7 +13,7 @@ use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class IsoWeekNumTest extends TestCase
+final class IsoWeekNumTest extends TestCase
 {
     private int $excelCalendar;
 

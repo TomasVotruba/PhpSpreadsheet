@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PhpOffice\PhpSpreadsheetTests\Custom\ComplexAssert;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class ImCschTest extends ComplexAssert
+final class ImCschTest extends ComplexAssert
 {
     #[DataProvider('providerIMCSCH')]
     public function testDirectCallToIMCSCH(float|string $expectedResult, string $arg): void

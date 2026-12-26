@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\TestCase;
 
-class StylesWriterTest extends TestCase
+final class StylesWriterTest extends TestCase
 {
     public function testStylesWriter(): void
     {

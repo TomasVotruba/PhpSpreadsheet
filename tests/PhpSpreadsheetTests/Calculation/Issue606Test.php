@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class Issue606Test extends TestCase
+final class Issue606Test extends TestCase
 {
     public function testIssue606(): void
     {

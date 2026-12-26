@@ -20,7 +20,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\Attributes\DataProvider;
 use ZipArchive;
 
-class MetafileTest extends AbstractFunctional
+final class MetafileTest extends AbstractFunctional
 {
     private const DIRECTORY = 'tests/data/Worksheet/Metafile/';
 

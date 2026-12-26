@@ -14,7 +14,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as WriterXlsx;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class TypeAttributePreservationTest extends AbstractFunctional
+final class TypeAttributePreservationTest extends AbstractFunctional
 {
     protected function setUp(): void
     {

@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\LookupRef;
 use PhpOffice\PhpSpreadsheet\Shared\StringHelper;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class TransposeOnSpreadsheetTest extends AllSetupTeardown
+final class TransposeOnSpreadsheetTest extends AllSetupTeardown
 {
     #[DataProvider('providerTRANSPOSE')]
     public function testTRANSPOSE(mixed $expectedResult, mixed $matrix): void

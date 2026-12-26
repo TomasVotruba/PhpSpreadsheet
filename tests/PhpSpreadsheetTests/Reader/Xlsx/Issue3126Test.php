@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Shared\File;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\TestCase;
 
-class Issue3126Test extends TestCase
+final class Issue3126Test extends TestCase
 {
     public function testReloadXlsxWorkbookProperties(): void
     {

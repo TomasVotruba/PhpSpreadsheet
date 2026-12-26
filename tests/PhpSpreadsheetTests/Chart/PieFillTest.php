@@ -16,7 +16,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class PieFillTest extends AbstractFunctional
+final class PieFillTest extends AbstractFunctional
 {
     public function readCharts(XlsxReader $reader): void
     {

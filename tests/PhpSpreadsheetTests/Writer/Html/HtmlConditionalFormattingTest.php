@@ -14,7 +14,7 @@ use PhpOffice\PhpSpreadsheet\Style\ConditionalFormatting\ConditionalFormatValueO
 use PhpOffice\PhpSpreadsheet\Writer\Html as HtmlWriter;
 use PHPUnit\Framework\TestCase;
 
-class HtmlConditionalFormattingTest extends TestCase
+final class HtmlConditionalFormattingTest extends TestCase
 {
     private string $data = '';
 

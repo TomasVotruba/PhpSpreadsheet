@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Cell\AddressHelper;
 use PhpOffice\PhpSpreadsheet\Exception;
 use PHPUnit\Framework\TestCase;
 
-class AddressHelperTest extends TestCase
+final class AddressHelperTest extends TestCase
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerR1C1ConversionToA1Absolute')]
     public function testR1C1ConversionToA1Absolute(string $expectedValue, string $address): void

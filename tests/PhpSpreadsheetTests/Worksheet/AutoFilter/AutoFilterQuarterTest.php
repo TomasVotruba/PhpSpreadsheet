@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\AutoFilter\Column\Rule;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class AutoFilterQuarterTest extends SetupTeardown
+final class AutoFilterQuarterTest extends SetupTeardown
 {
     public static function providerQuarter(): array
     {

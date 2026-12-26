@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Worksheet;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class ColumnRowStyleTest extends TestCase
+final class ColumnRowStyleTest extends TestCase
 {
     public function testColumnStyle(): void
     {

@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Exception as ReaderException;
 use PhpOffice\PhpSpreadsheet\Reader\Ods;
 use PHPUnit\Framework\TestCase;
 
-class BadRepeatsTest extends TestCase
+final class BadRepeatsTest extends TestCase
 {
     public function testBadRepeatedColsRead(): void
     {

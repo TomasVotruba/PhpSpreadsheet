@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class ParseFormulaTest extends TestCase
+final class ParseFormulaTest extends TestCase
 {
     /** @param mixed[] $expectedStack */
     #[DataProvider('providerBinaryOperations')]

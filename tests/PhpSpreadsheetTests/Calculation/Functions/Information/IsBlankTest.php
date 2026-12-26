@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Information\Value;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class IsBlankTest extends TestCase
+final class IsBlankTest extends TestCase
 {
     public function testIsBlankNoArgument(): void
     {

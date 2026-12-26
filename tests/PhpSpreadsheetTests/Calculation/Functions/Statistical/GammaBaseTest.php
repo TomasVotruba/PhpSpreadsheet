@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 use PhpOffice\PhpSpreadsheet\Calculation\Statistical\Distributions\GammaBase;
 use PHPUnit\Framework\TestCase;
 
-class GammaBaseTest extends TestCase
+final class GammaBaseTest extends TestCase
 {
     // incompleteGamma() has no remaining callers in this codebase (it is kept for
     // BC), so exercise it directly against reference values from mpmath's

@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Cell\Coordinate;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class MultipleRangeTest extends TestCase
+final class MultipleRangeTest extends TestCase
 {
     public function testMultipleRange(): void
     {

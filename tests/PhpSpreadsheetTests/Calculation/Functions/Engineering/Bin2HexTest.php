@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
 use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class Bin2HexTest extends AllSetupTeardown
+final class Bin2HexTest extends AllSetupTeardown
 {
     #[DataProvider('providerBIN2HEX')]
     public function testDirectCallToBIN2HEX(mixed $expectedResult, bool|float|int|string $value, null|float|int|string $digits = null): void

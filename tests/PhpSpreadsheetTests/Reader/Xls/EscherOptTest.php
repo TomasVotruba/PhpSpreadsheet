@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Shared\Escher\DgContainer\SpgrContainer\SpContainer
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class EscherOptTest extends TestCase
+final class EscherOptTest extends TestCase
 {
     private function loadProperties(int $count, string $payload): SpContainer
     {

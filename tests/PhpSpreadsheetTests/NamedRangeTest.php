@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\TestCase;
 
-class NamedRangeTest extends TestCase
+final class NamedRangeTest extends TestCase
 {
     private Spreadsheet $spreadsheet;
 

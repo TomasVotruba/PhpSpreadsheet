@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Worksheet\PageSetup;
 use PHPUnit\Framework\TestCase;
 
-class PrintArea2Test extends TestCase
+final class PrintArea2Test extends TestCase
 {
     private Spreadsheet $spreadsheet;
 

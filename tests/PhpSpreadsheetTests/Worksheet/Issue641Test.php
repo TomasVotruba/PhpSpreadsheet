@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Worksheet;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class Issue641Test extends TestCase
+final class Issue641Test extends TestCase
 {
     /**
      * Problem cloning sheet referred to in formulas.

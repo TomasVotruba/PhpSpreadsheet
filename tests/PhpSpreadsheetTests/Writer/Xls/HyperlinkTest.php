@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Writer\Xls;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class HyperlinkTest extends AbstractFunctional
+final class HyperlinkTest extends AbstractFunctional
 {
     public function testHyperlink(): void
     {

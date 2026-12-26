@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Information;
 use PhpOffice\PhpSpreadsheet\Calculation\Information\Value;
 use PHPUnit\Framework\TestCase;
 
-class NTest extends TestCase
+final class NTest extends TestCase
 {
     public function testNNoArgument(): void
     {

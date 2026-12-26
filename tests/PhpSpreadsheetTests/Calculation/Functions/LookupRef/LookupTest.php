@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class LookupTest extends TestCase
+final class LookupTest extends TestCase
 {
     #[DataProvider('providerLOOKUP')]
     public function testLOOKUP(mixed $expectedResult, mixed ...$args): void

@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xls;
 use PhpOffice\PhpSpreadsheet\Reader\Xls;
 use PHPUnit\Framework\TestCase;
 
-class Issue2463Test extends TestCase
+final class Issue2463Test extends TestCase
 {
     public function testNoUnknownIndexNotice(): void
     {

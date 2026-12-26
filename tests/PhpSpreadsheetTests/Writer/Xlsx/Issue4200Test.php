@@ -13,7 +13,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\TestCase;
 use ZipArchive;
 
-class Issue4200Test extends TestCase
+final class Issue4200Test extends TestCase
 {
     private string $outputFile = '';
 

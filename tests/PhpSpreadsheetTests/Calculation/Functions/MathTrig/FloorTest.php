@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class FloorTest extends AllSetupTeardown
+final class FloorTest extends AllSetupTeardown
 {
     #[DataProvider('providerFLOOR')]
     public function testFLOOR(mixed $expectedResult, string $formula): void

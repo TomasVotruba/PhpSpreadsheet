@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\TextData;
 
-class ErrorPropagationTest extends AllSetupTeardown
+final class ErrorPropagationTest extends AllSetupTeardown
 {
     public function testErrorPropagation(): void
     {

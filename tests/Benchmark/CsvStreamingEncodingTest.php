@@ -18,7 +18,7 @@ use PHPUnit\Framework\TestCase;
  * Verifies that encoding conversion produces correct results when
  * processing files in chunks rather than loading them entirely into memory.
  */
-class CsvStreamingEncodingTest extends TestCase
+final class CsvStreamingEncodingTest extends TestCase
 {
     private string $whichCsv = 'CsvChunk';
     //private string $whichCsv = 'CsvIconv2';

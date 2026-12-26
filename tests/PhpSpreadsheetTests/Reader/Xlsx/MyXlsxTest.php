@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xlsx;
 
 use PHPUnit\Framework\TestCase;
 
-class MyXlsxTest extends TestCase
+final class MyXlsxTest extends TestCase
 {
     public function testCustomSpreadsheetCustomLoader(): void
     {

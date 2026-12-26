@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xls;
 use PhpOffice\PhpSpreadsheet\Reader\Xls;
 use PHPUnit\Framework\TestCase;
 
-class DefinedNameTest extends TestCase
+final class DefinedNameTest extends TestCase
 {
     public function testAbsoluteNamedRanges(): void
     {

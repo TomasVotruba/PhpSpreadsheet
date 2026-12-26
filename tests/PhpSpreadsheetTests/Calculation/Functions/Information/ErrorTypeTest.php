@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class ErrorTypeTest extends TestCase
+final class ErrorTypeTest extends TestCase
 {
     public function testErrorTypeNoArgument(): void
     {

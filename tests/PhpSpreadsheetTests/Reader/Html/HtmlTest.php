@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheet\Style\Border;
 use PhpOffice\PhpSpreadsheet\Style\Font;
 use PHPUnit\Framework\TestCase;
 
-class HtmlTest extends TestCase
+final class HtmlTest extends TestCase
 {
     public function testCsvWithAngleBracket(): void
     {

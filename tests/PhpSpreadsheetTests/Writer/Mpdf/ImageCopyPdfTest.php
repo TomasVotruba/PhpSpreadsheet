@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Pdf\Mpdf;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional;
 
-class ImageCopyPdfTest extends Functional\AbstractFunctional
+final class ImageCopyPdfTest extends Functional\AbstractFunctional
 {
     private string $xlsxFile = '';
 

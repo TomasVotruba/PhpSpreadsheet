@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xml;
 use PhpOffice\PhpSpreadsheet\Reader\Xml;
 use PHPUnit\Framework\TestCase;
 
-class Issue4448Test extends TestCase
+final class Issue4448Test extends TestCase
 {
     private static string $testbook = 'tests/data/Reader/Xml/issue.4448.xml';
 

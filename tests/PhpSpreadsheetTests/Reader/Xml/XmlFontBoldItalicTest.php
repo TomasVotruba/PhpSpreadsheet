@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xml;
 use PhpOffice\PhpSpreadsheet\Reader\Xml;
 use PHPUnit\Framework\TestCase;
 
-class XmlFontBoldItalicTest extends TestCase
+final class XmlFontBoldItalicTest extends TestCase
 {
     public function testFontBoldItalic(): void
     {

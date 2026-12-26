@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class GammaLnTest extends AllSetupTeardown
+final class GammaLnTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerGAMMALN')]
     public function testGAMMALN(mixed $expectedResult, mixed ...$args): void

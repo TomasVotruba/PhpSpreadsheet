@@ -7,7 +7,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Pdf\TcpdfNoDie;
 use PHPUnit\Framework\Attributes;
 
-class NoDieTest extends \PHPUnit\Framework\TestCase
+final class NoDieTest extends \PHPUnit\Framework\TestCase
 {
     private Spreadsheet $spreadsheet;
 

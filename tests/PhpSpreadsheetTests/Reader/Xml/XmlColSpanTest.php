@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xml;
 use PhpOffice\PhpSpreadsheet\Reader\Xml;
 use PHPUnit\Framework\TestCase;
 
-class XmlColSpanTest extends TestCase
+final class XmlColSpanTest extends TestCase
 {
     public function testColSpan(): void
     {

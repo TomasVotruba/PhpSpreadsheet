@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class WorksheetNamedRangesTest extends TestCase
+final class WorksheetNamedRangesTest extends TestCase
 {
     protected function getSpreadsheet(): Spreadsheet
     {

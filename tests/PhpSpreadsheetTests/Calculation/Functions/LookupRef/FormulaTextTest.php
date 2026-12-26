@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\LookupRef\Formula;
 /**
  * Class FormulaTextTest.
  */
-class FormulaTextTest extends AllSetupTeardown
+final class FormulaTextTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerFormulaText')]
     public function testFormulaText(string $expectedResult, mixed $value): void

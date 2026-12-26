@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Database\DVarP;
 use PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class DVarPTest extends SetupTeardownDatabases
+final class DVarPTest extends SetupTeardownDatabases
 {
     /**
      * @param mixed[] $database

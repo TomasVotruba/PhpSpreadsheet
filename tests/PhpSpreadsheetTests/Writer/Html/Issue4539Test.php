@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xlsx as XlsxReader;
 use PhpOffice\PhpSpreadsheet\Writer\Html;
 use PHPUnit\Framework\TestCase;
 
-class Issue4539Test extends TestCase
+final class Issue4539Test extends TestCase
 {
     public function testInlineAndNot(): void
     {

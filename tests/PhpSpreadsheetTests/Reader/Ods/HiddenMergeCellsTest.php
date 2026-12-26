@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Ods;
 use PhpOffice\PhpSpreadsheet\Reader\Ods;
 use PHPUnit\Framework\TestCase;
 
-class HiddenMergeCellsTest extends TestCase
+final class HiddenMergeCellsTest extends TestCase
 {
     private const FILENAME = 'tests/data/Reader/Ods/HiddenMergeCellsTest.ods';
 

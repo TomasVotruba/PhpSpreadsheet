@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xls;
 use PhpOffice\PhpSpreadsheet\Shared\CodePage;
 use PHPUnit\Framework\TestCase;
 
-class InfoNamesTest extends TestCase
+final class InfoNamesTest extends TestCase
 {
     public function testWorksheetNamesBiff5(): void
     {

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\LookupRef;
 
-class IndirectMissingCellTest extends AllSetupTeardown
+final class IndirectMissingCellTest extends AllSetupTeardown
 {
     public function testIssue4330(): void
     {

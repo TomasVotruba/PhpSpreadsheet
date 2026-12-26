@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Pdf\Tcpdf;
 use PHPUnit\Framework\TestCase;
 
-class GridlinesInlineTest extends TestCase
+final class GridlinesInlineTest extends TestCase
 {
     public function testGridlinesInline(): void
     {

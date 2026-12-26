@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Style\Conditional;
 use PhpOffice\PhpSpreadsheet\Style\Style;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class ConditionalLimitsTest extends AbstractFunctional
+final class ConditionalLimitsTest extends AbstractFunctional
 {
     public function testLimits(): void
     {

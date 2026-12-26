@@ -11,7 +11,7 @@ use PHPUnit\Framework\TestCase;
  * There were problems running this test in HtmlTest with PhpUnit 10.
  * This replacement seem to work.
  */
-class HtmlPhpunit10Test extends TestCase
+final class HtmlPhpunit10Test extends TestCase
 {
     private static string $errorString;
 

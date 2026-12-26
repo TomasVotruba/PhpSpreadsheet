@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 use PHPUnit\Framework\Attributes;
 use PHPUnit\Framework\TestCase;
 
-class Issue3553Test extends TestCase
+final class Issue3553Test extends TestCase
 {
     private const DIR1 = 'tests/data/Reader/XLSX';
 

@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class ColumnDimension3Test extends AbstractFunctional
+final class ColumnDimension3Test extends AbstractFunctional
 {
     public function testXlsxDefault(): void
     {

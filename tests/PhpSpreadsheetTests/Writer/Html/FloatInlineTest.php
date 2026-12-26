@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Html as HtmlWriter;
 use PHPUnit\Framework\TestCase;
 
-class FloatInlineTest extends TestCase
+final class FloatInlineTest extends TestCase
 {
     public function testFloatInline(): void
     {

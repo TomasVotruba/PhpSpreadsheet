@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Csv as CsvWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional;
 
-class CsvEnclosureTest extends Functional\AbstractFunctional
+final class CsvEnclosureTest extends Functional\AbstractFunctional
 {
     private const CELL_VALUES = [
         'A1' => '2020-06-03',

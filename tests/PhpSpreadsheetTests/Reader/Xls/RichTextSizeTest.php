@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xls;
 use PhpOffice\PhpSpreadsheet\RichText\RichText;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class RichTextSizeTest extends AbstractFunctional
+final class RichTextSizeTest extends AbstractFunctional
 {
     public function testRichTextRunSize(): void
     {

@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class CellAddressTest extends TestCase
+final class CellAddressTest extends TestCase
 {
     #[DataProvider('providerCreateFromCellAddress')]
     public function testCreateFromCellAddress(

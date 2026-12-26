@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class ModeTest extends TestCase
+final class ModeTest extends TestCase
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerMODE')]
     public function testMODE(mixed $expectedResult, string $str): void

@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class StandardizeTest extends AllSetupTeardown
+final class StandardizeTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerSTANDARDIZE')]
     public function testSTANDARDIZE(mixed $expectedResult, mixed ...$args): void

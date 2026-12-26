@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Cell\DataType;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class StringLengthTest extends TestCase
+final class StringLengthTest extends TestCase
 {
     public function testStringLength(): void
     {

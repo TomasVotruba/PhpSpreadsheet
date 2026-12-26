@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Financial;
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class DollarDeTest extends AllSetupTeardown
+final class DollarDeTest extends AllSetupTeardown
 {
     #[DataProvider('providerDOLLARDE')]
     public function testDOLLARDE(mixed $expectedResult, mixed ...$args): void

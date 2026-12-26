@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
 use PhpOffice\PhpSpreadsheet\Calculation\Information\Value;
 use PHPUnit\Framework\TestCase;
 
-class FunctionsTest extends TestCase
+final class FunctionsTest extends TestCase
 {
     private string $compatibilityMode;
 

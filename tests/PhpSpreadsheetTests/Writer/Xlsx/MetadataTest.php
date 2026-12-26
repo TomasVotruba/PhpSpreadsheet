@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Drawing;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\TestCase;
 
-class MetadataTest extends TestCase
+final class MetadataTest extends TestCase
 {
     private string $outputFile = '';
 

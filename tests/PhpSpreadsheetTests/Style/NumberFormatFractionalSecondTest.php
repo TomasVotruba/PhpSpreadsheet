@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Shared\Date;
 use PhpOffice\PhpSpreadsheet\Style\NumberFormat\DateFormatter;
 use PHPUnit\Framework\TestCase;
 
-class NumberFormatFractionalSecondTest extends TestCase
+final class NumberFormatFractionalSecondTest extends TestCase
 {
     public function testRounded(): void
     {

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Logical;
 
-class TrueTest extends AllSetupTeardown
+final class TrueTest extends AllSetupTeardown
 {
     public function testTRUE(): void
     {

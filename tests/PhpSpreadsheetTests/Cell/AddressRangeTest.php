@@ -15,7 +15,7 @@ use PHPUnit\Framework\TestCase;
 use ReflectionClass;
 use ReflectionMethod;
 
-class AddressRangeTest extends TestCase
+final class AddressRangeTest extends TestCase
 {
     /** @param class-string $className */
     #[DataProvider('providerMaxRowsAndColumns')]

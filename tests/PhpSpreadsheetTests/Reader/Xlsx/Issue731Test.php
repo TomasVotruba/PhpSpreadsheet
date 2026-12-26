@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class Issue731Test extends AbstractFunctional
+final class Issue731Test extends AbstractFunctional
 {
     private static string $testbook = 'tests/data/Reader/XLSX/issue.731.xlsx';
 

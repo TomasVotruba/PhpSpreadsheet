@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Ods;
 use PhpOffice\PhpSpreadsheet\Shared\File;
 use PHPUnit\Framework\TestCase;
 
-class EmptyFileTest extends TestCase
+final class EmptyFileTest extends TestCase
 {
     private string $tempfile = '';
 

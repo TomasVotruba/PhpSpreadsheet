@@ -17,7 +17,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\PageSetup;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class XlsxTest extends TestCase
+final class XlsxTest extends TestCase
 {
     const XLSX_PRECISION = 1.0E-8;
 

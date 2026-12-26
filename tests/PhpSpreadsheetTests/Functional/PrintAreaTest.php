@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\BaseReader;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class PrintAreaTest extends AbstractFunctional
+final class PrintAreaTest extends AbstractFunctional
 {
     public static function providerFormats(): array
     {

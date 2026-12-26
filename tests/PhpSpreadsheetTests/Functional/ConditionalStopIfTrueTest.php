@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Functional;
 
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 
-class ConditionalStopIfTrueTest extends AbstractFunctional
+final class ConditionalStopIfTrueTest extends AbstractFunctional
 {
     const COLOR_GREEN = 'FF99FF66';
     const COLOR_RED = 'FFFF5050';

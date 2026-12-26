@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Writer\Xlsx;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class FontCharsetTest extends AbstractFunctional
+final class FontCharsetTest extends AbstractFunctional
 {
     private ?Spreadsheet $spreadsheet = null;
 

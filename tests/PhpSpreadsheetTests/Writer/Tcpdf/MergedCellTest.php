@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Pdf\Tcpdf;
 use PHPUnit\Framework\TestCase;
 
-class MergedCellTest extends TestCase
+final class MergedCellTest extends TestCase
 {
     public static function testMergedCell(): void
     {

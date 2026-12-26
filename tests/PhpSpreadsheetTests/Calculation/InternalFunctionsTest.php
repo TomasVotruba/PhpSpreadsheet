@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class InternalFunctionsTest extends TestCase
+final class InternalFunctionsTest extends TestCase
 {
     /** @param mixed[] $expectedResult */
     #[DataProvider('anchorArrayDataProvider')]

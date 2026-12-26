@@ -17,7 +17,7 @@ use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 use ZipArchive;
 
-class PivotTableBuilderTest extends TestCase
+final class PivotTableBuilderTest extends TestCase
 {
     /** @var string[] */
     private array $tempFiles = [];

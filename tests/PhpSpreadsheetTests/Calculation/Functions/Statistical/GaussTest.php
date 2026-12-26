@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class GaussTest extends AllSetupTeardown
+final class GaussTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerGAUSS')]
     public function testGAUSS(mixed $expectedResult, mixed ...$args): void

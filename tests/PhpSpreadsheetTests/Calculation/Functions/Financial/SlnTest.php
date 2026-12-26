@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Financial;
 
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class SlnTest extends AllSetupTeardown
+final class SlnTest extends AllSetupTeardown
 {
     /** @param mixed[] $args */
     #[DataProvider('providerSLN')]

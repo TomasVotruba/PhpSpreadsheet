@@ -6,7 +6,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Exception as ReaderException;
 use PhpOffice\PhpSpreadsheet\Reader\Xls as XlsReader;
 use PHPUnit\Framework\TestCase;
 
-class PasswordTest extends TestCase
+final class PasswordTest extends TestCase
 {
     public function testDefaultPassword(): void
     {

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
-class SlopeTest extends AllSetupTeardown
+final class SlopeTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerSLOPE')]
     public function testSLOPE(mixed $expectedResult, mixed ...$args): void

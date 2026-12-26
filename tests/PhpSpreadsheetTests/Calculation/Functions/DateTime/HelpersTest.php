@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel\Helpers;
 use PhpOffice\PhpSpreadsheet\Calculation\Exception as CalcExp;
 use PHPUnit\Framework\TestCase;
 
-class HelpersTest extends TestCase
+final class HelpersTest extends TestCase
 {
     public function testGetDateValueBadObject(): void
     {

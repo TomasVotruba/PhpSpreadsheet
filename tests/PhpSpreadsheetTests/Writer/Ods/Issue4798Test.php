@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Style\NumberFormat;
 use PhpOffice\PhpSpreadsheet\Writer\Ods as OdsWriter;
 use PHPUnit\Framework\TestCase;
 
-class Issue4798Test extends TestCase
+final class Issue4798Test extends TestCase
 {
     public function testWriteRowDimensions(): void
     {

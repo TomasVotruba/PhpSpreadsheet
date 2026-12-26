@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Financial;
 
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class NPerTest extends AllSetupTeardown
+final class NPerTest extends AllSetupTeardown
 {
     /** @param mixed[] $args */
     #[DataProvider('providerNPER')]

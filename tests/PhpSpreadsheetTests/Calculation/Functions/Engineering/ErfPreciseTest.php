@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Engineering\Erf;
 use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class ErfPreciseTest extends AllSetupTeardown
+final class ErfPreciseTest extends AllSetupTeardown
 {
     const ERF_PRECISION = 1E-14;
 

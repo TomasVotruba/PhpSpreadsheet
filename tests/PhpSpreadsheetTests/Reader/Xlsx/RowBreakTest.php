@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\TestCase;
 
-class RowBreakTest extends TestCase
+final class RowBreakTest extends TestCase
 {
     public function testReadAndWriteRowBreak(): void
     {

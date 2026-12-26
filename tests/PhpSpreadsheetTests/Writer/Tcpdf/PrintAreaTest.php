@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Pdf\Tcpdf as TcpdfWriter;
 use PHPUnit\Framework\TestCase;
 
-class PrintAreaTest extends TestCase
+final class PrintAreaTest extends TestCase
 {
     public function testPrintArea(): void
     {

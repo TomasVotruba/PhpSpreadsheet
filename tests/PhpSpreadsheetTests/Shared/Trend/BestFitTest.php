@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Exception as SpreadsheetException;
 use PhpOffice\PhpSpreadsheet\Shared\Trend\Trend;
 use PHPUnit\Framework\TestCase;
 
-class BestFitTest extends TestCase
+final class BestFitTest extends TestCase
 {
     private const LBF_PRECISION = 1.0E-4;
 

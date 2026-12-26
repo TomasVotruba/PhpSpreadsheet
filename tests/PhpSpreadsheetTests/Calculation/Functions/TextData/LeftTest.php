@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Functions;
 use PhpOffice\PhpSpreadsheet\Settings;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class LeftTest extends AllSetupTeardown
+final class LeftTest extends AllSetupTeardown
 {
     /**
      * @param mixed $str string from which to extract

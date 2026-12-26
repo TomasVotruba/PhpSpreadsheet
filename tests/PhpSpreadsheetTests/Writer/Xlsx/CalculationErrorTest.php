@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Exception as CalcException;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class CalculationErrorTest extends AbstractFunctional
+final class CalculationErrorTest extends AbstractFunctional
 {
     private ?Spreadsheet $spreadsheet = null;
 

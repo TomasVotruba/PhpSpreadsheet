@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class PermutTest extends AllSetupTeardown
+final class PermutTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerPERMUT')]
     public function testPERMUT(mixed $expectedResult, mixed ...$args): void

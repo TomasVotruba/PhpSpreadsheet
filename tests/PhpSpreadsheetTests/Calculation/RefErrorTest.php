@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class RefErrorTest extends TestCase
+final class RefErrorTest extends TestCase
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerRefError')]
     public function testRefError(mixed $expected, string $formula): void

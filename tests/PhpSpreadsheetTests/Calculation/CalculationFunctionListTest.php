@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class CalculationFunctionListTest extends TestCase
+final class CalculationFunctionListTest extends TestCase
 {
     private string $compatibilityMode;
 

@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\AutoFilter\Column\Rule;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class RuleCustom2Test extends SetupTeardown
+final class RuleCustom2Test extends SetupTeardown
 {
     protected function initSheet(): Worksheet
     {

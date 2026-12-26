@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class NullEqualsZeroTest extends TestCase
+final class NullEqualsZeroTest extends TestCase
 {
     public function testNullEqualsZero(): void
     {

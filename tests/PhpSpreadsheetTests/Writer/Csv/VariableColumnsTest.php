@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Csv;
 use PHPUnit\Framework\TestCase;
 
-class VariableColumnsTest extends TestCase
+final class VariableColumnsTest extends TestCase
 {
     public function testVariableColumns(): void
     {

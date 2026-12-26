@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xls;
 use PhpOffice\PhpSpreadsheet\Reader\Xls\RC4;
 use PHPUnit\Framework\TestCase;
 
-class Rc4Test extends TestCase
+final class Rc4Test extends TestCase
 {
     public function testRc4(): void
     {

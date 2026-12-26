@@ -15,7 +15,7 @@ use PhpOffice\PhpSpreadsheet\Style\ConditionalFormatting\Wizard;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\TestCase;
 
-class ReferenceHelperTest extends TestCase
+final class ReferenceHelperTest extends TestCase
 {
     public function testColumnSort(): void
     {

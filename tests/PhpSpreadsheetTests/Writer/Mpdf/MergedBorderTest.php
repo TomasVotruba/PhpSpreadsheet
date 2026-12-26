@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Style\Border;
 use PhpOffice\PhpSpreadsheet\Writer\Pdf\Mpdf;
 use PHPUnit\Framework\TestCase;
 
-class MergedBorderTest extends TestCase
+final class MergedBorderTest extends TestCase
 {
     public static function testMergedBorder(): void
     {

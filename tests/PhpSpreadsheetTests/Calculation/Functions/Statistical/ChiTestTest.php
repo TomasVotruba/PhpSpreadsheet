@@ -9,7 +9,7 @@ use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
 // TODO Convert to Spreadsheet context.
-class ChiTestTest extends TestCase
+final class ChiTestTest extends TestCase
 {
     /**
      * @param float[] $actual

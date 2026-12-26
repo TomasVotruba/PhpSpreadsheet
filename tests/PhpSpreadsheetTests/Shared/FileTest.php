@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Exception as ReaderException;
 use PhpOffice\PhpSpreadsheet\Shared\File;
 use PHPUnit\Framework\TestCase;
 
-class FileTest extends TestCase
+final class FileTest extends TestCase
 {
     private bool $uploadFlag = false;
 

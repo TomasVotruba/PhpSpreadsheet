@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class PrintAreaTest extends TestCase
+final class PrintAreaTest extends TestCase
 {
     #[DataProvider('removeRowsProvider')]
     public function testRemoveRows(string $expected, int $rowNumber, int $numberOfRows): void

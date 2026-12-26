@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
 use PhpOffice\PhpSpreadsheet\Calculation\LookupRef\Filter;
 use PHPUnit\Framework\TestCase;
 
-class FilterTest extends TestCase
+final class FilterTest extends TestCase
 {
     public function testFilterByRow(): void
     {

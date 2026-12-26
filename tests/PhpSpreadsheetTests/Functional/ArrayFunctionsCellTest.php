@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class ArrayFunctionsCellTest extends TestCase
+final class ArrayFunctionsCellTest extends TestCase
 {
     public function testArrayAndNonArrayOutput(): void
     {

@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Reader;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class CreateBlankSheetIfNoneReadTest extends TestCase
+final class CreateBlankSheetIfNoneReadTest extends TestCase
 {
     #[DataProvider('providerIdentify')]
     public function testExceptionIfNoSheet(string $file, string $expectedName, string $expectedClass): void

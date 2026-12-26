@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class SecondTest extends TestCase
+final class SecondTest extends TestCase
 {
     #[DataProvider('providerSECOND')]
     public function testDirectCallToSECOND(mixed $expectedResult, mixed ...$args): void

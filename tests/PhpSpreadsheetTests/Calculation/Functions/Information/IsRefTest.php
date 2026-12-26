@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\NamedRange;
 use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\LookupRef\AllSetupTeardown;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class IsRefTest extends AllSetupTeardown
+final class IsRefTest extends AllSetupTeardown
 {
     #[DataProvider('providerIsRef')]
     public function testIsRef(mixed $expected, string $ref): void

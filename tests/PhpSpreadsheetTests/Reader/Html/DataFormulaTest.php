@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Html as HtmlWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class DataFormulaTest extends AbstractFunctional
+final class DataFormulaTest extends AbstractFunctional
 {
     public function testDataFormula(): void
     {

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
-class CovarTest extends AllSetupTeardown
+final class CovarTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerCOVAR')]
     public function testCOVAR(mixed $expectedResult, mixed ...$args): void

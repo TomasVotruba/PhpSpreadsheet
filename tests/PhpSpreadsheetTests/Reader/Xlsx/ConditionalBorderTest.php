@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Shared\File;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\TestCase;
 
-class ConditionalBorderTest extends TestCase
+final class ConditionalBorderTest extends TestCase
 {
     public function testReadAndWriteConditionalBorder(): void
     {

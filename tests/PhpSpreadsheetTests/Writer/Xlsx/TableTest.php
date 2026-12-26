@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Table;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class TableTest extends AbstractFunctional
+final class TableTest extends AbstractFunctional
 {
     protected function populateData(Spreadsheet $spreadsheet): Table
     {

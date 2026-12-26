@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Style\ConditionalFormatting\Wizard;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class WizardFactoryTest extends TestCase
+final class WizardFactoryTest extends TestCase
 {
     protected Wizard $wizardFactory;
 

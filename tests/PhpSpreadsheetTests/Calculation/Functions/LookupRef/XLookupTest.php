@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\LookupRef;
 use PhpOffice\PhpSpreadsheet\NamedRange;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class XLookupTest extends AllSetupTeardown
+final class XLookupTest extends AllSetupTeardown
 {
     #[DataProvider('providerXLOOKUP')]
     public function testXLOOKUP(mixed $expectedResult, string $formula): void

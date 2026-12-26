@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 
-class CountATest extends AllSetupTeardown
+final class CountATest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerCOUNTA')]
     public function testCOUNTA(mixed $expectedResult, mixed ...$args): void

@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\IOFactory;
 use PHPUnit\Framework\TestCase;
 
-class DefaultFillTest extends TestCase
+final class DefaultFillTest extends TestCase
 {
     public function testDefaultFill(): void
     {

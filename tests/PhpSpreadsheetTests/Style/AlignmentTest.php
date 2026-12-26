@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Style\Alignment;
 use PHPUnit\Framework\TestCase;
 
-class AlignmentTest extends TestCase
+final class AlignmentTest extends TestCase
 {
     private ?Spreadsheet $spreadsheet = null;
 

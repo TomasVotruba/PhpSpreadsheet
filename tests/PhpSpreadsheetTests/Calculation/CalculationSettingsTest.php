@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PhpOffice\PhpSpreadsheet\Calculation\Functions;
 use PHPUnit\Framework\TestCase;
 
-class CalculationSettingsTest extends TestCase
+final class CalculationSettingsTest extends TestCase
 {
     private string $compatibilityMode;
 

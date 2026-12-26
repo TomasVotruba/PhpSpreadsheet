@@ -17,7 +17,7 @@ use PhpOffice\PhpSpreadsheet\Theme as SpreadsheetTheme;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class DataTableTest extends AbstractFunctional
+final class DataTableTest extends AbstractFunctional
 {
     public function testSetDataTable(): void
     {

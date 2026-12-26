@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Cell\DataType;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class Hyperlink2Test extends TestCase
+final class Hyperlink2Test extends TestCase
 {
     public function testTwoLiterals(): void
     {

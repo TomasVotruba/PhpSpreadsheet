@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Csv;
 use PhpOffice\PhpSpreadsheet\Settings;
 use PHPUnit\Framework\TestCase;
 
-class CsvIssue2232Test extends TestCase
+final class CsvIssue2232Test extends TestCase
 {
     private IValueBinder $valueBinder;
 

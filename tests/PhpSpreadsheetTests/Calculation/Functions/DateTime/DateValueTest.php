@@ -16,7 +16,7 @@ use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class DateValueTest extends TestCase
+final class DateValueTest extends TestCase
 {
     private int $excelCalendar;
 

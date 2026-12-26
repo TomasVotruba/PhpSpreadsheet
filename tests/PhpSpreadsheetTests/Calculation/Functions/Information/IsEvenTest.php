@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Information\Value;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class IsEvenTest extends TestCase
+final class IsEvenTest extends TestCase
 {
     public function testIsEvenNoArgument(): void
     {

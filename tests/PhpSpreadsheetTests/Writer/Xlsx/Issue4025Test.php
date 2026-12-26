@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\TestCase;
 
-class Issue4025Test extends TestCase
+final class Issue4025Test extends TestCase
 {
     private static function merge(Worksheet $sheet, string $start, string $end): void
     {

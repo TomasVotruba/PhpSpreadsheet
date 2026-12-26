@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 
-class LcmTest extends AllSetupTeardown
+final class LcmTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerLCM')]
     public function testLCM(mixed $expectedResult, mixed ...$args): void

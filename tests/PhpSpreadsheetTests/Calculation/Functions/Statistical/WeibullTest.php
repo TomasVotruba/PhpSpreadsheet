@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class WeibullTest extends AllSetupTeardown
+final class WeibullTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerWEIBULL')]
     public function testWEIBULL(mixed $expectedResult, mixed ...$args): void

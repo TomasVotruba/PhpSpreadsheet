@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Html;
 use PhpOffice\PhpSpreadsheet\Reader\Html as HtmlReader;
 use PHPUnit\Framework\TestCase;
 
-class DirectionTest extends TestCase
+final class DirectionTest extends TestCase
 {
     public function testRtl(): void
     {

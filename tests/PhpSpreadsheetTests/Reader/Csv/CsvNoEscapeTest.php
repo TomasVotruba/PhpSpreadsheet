@@ -12,7 +12,7 @@ use PHPUnit\Framework\TestCase;
 /**
  * Essentially same as CsvTest, but using CsvNoEscape class.
  */
-class CsvNoEscapeTest extends TestCase
+final class CsvNoEscapeTest extends TestCase
 {
     #[DataProvider('providerDelimiterDetection')]
     public function testDelimiterDetection(string $filename, string $expectedDelimiter, string $cell, string|float|int|null $expectedValue): void

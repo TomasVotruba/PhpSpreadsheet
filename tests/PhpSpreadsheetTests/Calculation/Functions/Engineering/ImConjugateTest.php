@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PhpOffice\PhpSpreadsheetTests\Custom\ComplexAssert;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class ImConjugateTest extends ComplexAssert
+final class ImConjugateTest extends ComplexAssert
 {
     #[DataProvider('providerIMCONJUGATE')]
     public function testDirectCallToIMCONJUGATE(string $expectedResult, string $arg): void

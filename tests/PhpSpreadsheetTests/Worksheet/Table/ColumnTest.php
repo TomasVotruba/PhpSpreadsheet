@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Exception as PhpSpreadsheetException;
 use PhpOffice\PhpSpreadsheet\Worksheet\Table;
 use PhpOffice\PhpSpreadsheet\Worksheet\Table\Column;
 
-class ColumnTest extends SetupTeardown
+final class ColumnTest extends SetupTeardown
 {
     protected function initTable(): Table
     {

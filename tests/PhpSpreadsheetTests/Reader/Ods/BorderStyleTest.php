@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Style\Border;
 use PhpOffice\PhpSpreadsheet\Style\Borders;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class BorderStyleTest extends AbstractFunctional
+final class BorderStyleTest extends AbstractFunctional
 {
     public function testReadAlignmentStyles(): void
     {

@@ -15,7 +15,7 @@ use PHPUnit\Framework\TestCase;
  * Run with: vendor/bin/phpunit --testsuite Benchmark --filter LargeXlsxWriteBenchmark --stderr
  */
 #[Group('benchmark')]
-class LargeXlsxWriteBenchmarkTest extends TestCase
+final class LargeXlsxWriteBenchmarkTest extends TestCase
 {
     private const ROWS = 2000;
 

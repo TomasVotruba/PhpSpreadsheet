@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Financial;
 
-class IntRateTest extends AllSetupTeardown
+final class IntRateTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerINTRATE')]
     public function testINTRATE(mixed $expectedResult, mixed ...$args): void

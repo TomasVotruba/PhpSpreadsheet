@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Html as HtmlWriter;
 use PHPUnit\Framework\TestCase;
 
-class CalcErrorTest extends TestCase
+final class CalcErrorTest extends TestCase
 {
     public function testCalcError(): void
     {

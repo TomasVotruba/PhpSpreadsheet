@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class BetaDistTest extends AllSetupTeardown
+final class BetaDistTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerBETADIST')]
     public function testBETADIST(mixed $expectedResult, mixed ...$args): void

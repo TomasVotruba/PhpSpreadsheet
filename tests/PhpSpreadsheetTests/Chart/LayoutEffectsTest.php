@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xlsx as XlsxReader;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class LayoutEffectsTest extends AbstractFunctional
+final class LayoutEffectsTest extends AbstractFunctional
 {
     private const FILENAME = 'samples/templates/32readwriteLineChart6.xlsx';
 

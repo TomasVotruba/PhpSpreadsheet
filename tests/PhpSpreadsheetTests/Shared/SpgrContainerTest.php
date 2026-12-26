@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Shared;
 use PhpOffice\PhpSpreadsheet\Shared\Escher\DgContainer\SpgrContainer;
 use PHPUnit\Framework\TestCase;
 
-class SpgrContainerTest extends TestCase
+final class SpgrContainerTest extends TestCase
 {
     public function testParent(): void
     {

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
-class MinATest extends AllSetupTeardown
+final class MinATest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerMINA')]
     public function testMINA(mixed $expectedResult, mixed ...$args): void

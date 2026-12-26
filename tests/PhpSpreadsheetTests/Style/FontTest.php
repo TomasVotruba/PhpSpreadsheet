@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Style\Font;
 use PHPUnit\Framework\TestCase;
 
-class FontTest extends TestCase
+final class FontTest extends TestCase
 {
     public function testSuperSubScript(): void
     {

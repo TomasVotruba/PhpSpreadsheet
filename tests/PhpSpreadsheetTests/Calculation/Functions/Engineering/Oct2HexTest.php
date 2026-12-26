@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
 use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class Oct2HexTest extends AllSetupTeardown
+final class Oct2HexTest extends AllSetupTeardown
 {
     #[DataProvider('providerOCT2HEX')]
     public function testDirectCallToOCT2HEX(mixed $expectedResult, bool|float|int|string $value, ?int $digits = null): void

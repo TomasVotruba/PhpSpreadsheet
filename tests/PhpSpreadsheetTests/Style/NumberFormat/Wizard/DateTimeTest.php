@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Style\NumberFormat\Wizard\DateTime;
 use PhpOffice\PhpSpreadsheet\Style\NumberFormat\Wizard\Time;
 use PHPUnit\Framework\TestCase;
 
-class DateTimeTest extends TestCase
+final class DateTimeTest extends TestCase
 {
     /**
      * @param null|string|string[] $separators

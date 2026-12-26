@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer;
 use PHPUnit\Framework\TestCase;
 
-class IOFactoryRegisterTest extends TestCase
+final class IOFactoryRegisterTest extends TestCase
 {
     protected function tearDown(): void
     {

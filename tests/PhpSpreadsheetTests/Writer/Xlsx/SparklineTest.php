@@ -14,7 +14,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Sparkline\SparklineType;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\TestCase;
 
-class SparklineTest extends TestCase
+final class SparklineTest extends TestCase
 {
     private function buildSpreadsheet(): Spreadsheet
     {

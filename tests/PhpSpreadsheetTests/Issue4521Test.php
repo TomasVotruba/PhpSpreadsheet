@@ -6,7 +6,7 @@ use PhpOffice\PhpSpreadsheet\IOFactory;
 use PhpOffice\PhpSpreadsheet\Shared\File;
 use PHPUnit\Framework\TestCase;
 
-class Issue4521Test extends TestCase
+final class Issue4521Test extends TestCase
 {
     private string $outfile = '';
 

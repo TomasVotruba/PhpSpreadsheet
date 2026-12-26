@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Cell\StringValueBinder;
 use PhpOffice\PhpSpreadsheet\Reader\Slk;
 use PHPUnit\Framework\TestCase;
 
-class BinderTest extends TestCase
+final class BinderTest extends TestCase
 {
     public function testBinder(): void
     {

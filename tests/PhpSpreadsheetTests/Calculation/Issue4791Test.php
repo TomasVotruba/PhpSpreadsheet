@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class Issue4791Test extends TestCase
+final class Issue4791Test extends TestCase
 {
     public function testCyclicRangeWithExternalReference(): void
     {

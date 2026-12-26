@@ -13,7 +13,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Table;
 use PhpOffice\PhpSpreadsheet\Worksheet\Table\Column;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class TableTest extends SetupTeardown
+final class TableTest extends SetupTeardown
 {
     private const INITIAL_RANGE = 'H2:O256';
 

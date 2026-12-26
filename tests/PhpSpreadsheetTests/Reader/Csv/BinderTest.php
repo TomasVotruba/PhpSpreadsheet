@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Cell\StringValueBinder;
 use PhpOffice\PhpSpreadsheet\Reader\Csv;
 use PHPUnit\Framework\TestCase;
 
-class BinderTest extends TestCase
+final class BinderTest extends TestCase
 {
     public function testLoadFromString(): void
     {

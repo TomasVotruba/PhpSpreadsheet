@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Html as HtmlWriter;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\TestCase;
 
-class Issue4248Test extends TestCase
+final class Issue4248Test extends TestCase
 {
     private string $outfile = '';
 

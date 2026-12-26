@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\LookupRef;
 
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class IndexOnSpreadsheetTest extends AllSetupTeardown
+final class IndexOnSpreadsheetTest extends AllSetupTeardown
 {
     /** @param mixed[] $matrix */
     #[DataProvider('providerINDEXonSpreadsheet')]

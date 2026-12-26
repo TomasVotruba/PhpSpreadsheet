@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Exception as CalcException;
 
-class CountBlankTest extends AllSetupTeardown
+final class CountBlankTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerCOUNTBLANK')]
     public function testCOUNTBLANK(mixed $expectedResult, mixed ...$args): void

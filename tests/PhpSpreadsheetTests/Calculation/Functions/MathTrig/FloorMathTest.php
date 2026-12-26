@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class FloorMathTest extends AllSetupTeardown
+final class FloorMathTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerFLOORMATH')]
     public function testFLOORMATH(mixed $expectedResult, string $formula): void

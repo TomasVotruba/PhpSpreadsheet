@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
-class CountTest extends AllSetupTeardown
+final class CountTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerBasicCOUNT')]
     public function testBasicCOUNT(mixed $expectedResult, mixed ...$args): void

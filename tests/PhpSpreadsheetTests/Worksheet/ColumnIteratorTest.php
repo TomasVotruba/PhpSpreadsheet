@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\ColumnIterator;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\TestCase;
 
-class ColumnIteratorTest extends TestCase
+final class ColumnIteratorTest extends TestCase
 {
     private const CELL_VALUES
         = [

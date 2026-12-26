@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Gnumeric;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class DefinedNameTest extends TestCase
+final class DefinedNameTest extends TestCase
 {
     public static function fileProvider(): array
     {

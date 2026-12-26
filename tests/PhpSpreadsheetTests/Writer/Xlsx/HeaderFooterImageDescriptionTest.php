@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\HeaderFooterDrawing;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class HeaderFooterImageDescriptionTest extends AbstractFunctional
+final class HeaderFooterImageDescriptionTest extends AbstractFunctional
 {
     private static function spreadsheet(): Spreadsheet
     {

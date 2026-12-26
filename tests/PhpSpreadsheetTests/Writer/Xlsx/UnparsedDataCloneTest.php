@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Shared\File;
 use PHPUnit\Framework\TestCase;
 use ZipArchive;
 
-class UnparsedDataCloneTest extends TestCase
+final class UnparsedDataCloneTest extends TestCase
 {
     /**
      * Test load and save Xlsx file with unparsed data (form elements, protected sheets, alternate contents, printer settings,..).

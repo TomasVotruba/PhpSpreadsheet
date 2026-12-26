@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Exception as SpreadsheetException;
 use PhpOffice\PhpSpreadsheet\Shared\XMLWriter;
 use PHPUnit\Framework\TestCase;
 
-class XmlWriterTest extends TestCase
+final class XmlWriterTest extends TestCase
 {
     private bool $debugEnabled;
 

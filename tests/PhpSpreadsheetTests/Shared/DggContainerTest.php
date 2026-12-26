@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Shared;
 use PhpOffice\PhpSpreadsheet\Shared\Escher\DggContainer;
 use PHPUnit\Framework\TestCase;
 
-class DggContainerTest extends TestCase
+final class DggContainerTest extends TestCase
 {
     public function testBseParent(): void
     {

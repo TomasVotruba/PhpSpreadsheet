@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\IOFactory;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class StreamTest extends TestCase
+final class StreamTest extends TestCase
 {
     public static function providerFormats(): array
     {

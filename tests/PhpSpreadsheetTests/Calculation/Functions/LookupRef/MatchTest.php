@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\LookupRef;
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class MatchTest extends AllSetupTeardown
+final class MatchTest extends AllSetupTeardown
 {
     /** @param mixed[] $array */
     #[DataProvider('providerMATCH')]

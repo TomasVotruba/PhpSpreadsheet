@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Html;
 use PhpOffice\PhpSpreadsheet\Style\Border;
 use PHPUnit\Framework\TestCase;
 
-class HtmlBorderTest extends TestCase
+final class HtmlBorderTest extends TestCase
 {
     public function testCanApplyInlineBordersStyles(): void
     {

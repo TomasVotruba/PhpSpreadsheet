@@ -13,7 +13,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as Writer;
 use PHPUnit\Framework\TestCase;
 
-class NumericCellTypeTest extends TestCase
+final class NumericCellTypeTest extends TestCase
 {
     private IValueBinder $oldBinder;
 

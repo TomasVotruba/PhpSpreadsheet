@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Xlsx;
 use PHPUnit\Framework\TestCase;
 use ZipArchive;
 
-class AlignmentMiddleTest extends TestCase
+final class AlignmentMiddleTest extends TestCase
 {
     private ?Spreadsheet $spreadsheet = null;
 

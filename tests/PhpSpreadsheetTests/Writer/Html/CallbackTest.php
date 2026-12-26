@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Html;
 use PhpOffice\PhpSpreadsheetTests\Functional;
 
-class CallbackTest extends Functional\AbstractFunctional
+final class CallbackTest extends Functional\AbstractFunctional
 {
     public function yellowBody(string $html): string
     {

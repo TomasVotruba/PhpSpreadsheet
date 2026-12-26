@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Ods;
 use PhpOffice\PhpSpreadsheet\Reader\Ods;
 use PHPUnit\Framework\TestCase;
 
-class MergeRangeTest extends TestCase
+final class MergeRangeTest extends TestCase
 {
     public function testAutoFilterRange(): void
     {

@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class RoundDownTest extends AllSetupTeardown
+final class RoundDownTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerRoundDown')]
     public function testRoundDown(float|int|string $expectedResult, float|int|string $formula): void

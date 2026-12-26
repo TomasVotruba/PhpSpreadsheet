@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Ods as OdsWriter;
 use PHPUnit\Framework\TestCase;
 
-class AutoColorTest extends TestCase
+final class AutoColorTest extends TestCase
 {
     private string $outputFile = '';
 

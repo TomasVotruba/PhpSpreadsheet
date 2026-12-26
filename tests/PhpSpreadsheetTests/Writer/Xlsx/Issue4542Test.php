@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Table;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\TestCase;
 
-class Issue4542Test extends TestCase
+final class Issue4542Test extends TestCase
 {
     public function testXmlSpace(): void
     {

@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Shared\File;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\TestCase;
 
-class Charts32Radar4Test extends TestCase
+final class Charts32Radar4Test extends TestCase
 {
     // These tests can only be performed by examining xml.
     // They are based on sample 32readwriteRadarChart4.

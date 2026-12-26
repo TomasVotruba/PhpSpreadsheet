@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class GammaDistTest extends AllSetupTeardown
+final class GammaDistTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerGAMMADIST')]
     public function testGAMMADIST(mixed $expectedResult, mixed ...$args): void

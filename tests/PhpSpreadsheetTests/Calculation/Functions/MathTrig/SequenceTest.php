@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 
 use PhpOffice\PhpSpreadsheet\Calculation\MathTrig\MatrixFunctions;
 
-class SequenceTest extends AllSetupTeardown
+final class SequenceTest extends AllSetupTeardown
 {
     /**
      * @param mixed[] $arguments

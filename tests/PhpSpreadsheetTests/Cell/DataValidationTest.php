@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Cell;
 use PhpOffice\PhpSpreadsheet\Cell\DataValidation;
 use PHPUnit\Framework\TestCase;
 
-class DataValidationTest extends TestCase
+final class DataValidationTest extends TestCase
 {
     public function testNoValidation(): void
     {

@@ -6,7 +6,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Exception as ReaderException;
 use PhpOffice\PhpSpreadsheet\Reader\Xls as XlsReader;
 use PHPUnit\Framework\TestCase;
 
-class OleLoopTest extends TestCase
+final class OleLoopTest extends TestCase
 {
     private const FILENAME = 'tests/data/Reader/XLS/oleloop.xls';
 

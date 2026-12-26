@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
 use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class Oct2BinTest extends AllSetupTeardown
+final class Oct2BinTest extends AllSetupTeardown
 {
     #[DataProvider('providerOCT2BIN')]
     public function testDirectCallToOCT2BIN(mixed $expectedResult, bool|float|int|string $value, ?int $digits = null): void

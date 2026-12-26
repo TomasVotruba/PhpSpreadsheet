@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Html;
 use PhpOffice\PhpSpreadsheetTests\Functional;
 
-class RepeatedRowsTest extends Functional\AbstractFunctional
+final class RepeatedRowsTest extends Functional\AbstractFunctional
 {
     public function testWriteRepeats(): void
     {

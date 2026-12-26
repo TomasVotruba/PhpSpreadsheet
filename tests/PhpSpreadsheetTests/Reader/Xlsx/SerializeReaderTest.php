@@ -11,7 +11,7 @@ use PHPUnit\Framework\TestCase;
  * ZipArchive cannot be serialized as of Php8.6,
  * so a reader must not keep one after it has finished with a file.
  */
-class SerializeReaderTest extends TestCase
+final class SerializeReaderTest extends TestCase
 {
     private const FILENAME = 'tests/data/Reader/XLSX/1900_Calendar.xlsx';
 

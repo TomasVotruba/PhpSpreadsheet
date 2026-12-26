@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xml;
 use PhpOffice\PhpSpreadsheet\Reader\Xml;
 use PHPUnit\Framework\TestCase;
 
-class XmlActiveSheetTest extends TestCase
+final class XmlActiveSheetTest extends TestCase
 {
     public function testActiveSheet(): void
     {

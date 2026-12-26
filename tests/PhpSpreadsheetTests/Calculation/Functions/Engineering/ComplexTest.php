@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class ComplexTest extends TestCase
+final class ComplexTest extends TestCase
 {
     #[DataProvider('providerCOMPLEX')]
     public function testDirectCallToCOMPLEX(mixed $expectedResult, mixed ...$args): void

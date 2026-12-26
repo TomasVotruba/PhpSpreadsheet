@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx;
 use PHPUnit\Framework\TestCase;
 
-class ColumnRangeTest extends TestCase
+final class ColumnRangeTest extends TestCase
 {
     public function testAdjacentColumnsWithMatchingAttributesShareOneRange(): void
     {

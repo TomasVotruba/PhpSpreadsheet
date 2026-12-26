@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 
-class SumSqTest extends AllSetupTeardown
+final class SumSqTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerSUMSQ')]
     public function testSUMSQ(mixed $expectedResult, mixed ...$args): void

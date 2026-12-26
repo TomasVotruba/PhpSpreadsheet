@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Worksheet\PageSetup;
 use PHPUnit\Framework\TestCase;
 
-class PageSetupTest extends TestCase
+final class PageSetupTest extends TestCase
 {
     private const MARGIN_PRECISION = 0.000001;
 

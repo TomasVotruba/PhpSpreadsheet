@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xml;
 use PhpOffice\PhpSpreadsheet\Reader\Xml;
 use PHPUnit\Framework\TestCase;
 
-class XmlTopLeftTest extends TestCase
+final class XmlTopLeftTest extends TestCase
 {
     public function testTopLeft(): void
     {

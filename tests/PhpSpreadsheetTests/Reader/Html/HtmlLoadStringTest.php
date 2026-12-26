@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Html;
 use PhpOffice\PhpSpreadsheet\Reader\Html;
 use PHPUnit\Framework\TestCase;
 
-class HtmlLoadStringTest extends TestCase
+final class HtmlLoadStringTest extends TestCase
 {
     public function testCanLoadFromString(): void
     {

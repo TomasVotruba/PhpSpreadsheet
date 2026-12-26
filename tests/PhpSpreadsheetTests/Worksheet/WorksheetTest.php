@@ -16,7 +16,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class WorksheetTest extends TestCase
+final class WorksheetTest extends TestCase
 {
     public function testSetTitle(): void
     {

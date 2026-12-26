@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Exception as WriterException;
 use PhpOffice\PhpSpreadsheet\Writer\Html as HtmlWriter;
 use PHPUnit\Framework\TestCase;
 
-class LineEndingTest extends TestCase
+final class LineEndingTest extends TestCase
 {
     private int $expectedLines = 58;
 

@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Exception;
 use PhpOffice\PhpSpreadsheet\Calculation\Functions;
 use PHPUnit\Framework\TestCase;
 
-class BinaryComparisonTest extends TestCase
+final class BinaryComparisonTest extends TestCase
 {
     private string $compatibilityMode;
 

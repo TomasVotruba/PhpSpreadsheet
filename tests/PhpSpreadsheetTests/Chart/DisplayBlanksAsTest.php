@@ -13,7 +13,7 @@ use PhpOffice\PhpSpreadsheet\Chart\Title;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class DisplayBlanksAsTest extends TestCase
+final class DisplayBlanksAsTest extends TestCase
 {
     public function testDisplayBlanksAs(): void
     {

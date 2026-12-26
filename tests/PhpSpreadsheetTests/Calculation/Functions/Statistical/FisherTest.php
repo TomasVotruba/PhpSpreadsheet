@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class FisherTest extends AllSetupTeardown
+final class FisherTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerFISHER')]
     public function testFISHER(mixed $expectedResult, mixed ...$args): void

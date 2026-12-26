@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\RichText\RichText;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class RichTextTest extends AbstractFunctional
+final class RichTextTest extends AbstractFunctional
 {
     public function testRichTextColors(): void
     {

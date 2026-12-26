@@ -14,7 +14,7 @@ use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 use ReflectionMethod;
 
-class SetValueExplicitCellTest extends TestCase
+final class SetValueExplicitCellTest extends TestCase
 {
     protected string $method = 'setValueExplicit';
 

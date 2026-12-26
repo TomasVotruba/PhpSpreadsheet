@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Chart\GridLines;
 use PhpOffice\PhpSpreadsheet\Chart\Properties;
 use PHPUnit\Framework\TestCase;
 
-class ShadowPresetsTest extends TestCase
+final class ShadowPresetsTest extends TestCase
 {
     public function testGridlineShadowPresets(): void
     {

@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Worksheet\Table;
 
 use PhpOffice\PhpSpreadsheet\Worksheet\Table;
 
-class ColumnInsertRemoveTest extends SetupTeardown
+final class ColumnInsertRemoveTest extends SetupTeardown
 {
     private function createTable(): Table
     {

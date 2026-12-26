@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Csv;
 use PHPUnit\Framework\TestCase;
 
-class HyperlinkTest extends TestCase
+final class HyperlinkTest extends TestCase
 {
     public function testVariableColumns(): void
     {

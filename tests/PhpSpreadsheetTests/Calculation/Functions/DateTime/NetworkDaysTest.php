@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class NetworkDaysTest extends TestCase
+final class NetworkDaysTest extends TestCase
 {
     #[DataProvider('providerNETWORKDAYS')]
     public function testDirectCallToNETWORKDAYS(mixed $expectedResult, mixed ...$args): void

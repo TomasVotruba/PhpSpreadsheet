@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class FloorPreciseTest extends AllSetupTeardown
+final class FloorPreciseTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerFLOORPRECISE')]
     public function testFLOORPRECISE(mixed $expectedResult, string $formula): void

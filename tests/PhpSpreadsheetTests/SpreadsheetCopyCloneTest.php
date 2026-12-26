@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class SpreadsheetCopyCloneTest extends TestCase
+final class SpreadsheetCopyCloneTest extends TestCase
 {
     private ?Spreadsheet $spreadsheet = null;
 

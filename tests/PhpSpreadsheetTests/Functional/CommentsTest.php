@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Functional;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Style\Alignment;
 
-class CommentsTest extends AbstractFunctional
+final class CommentsTest extends AbstractFunctional
 {
     public static function providerFormats(): array
     {

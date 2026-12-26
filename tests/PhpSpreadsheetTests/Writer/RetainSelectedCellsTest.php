@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Shared\File;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class RetainSelectedCellsTest extends AbstractFunctional
+final class RetainSelectedCellsTest extends AbstractFunctional
 {
     private string $fileName = '';
 

@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\MemoryDrawing;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class MetafileDrawingTest extends TestCase
+final class MetafileDrawingTest extends TestCase
 {
     private const DIRECTORY = 'tests/data/Worksheet/Metafile/';
 

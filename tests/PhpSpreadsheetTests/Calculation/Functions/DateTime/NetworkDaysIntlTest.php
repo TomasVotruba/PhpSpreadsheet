@@ -13,7 +13,7 @@ use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class NetworkDaysIntlTest extends TestCase
+final class NetworkDaysIntlTest extends TestCase
 {
     public function testNETWORKDAYSINTLEmptyWeekendCell(): void
     {

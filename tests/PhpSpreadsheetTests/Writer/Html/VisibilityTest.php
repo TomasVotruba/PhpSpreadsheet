@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Style\Font;
 use PhpOffice\PhpSpreadsheet\Writer\Html;
 use PhpOffice\PhpSpreadsheetTests\Functional;
 
-class VisibilityTest extends Functional\AbstractFunctional
+final class VisibilityTest extends Functional\AbstractFunctional
 {
     public function testVisibility1(): void
     {

@@ -12,7 +12,7 @@ use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 use ZipArchive;
 
-class SpaceExpansionTest extends TestCase
+final class SpaceExpansionTest extends TestCase
 {
     /** @var list<string> */
     private array $files = [];

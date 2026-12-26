@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Html;
 use PhpOffice\PhpSpreadsheet\Reader\Html;
 use PHPUnit\Framework\TestCase;
 
-class Issue2810Test extends TestCase
+final class Issue2810Test extends TestCase
 {
     // Reader has been converting falsey values to null
     public function testIssue2810(): void

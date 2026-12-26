@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Ods;
 use PhpOffice\PhpSpreadsheet\Writer\Ods\Content;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class ArrayTest extends AbstractFunctional
+final class ArrayTest extends AbstractFunctional
 {
     private string $samplesPath = 'tests/data/Writer/Ods';
 

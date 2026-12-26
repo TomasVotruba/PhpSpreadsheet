@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Html as HtmlReader;
 use PhpOffice\PhpSpreadsheet\Worksheet\Drawing;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class Issue4823Test extends AbstractFunctional
+final class Issue4823Test extends AbstractFunctional
 {
     /**
      * Xlsx Writer did not handle image data uri's correctly (Xls was okay).

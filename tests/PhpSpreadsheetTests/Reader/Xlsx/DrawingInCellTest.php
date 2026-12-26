@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 use PHPUnit\Framework\TestCase;
 
-class DrawingInCellTest extends TestCase
+final class DrawingInCellTest extends TestCase
 {
     public function testPictureInCell(): void
     {

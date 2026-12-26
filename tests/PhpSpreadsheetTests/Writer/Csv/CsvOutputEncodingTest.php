@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Csv as CsvWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional;
 
-class CsvOutputEncodingTest extends Functional\AbstractFunctional
+final class CsvOutputEncodingTest extends Functional\AbstractFunctional
 {
     public function testEncoding(): void
     {

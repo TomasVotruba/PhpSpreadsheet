@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Ods;
 use PhpOffice\PhpSpreadsheet\Reader\Ods;
 use PHPUnit\Framework\TestCase;
 
-class DefinedNamesTest extends TestCase
+final class DefinedNamesTest extends TestCase
 {
     public function testDefinedNamesValue(): void
     {

@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Style\Conditional;
 use PHPUnit\Framework\TestCase;
 
-class ConditionalIntersectionTest extends TestCase
+final class ConditionalIntersectionTest extends TestCase
 {
     public function testGetConditionalStyles(): void
     {

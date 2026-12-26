@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Exception as SpreadsheetException;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class CopyCellsTest extends TestCase
+final class CopyCellsTest extends TestCase
 {
     public function testCopyCells(): void
     {

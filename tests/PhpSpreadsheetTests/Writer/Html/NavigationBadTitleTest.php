@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Html as HtmlWriter;
 use PHPUnit\Framework\TestCase;
 
-class NavigationBadTitleTest extends TestCase
+final class NavigationBadTitleTest extends TestCase
 {
     public function testNavigationTitle(): void
     {

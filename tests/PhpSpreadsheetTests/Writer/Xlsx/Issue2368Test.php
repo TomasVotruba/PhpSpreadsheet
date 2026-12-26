@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as Writer;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class Issue2368Test extends AbstractFunctional
+final class Issue2368Test extends AbstractFunctional
 {
     public function testBoolWrite(): void
     {

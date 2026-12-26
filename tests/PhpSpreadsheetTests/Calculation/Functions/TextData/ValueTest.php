@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PhpOffice\PhpSpreadsheet\Shared\StringHelper;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class ValueTest extends AllSetupTeardown
+final class ValueTest extends AllSetupTeardown
 {
     protected function tearDown(): void
     {

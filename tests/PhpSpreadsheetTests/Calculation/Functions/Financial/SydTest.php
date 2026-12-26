@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Financial;
 
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class SydTest extends AllSetupTeardown
+final class SydTest extends AllSetupTeardown
 {
     /** @param mixed[] $args */
     #[DataProvider('providerSYD')]

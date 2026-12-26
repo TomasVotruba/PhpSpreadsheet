@@ -17,7 +17,7 @@ use PHPUnit\Framework\TestCase;
  * Run with: vendor/bin/phpunit --testsuite Benchmark --filter FormulaTokenCacheBenchmark --stderr
  */
 #[\PHPUnit\Framework\Attributes\Group('benchmark')]
-class FormulaTokenCacheBenchmarkTest extends TestCase
+final class FormulaTokenCacheBenchmarkTest extends TestCase
 {
     private const CACHE_SIZE = 1000;
 

@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 use ZipArchive;
 
-class DrawingPassThroughTest extends AbstractFunctional
+final class DrawingPassThroughTest extends AbstractFunctional
 {
     private const DIRECTORY = 'tests/data/Writer/XLSX/';
     private const TEMPLATE = self::DIRECTORY . 'issue.4037.xlsx';

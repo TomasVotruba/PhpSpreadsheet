@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Chart;
 use PhpOffice\PhpSpreadsheet\Reader\Xlsx as XlsxReader;
 use PHPUnit\Framework\TestCase;
 
-class Issue2965Test extends TestCase
+final class Issue2965Test extends TestCase
 {
     private const DIRECTORY = 'tests' . DIRECTORY_SEPARATOR . 'data' . DIRECTORY_SEPARATOR . 'Reader' . DIRECTORY_SEPARATOR . 'XLSX' . DIRECTORY_SEPARATOR;
 

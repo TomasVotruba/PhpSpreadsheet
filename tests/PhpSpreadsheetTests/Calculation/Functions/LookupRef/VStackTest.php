@@ -13,7 +13,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Table;
  * Many of these tests are derived from
  * https://exceljet.net/functions/vstack-function.
  */
-class VStackTest extends AllSetupTeardown
+final class VStackTest extends AllSetupTeardown
 {
     public static function testVstack1(): void
     {

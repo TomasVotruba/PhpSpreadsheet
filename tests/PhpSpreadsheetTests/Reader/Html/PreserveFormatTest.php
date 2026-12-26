@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Html as HtmlWriter;
 use PHPUnit\Framework\TestCase;
 
-class PreserveFormatTest extends TestCase
+final class PreserveFormatTest extends TestCase
 {
     public function testCanApplyInlineDataFormat(): void
     {

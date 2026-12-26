@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Ods;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class HyperlinkTest extends AbstractFunctional
+final class HyperlinkTest extends AbstractFunctional
 {
     public function testSaveAndLoadHyperlinks(): void
     {

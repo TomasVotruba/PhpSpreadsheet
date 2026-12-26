@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Style\Conditional;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class Issue4039Test extends AbstractFunctional
+final class Issue4039Test extends AbstractFunctional
 {
     private static string $testbook = 'tests/data/Style/ConditionalFormatting/CellMatcher.xlsx';
 

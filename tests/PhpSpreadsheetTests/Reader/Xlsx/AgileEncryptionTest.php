@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheet\Shared\Xlsx\AgileEncryption;
 use PHPUnit\Framework\TestCase;
 use ReflectionMethod;
 
-class AgileEncryptionTest extends TestCase
+final class AgileEncryptionTest extends TestCase
 {
     private const FIXTURE = 'tests/data/Reader/XLSX/agile-encrypted-excel.xlsx';
 

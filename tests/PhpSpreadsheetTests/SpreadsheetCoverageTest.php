@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Exception as SSException;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class SpreadsheetCoverageTest extends TestCase
+final class SpreadsheetCoverageTest extends TestCase
 {
     private ?Spreadsheet $spreadsheet = null;
 

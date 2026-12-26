@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Style;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class NumberFormatRoundTest extends TestCase
+final class NumberFormatRoundTest extends TestCase
 {
     public static function testRound(): void
     {

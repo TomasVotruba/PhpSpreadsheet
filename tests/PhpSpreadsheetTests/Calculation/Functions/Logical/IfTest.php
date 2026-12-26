@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Logical;
 
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class IfTest extends AllSetupTeardown
+final class IfTest extends AllSetupTeardown
 {
     #[DataProvider('providerIF')]
     public function testIF(mixed $expectedResult, mixed ...$args): void

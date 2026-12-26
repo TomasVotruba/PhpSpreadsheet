@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Worksheet\Row;
 use PHPUnit\Framework\TestCase;
 
-class RowTest extends TestCase
+final class RowTest extends TestCase
 {
     public function testInstantiateRowDefault(): void
     {

@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\TestCase;
 
-class MergedCellTest extends TestCase
+final class MergedCellTest extends TestCase
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerWorksheetFormulaeColumns')]
     public function testMergedCellColumns(string $formula, mixed $expectedResult): void

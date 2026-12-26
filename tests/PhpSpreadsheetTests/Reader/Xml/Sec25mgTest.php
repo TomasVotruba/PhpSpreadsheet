@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Shared\File;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class Sec25mgTest extends TestCase
+final class Sec25mgTest extends TestCase
 {
     private string $filename = '';
 

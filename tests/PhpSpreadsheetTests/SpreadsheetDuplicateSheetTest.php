@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class SpreadsheetDuplicateSheetTest extends TestCase
+final class SpreadsheetDuplicateSheetTest extends TestCase
 {
     private ?Spreadsheet $spreadsheet = null;
 

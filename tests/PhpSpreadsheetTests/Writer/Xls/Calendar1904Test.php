@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Shared\Date;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class Calendar1904Test extends AbstractFunctional
+final class Calendar1904Test extends AbstractFunctional
 {
     public function testCalendar1904(): void
     {

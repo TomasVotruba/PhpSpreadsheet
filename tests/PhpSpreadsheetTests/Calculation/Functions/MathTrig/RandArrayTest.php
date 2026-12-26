@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Functions;
 use PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
 use PhpOffice\PhpSpreadsheet\Calculation\MathTrig;
 
-class RandArrayTest extends AllSetupTeardown
+final class RandArrayTest extends AllSetupTeardown
 {
     public function testRANDARRAYInteger(): void
     {

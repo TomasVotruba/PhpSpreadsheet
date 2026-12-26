@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\TestCase;
 
-class ByColumnAndRowTest extends TestCase
+final class ByColumnAndRowTest extends TestCase
 {
     public function testSetCellValueByColumnAndRow(): void
     {

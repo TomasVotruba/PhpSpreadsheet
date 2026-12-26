@@ -12,7 +12,7 @@ use PHPUnit\Framework\Attributes\Group;
 use PHPUnit\Framework\TestCase;
 
 #[Group('benchmark')]
-class SpreadsheetCopyBenchmarkTest extends TestCase
+final class SpreadsheetCopyBenchmarkTest extends TestCase
 {
     private ?Spreadsheet $spreadsheet = null;
 

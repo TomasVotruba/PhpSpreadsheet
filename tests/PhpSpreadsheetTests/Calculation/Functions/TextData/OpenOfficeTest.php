@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\TextData;
 
-class OpenOfficeTest extends AllSetupTeardown
+final class OpenOfficeTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerOpenOffice')]
     public function testOpenOffice(mixed $expectedResult, string $formula): void

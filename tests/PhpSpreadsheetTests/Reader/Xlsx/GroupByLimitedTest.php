@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class GroupByLimitedTest extends AbstractFunctional
+final class GroupByLimitedTest extends AbstractFunctional
 {
     private static string $testbook = 'tests/data/Reader/XLSX/excel-groupby-one.xlsx';
 

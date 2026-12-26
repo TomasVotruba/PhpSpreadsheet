@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Exception as ReaderException;
 use PhpOffice\PhpSpreadsheet\Reader\Ods as OdsReader;
 use PHPUnit\Framework\TestCase;
 
-class BadXmlTest extends TestCase
+final class BadXmlTest extends TestCase
 {
     private const DIRECTORY = 'tests/data/Reader/Ods/';
 

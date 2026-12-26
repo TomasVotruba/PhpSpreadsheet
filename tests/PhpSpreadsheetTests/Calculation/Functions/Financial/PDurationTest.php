@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Financial;
 
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class PDurationTest extends AllSetupTeardown
+final class PDurationTest extends AllSetupTeardown
 {
     /** @param mixed[] $args */
     #[DataProvider('providerPDURATION')]

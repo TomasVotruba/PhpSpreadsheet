@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\LookupRef;
 use PhpOffice\PhpSpreadsheet\NamedRange;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class ColumnOnSpreadsheetTest extends AllSetupTeardown
+final class ColumnOnSpreadsheetTest extends AllSetupTeardown
 {
     #[DataProvider('providerCOLUMNonSpreadsheet')]
     public function testColumnOnSpreadsheet(mixed $expectedResult, string $cellReference = 'omitted'): void

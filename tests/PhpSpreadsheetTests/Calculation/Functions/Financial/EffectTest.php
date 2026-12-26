@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Financial;
 
-class EffectTest extends AllSetupTeardown
+final class EffectTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerEFFECT')]
     public function testEFFECT(mixed $expectedResult, mixed ...$args): void

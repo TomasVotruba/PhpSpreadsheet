@@ -17,7 +17,7 @@ use PHPUnit\Framework\TestCase;
 
 // TODO - I think the spreadsheet below is too difficult for PhpSpreadsheet to calculate correctly.
 
-class ArrayFunctions2Test extends TestCase
+final class ArrayFunctions2Test extends TestCase
 {
     private const STYLESIZE14 = [
         'font' => [

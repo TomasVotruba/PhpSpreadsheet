@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Pdf\Mpdf;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class RowDimensionSaveTest extends AbstractFunctional
+final class RowDimensionSaveTest extends AbstractFunctional
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('typeProvider')]
     public function testSaveNoAllocateRowDimension(string $type): void

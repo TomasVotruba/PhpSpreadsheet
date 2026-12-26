@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\PageSetup;
 use PhpOffice\PhpSpreadsheet\Writer\Pdf\Dompdf;
 use PHPUnit\Framework\TestCase;
 
-class PaperSizeArrayTest extends TestCase
+final class PaperSizeArrayTest extends TestCase
 {
     private string $outfile = '';
 

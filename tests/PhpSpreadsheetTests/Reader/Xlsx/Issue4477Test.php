@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\TestCase;
 use ZipArchive;
 
-class Issue4477Test extends TestCase
+final class Issue4477Test extends TestCase
 {
     private string $tempfile = '';
 

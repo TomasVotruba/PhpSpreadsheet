@@ -13,7 +13,7 @@ use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 use UnexpectedValueException;
 
-class DocumentGeneratorTest extends TestCase
+final class DocumentGeneratorTest extends TestCase
 {
     private static bool $succeededByName = false;
 

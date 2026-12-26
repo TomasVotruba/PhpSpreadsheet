@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class LogTest extends AllSetupTeardown
+final class LogTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerLOG')]
     public function testLOG(mixed $expectedResult, mixed $number = 'omitted', mixed $base = 'omitted'): void

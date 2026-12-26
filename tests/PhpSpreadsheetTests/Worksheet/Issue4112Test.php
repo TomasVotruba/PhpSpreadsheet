@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class Issue4112Test extends AbstractFunctional
+final class Issue4112Test extends AbstractFunctional
 {
     /**
      * Problem deleting all sheets then adding one.

@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Database\DAverage;
 use PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class DAverageTest extends SetupTeardownDatabases
+final class DAverageTest extends SetupTeardownDatabases
 {
     /**
      * @param mixed[] $database

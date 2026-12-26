@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Html as HtmlWriter;
 use PHPUnit\Framework\TestCase;
 
-class MailtoTest extends TestCase
+final class MailtoTest extends TestCase
 {
     public function testBadHyperlink(): void
     {

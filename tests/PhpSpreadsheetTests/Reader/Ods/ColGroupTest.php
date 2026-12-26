@@ -11,7 +11,7 @@ use PHPUnit\Framework\TestCase;
 /**
  * @TODO There is some fuzziness in the conversions to and from column widths
  */
-class ColGroupTest extends TestCase
+final class ColGroupTest extends TestCase
 {
     private const ODS_COLGROUP_FILE = 'tests/data/Reader/Ods/colgroup.ods';
     private const ODS_COLHEADER_FILE = 'tests/data/Reader/Ods/colheader.ods';

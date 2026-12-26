@@ -18,7 +18,7 @@ use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
 // based on 33_Chart_create_bar_custom_colors.php
 
-class BarChartCustomColorsTest extends AbstractFunctional
+final class BarChartCustomColorsTest extends AbstractFunctional
 {
     public function readCharts(XlsxReader $reader): void
     {

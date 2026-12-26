@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\TestCase;
 
-class RowColumnReferenceTest extends TestCase
+final class RowColumnReferenceTest extends TestCase
 {
     protected Spreadsheet $spreadSheet;
 

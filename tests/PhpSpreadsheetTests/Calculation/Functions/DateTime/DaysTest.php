@@ -14,7 +14,7 @@ use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class DaysTest extends TestCase
+final class DaysTest extends TestCase
 {
     #[DataProvider('providerDAYS')]
     public function testDirectCallToDAYS(int|string $expectedResult, int|string $date1, int|string $date2): void

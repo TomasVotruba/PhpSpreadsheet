@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Html as HtmlWriter;
 use PHPUnit\Framework\TestCase;
 
-class RichTextTest extends TestCase
+final class RichTextTest extends TestCase
 {
     public function testRichText(): void
     {

@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Style\Conditional;
 use PhpOffice\PhpSpreadsheet\Style\Fill;
 use PHPUnit\Framework\TestCase;
 
-class ConditionalTest extends TestCase
+final class ConditionalTest extends TestCase
 {
     public function testClone(): void
     {

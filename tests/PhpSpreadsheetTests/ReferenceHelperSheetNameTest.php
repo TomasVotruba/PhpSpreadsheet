@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class ReferenceHelperSheetNameTest extends TestCase
+final class ReferenceHelperSheetNameTest extends TestCase
 {
     private function update(
         string $formula,

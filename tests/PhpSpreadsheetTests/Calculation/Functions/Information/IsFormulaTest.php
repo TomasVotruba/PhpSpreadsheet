@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\NamedRange as NamedRange;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class IsFormulaTest extends TestCase
+final class IsFormulaTest extends TestCase
 {
     public function testIsFormula(): void
     {

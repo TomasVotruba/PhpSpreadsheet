@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Worksheet\Drawing;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class ImageRotateTest extends AbstractFunctional
+final class ImageRotateTest extends AbstractFunctional
 {
     public function testImageCopyXls(): void
     {

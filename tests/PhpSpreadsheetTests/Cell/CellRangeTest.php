@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\TestCase;
 
-class CellRangeTest extends TestCase
+final class CellRangeTest extends TestCase
 {
     public function testCreateCellRange(): void
     {

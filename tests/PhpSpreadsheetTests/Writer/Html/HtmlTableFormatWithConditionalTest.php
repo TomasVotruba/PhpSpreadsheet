@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xlsx as XlsxReader;
 use PhpOffice\PhpSpreadsheet\Writer\Html as HtmlWriter;
 use PHPUnit\Framework\TestCase;
 
-class HtmlTableFormatWithConditionalTest extends TestCase
+final class HtmlTableFormatWithConditionalTest extends TestCase
 {
     private string $data = '';
 

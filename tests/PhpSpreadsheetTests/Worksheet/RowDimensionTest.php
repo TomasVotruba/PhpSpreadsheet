@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Helper\Dimension;
 use PhpOffice\PhpSpreadsheet\Worksheet\RowDimension;
 use PHPUnit\Framework\TestCase;
 
-class RowDimensionTest extends TestCase
+final class RowDimensionTest extends TestCase
 {
     public function testInstantiateColumnDimensionDefault(): void
     {

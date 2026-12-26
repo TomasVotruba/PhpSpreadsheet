@@ -21,7 +21,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Ods;
 use PhpOffice\PhpSpreadsheet\Writer\Ods\Content;
 use PHPUnit\Framework\TestCase;
 
-class ContentTest extends TestCase
+final class ContentTest extends TestCase
 {
     private string $samplesPath = 'tests/data/Writer/Ods';
 

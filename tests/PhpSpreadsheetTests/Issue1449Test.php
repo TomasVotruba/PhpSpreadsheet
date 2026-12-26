@@ -5,7 +5,7 @@ namespace PhpOffice\PhpSpreadsheetTests;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class Issue1449Test extends TestCase
+final class Issue1449Test extends TestCase
 {
     protected bool $skipTests = true;
 

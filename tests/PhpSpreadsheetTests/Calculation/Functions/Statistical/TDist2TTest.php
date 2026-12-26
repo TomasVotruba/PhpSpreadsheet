@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class TDist2TTest extends AllSetupTeardown
+final class TDist2TTest extends AllSetupTeardown
 {
     #[DataProvider('providerTDIST2T')]
     public function testTDIST2T(mixed $expectedResult, mixed $value, mixed $degrees): void

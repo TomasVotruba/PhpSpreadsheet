@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xml;
 use PhpOffice\PhpSpreadsheet\Reader\Xml;
 use PHPUnit\Framework\TestCase;
 
-class XmlProtectionTest extends TestCase
+final class XmlProtectionTest extends TestCase
 {
     public function testProtection(): void
     {

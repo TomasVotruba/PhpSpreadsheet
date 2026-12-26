@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Ods as OdsReader;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class FontStyleTest extends AbstractFunctional
+final class FontStyleTest extends AbstractFunctional
 {
     public function testReadFontStyles(): void
     {

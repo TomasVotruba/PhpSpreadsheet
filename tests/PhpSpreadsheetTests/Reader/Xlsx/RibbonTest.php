@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\IOFactory;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class RibbonTest extends AbstractFunctional
+final class RibbonTest extends AbstractFunctional
 {
     /**
      * Test read/rewrite spreadsheet with ribbon data.

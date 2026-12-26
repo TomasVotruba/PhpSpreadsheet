@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Worksheet;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class ProtectedRangeTest extends TestCase
+final class ProtectedRangeTest extends TestCase
 {
     public function testInsertRow1(): void
     {

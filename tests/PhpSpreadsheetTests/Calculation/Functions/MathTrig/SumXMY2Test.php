@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 use PhpOffice\PhpSpreadsheet\Calculation\Functions;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class SumXMY2Test extends AllSetupTeardown
+final class SumXMY2Test extends AllSetupTeardown
 {
     /**
      * @param mixed[] $matrixData1

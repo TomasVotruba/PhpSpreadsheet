@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 
-class RandTest extends AllSetupTeardown
+final class RandTest extends AllSetupTeardown
 {
     public function testRand(): void
     {

@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Ods\FormulaTranslator;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class FormulaTranslatorTest extends TestCase
+final class FormulaTranslatorTest extends TestCase
 {
     #[DataProvider('addressesProvider')]
     public function testAddresses(string $result, string $address): void

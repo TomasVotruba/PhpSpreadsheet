@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Style\NumberFormat\Wizard\Date;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class DateTest extends TestCase
+final class DateTest extends TestCase
 {
     /**
      * @param null|array<?string>|string $separators

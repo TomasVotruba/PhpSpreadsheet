@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx;
 use PHPUnit\Framework\TestCase;
 
-class PageBreakTest extends TestCase
+final class PageBreakTest extends TestCase
 {
     public function testRows(): void
     {

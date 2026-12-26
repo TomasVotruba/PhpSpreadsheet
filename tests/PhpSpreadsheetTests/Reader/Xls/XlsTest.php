@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\IOFactory;
 use PhpOffice\PhpSpreadsheet\Reader\Xls;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class XlsTest extends AbstractFunctional
+final class XlsTest extends AbstractFunctional
 {
     /**
      * Test load Xls file.

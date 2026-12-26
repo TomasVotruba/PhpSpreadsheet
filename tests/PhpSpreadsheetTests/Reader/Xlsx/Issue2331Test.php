@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\IOFactory;
 use PhpOffice\PhpSpreadsheet\Shared\Date;
 use PHPUnit\Framework\TestCase;
 
-class Issue2331Test extends TestCase
+final class Issue2331Test extends TestCase
 {
     public function testIssue2331(): void
     {

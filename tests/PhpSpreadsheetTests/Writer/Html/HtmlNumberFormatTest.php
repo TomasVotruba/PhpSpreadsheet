@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Html;
 use PhpOffice\PhpSpreadsheetTests\Functional;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class HtmlNumberFormatTest extends Functional\AbstractFunctional
+final class HtmlNumberFormatTest extends Functional\AbstractFunctional
 {
     protected function setUp(): void
     {

@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Writer\Xlsx;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class BackgroundImageTest extends AbstractFunctional
+final class BackgroundImageTest extends AbstractFunctional
 {
     public function testBackgroundImage(): void
     {

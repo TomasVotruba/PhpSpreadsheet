@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Exception;
 use PHPUnit\Framework\TestCase;
 use stdClass;
 
-class BoxWhiskerTest extends TestCase
+final class BoxWhiskerTest extends TestCase
 {
     public function testDefaultOptions(): void
     {

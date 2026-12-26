@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Pdf\Mpdf;
 use PhpOffice\PhpSpreadsheet\Writer\Pdf\Tcpdf;
 use PhpOffice\PhpSpreadsheetTests\Functional;
 
-class AllOrOneSheetTest extends Functional\AbstractFunctional
+final class AllOrOneSheetTest extends Functional\AbstractFunctional
 {
     public function testWriteAllSheets(): void
     {

@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class UnderscoreTest extends AbstractFunctional
+final class UnderscoreTest extends AbstractFunctional
 {
     private ?Spreadsheet $spreadsheet = null;
 

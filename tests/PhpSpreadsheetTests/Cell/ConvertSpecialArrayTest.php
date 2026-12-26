@@ -9,7 +9,7 @@ use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 use ReflectionMethod;
 
-class ConvertSpecialArrayTest extends TestCase
+final class ConvertSpecialArrayTest extends TestCase
 {
     /**
      * @param mixed[] $expected

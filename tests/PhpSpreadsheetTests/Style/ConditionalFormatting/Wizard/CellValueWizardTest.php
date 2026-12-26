@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Style\Style;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class CellValueWizardTest extends TestCase
+final class CellValueWizardTest extends TestCase
 {
     protected Style $style;
 

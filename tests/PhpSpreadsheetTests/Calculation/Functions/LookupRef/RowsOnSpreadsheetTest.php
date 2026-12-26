@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\LookupRef;
 
 use PhpOffice\PhpSpreadsheet\NamedRange;
 
-class RowsOnSpreadsheetTest extends AllSetupTeardown
+final class RowsOnSpreadsheetTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerROWSonSpreadsheet')]
     public function testRowsOnSpreadsheet(mixed $expectedResult, string $cellReference = 'omitted'): void

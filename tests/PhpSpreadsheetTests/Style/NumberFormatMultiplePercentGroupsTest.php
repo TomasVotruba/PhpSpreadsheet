@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Style\NumberFormat;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class NumberFormatMultiplePercentGroupsTest extends TestCase
+final class NumberFormatMultiplePercentGroupsTest extends TestCase
 {
     /**
      * Expected values are what Excel itself displays for 0.5 (reported in review of this change).

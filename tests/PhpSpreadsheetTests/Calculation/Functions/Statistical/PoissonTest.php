@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class PoissonTest extends AllSetupTeardown
+final class PoissonTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerPOISSON')]
     public function testPOISSON(mixed $expectedResult, mixed ...$args): void

@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class FormulaParserTest extends TestCase
+final class FormulaParserTest extends TestCase
 {
     public function testNullFormula(): void
     {

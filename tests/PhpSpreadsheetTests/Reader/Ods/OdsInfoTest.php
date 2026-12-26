@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Exception as ReaderException;
 use PhpOffice\PhpSpreadsheet\Reader\Ods;
 use PHPUnit\Framework\TestCase;
 
-class OdsInfoTest extends TestCase
+final class OdsInfoTest extends TestCase
 {
     public function testReadFileProperties(): void
     {

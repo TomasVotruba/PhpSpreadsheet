@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\TestCase;
 
-class ArrayTest extends TestCase
+final class ArrayTest extends TestCase
 {
     private string $originalArrayReturnType;
 

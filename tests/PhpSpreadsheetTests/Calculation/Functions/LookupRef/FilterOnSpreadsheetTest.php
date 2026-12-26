@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class FilterOnSpreadsheetTest extends TestCase
+final class FilterOnSpreadsheetTest extends TestCase
 {
     public function testFilterByRow(): void
     {

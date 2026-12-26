@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Style\Conditional;
 use PhpOffice\PhpSpreadsheet\Style\Fill;
 
-class ConditionalTextTest extends AbstractFunctional
+final class ConditionalTextTest extends AbstractFunctional
 {
     const COLOR_GREEN = 'FF99FF66';
     const COLOR_RED = 'FFFF5050';

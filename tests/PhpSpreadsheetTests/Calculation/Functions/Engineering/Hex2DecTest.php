@@ -14,7 +14,7 @@ use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class Hex2DecTest extends TestCase
+final class Hex2DecTest extends TestCase
 {
     private string $compatibilityMode;
 

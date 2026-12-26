@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PhpOffice\PhpSpreadsheetTests\Custom\ComplexAssert;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class ImSecTest extends ComplexAssert
+final class ImSecTest extends ComplexAssert
 {
     #[DataProvider('providerIMSEC')]
     public function testDirectCallToIMSEC(string $expectedResult, string $arg): void

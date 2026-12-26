@@ -14,7 +14,7 @@ use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class EoMonthTest extends TestCase
+final class EoMonthTest extends TestCase
 {
     private string $returnDateType;
 

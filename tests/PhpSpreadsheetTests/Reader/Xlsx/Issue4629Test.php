@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\Reader\Xlsx as XlsxReader;
 use PHPUnit\Framework\TestCase;
 
-class Issue4629Test extends TestCase
+final class Issue4629Test extends TestCase
 {
     public function testExternalAndInternalCondionalStyles(): void
     {

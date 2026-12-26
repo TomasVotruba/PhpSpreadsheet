@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class AssociativityTest extends TestCase
+final class AssociativityTest extends TestCase
 {
     #[DataProvider('providerAssociativity')]
     public function testAssociativity(mixed $expectedResult, string $formula): void

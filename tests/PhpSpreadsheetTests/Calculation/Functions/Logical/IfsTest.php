@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Logical;
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class IfsTest extends AllSetupTeardown
+final class IfsTest extends AllSetupTeardown
 {
     #[DataProvider('providerIFS')]
     public function testIFS(mixed $expectedResult, mixed ...$args): void

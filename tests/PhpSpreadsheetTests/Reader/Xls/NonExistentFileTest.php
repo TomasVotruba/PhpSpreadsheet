@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xls;
 use PhpOffice\PhpSpreadsheet\Shared\File;
 use PHPUnit\Framework\TestCase;
 
-class NonExistentFileTest extends TestCase
+final class NonExistentFileTest extends TestCase
 {
     public function testNonExistentFile(): void
     {

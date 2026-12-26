@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class AcothTest extends AllSetupTeardown
+final class AcothTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerACOTH')]
     public function testACOTH(float|int|string $expectedResult, float|int|string $number): void

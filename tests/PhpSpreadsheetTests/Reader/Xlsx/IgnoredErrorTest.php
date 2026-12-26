@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class IgnoredErrorTest extends AbstractFunctional
+final class IgnoredErrorTest extends AbstractFunctional
 {
     private const FILENAME = 'tests/data/Reader/XLSX/ignoreerror.xlsx';
 

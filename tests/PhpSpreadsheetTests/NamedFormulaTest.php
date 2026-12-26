@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\TestCase;
 
-class NamedFormulaTest extends TestCase
+final class NamedFormulaTest extends TestCase
 {
     private Spreadsheet $spreadsheet;
 

@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class GridlinesTest extends AbstractFunctional
+final class GridlinesTest extends AbstractFunctional
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('loadDataProvider')]
     public function testGridlines(bool $display, bool $print): void

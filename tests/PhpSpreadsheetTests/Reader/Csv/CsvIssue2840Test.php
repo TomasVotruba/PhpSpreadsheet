@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Csv;
 use PhpOffice\PhpSpreadsheet\Reader\Csv;
 use PHPUnit\Framework\TestCase;
 
-class CsvIssue2840Test extends TestCase
+final class CsvIssue2840Test extends TestCase
 {
     public function testNullStringIgnore(): void
     {

@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\MemoryDrawing;
 use PhpOffice\PhpSpreadsheet\Writer\Html;
 use PHPUnit\Framework\TestCase;
 
-class MemoryDrawingOffsetTest extends TestCase
+final class MemoryDrawingOffsetTest extends TestCase
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('dataProvider')]
     public function testMemoryDrawingOffset(int $w, int $h, int $x, int $y): void

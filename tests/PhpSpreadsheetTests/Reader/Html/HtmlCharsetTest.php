@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Exception as ReaderException;
 use PhpOffice\PhpSpreadsheet\Reader\Html;
 use PHPUnit\Framework\TestCase;
 
-class HtmlCharsetTest extends TestCase
+final class HtmlCharsetTest extends TestCase
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerCharset')]
     public function testCharset(string $filename, string $expectedResult): void

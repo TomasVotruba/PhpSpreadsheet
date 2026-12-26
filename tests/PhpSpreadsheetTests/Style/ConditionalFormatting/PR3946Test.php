@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Style\Style;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\TestCase;
 
-class PR3946Test extends TestCase
+final class PR3946Test extends TestCase
 {
     public function testConditionalTextInitialized(): void
     {

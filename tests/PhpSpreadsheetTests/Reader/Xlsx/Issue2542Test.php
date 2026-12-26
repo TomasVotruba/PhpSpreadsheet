@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\RichText\RichText;
 use PHPUnit\Framework\TestCase;
 
-class Issue2542Test extends TestCase
+final class Issue2542Test extends TestCase
 {
     private static string $testbook = 'tests/data/Reader/XLSX/issue.2542.xlsx';
 

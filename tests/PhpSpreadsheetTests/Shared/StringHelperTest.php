@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Csv;
 use PHPUnit\Framework\TestCase;
 
-class StringHelperTest extends TestCase
+final class StringHelperTest extends TestCase
 {
     protected function tearDown(): void
     {

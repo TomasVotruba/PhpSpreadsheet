@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\RichText\Run;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class RichText2Test extends AbstractFunctional
+final class RichText2Test extends AbstractFunctional
 {
     public function testRichTextStrikeSubSup(): void
     {

@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\LookupRef;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class UniqueTest extends TestCase
+final class UniqueTest extends TestCase
 {
     /** @param mixed[] $lookupRef */
     #[DataProvider('uniqueTestProvider')]

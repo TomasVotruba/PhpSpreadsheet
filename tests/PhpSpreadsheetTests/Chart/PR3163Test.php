@@ -19,7 +19,7 @@ use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 // based on chartSpreadsheet.php
 // Testing XLSX-Export of y-Axis line styles
 
-class PR3163Test extends AbstractFunctional
+final class PR3163Test extends AbstractFunctional
 {
     public function readCharts(XlsxReader $reader): void
     {

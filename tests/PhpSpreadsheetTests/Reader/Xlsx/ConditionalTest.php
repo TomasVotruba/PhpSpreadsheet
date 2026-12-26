@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\IOFactory;
 use PhpOffice\PhpSpreadsheet\Style\Conditional;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class ConditionalTest extends AbstractFunctional
+final class ConditionalTest extends AbstractFunctional
 {
     public function testLoadingConditionalDoesntLoseSelectedCell(): void
     {

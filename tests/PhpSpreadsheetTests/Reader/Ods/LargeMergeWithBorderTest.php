@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Ods as OdsReader;
 use PhpOffice\PhpSpreadsheet\Style\Border;
 use PHPUnit\Framework\TestCase;
 
-class LargeMergeWithBorderTest extends TestCase
+final class LargeMergeWithBorderTest extends TestCase
 {
     public function testAutoFilterRange(): void
     {

@@ -14,7 +14,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Xls as XlsWriter;
 use PHPUnit\Framework\TestCase;
 use ReflectionMethod;
 
-class OLEPpsRootTest extends TestCase
+final class OLEPpsRootTest extends TestCase
 {
     public function testWritesVersion3Header(): void
     {

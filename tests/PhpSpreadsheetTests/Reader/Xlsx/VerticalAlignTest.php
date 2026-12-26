@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\IOFactory;
 use PHPUnit\Framework\TestCase;
 
-class VerticalAlignTest extends TestCase
+final class VerticalAlignTest extends TestCase
 {
     public function testVerticalAlignStyle(): void
     {

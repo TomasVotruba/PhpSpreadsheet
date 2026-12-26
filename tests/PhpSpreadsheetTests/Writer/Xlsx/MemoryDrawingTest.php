@@ -13,7 +13,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\MemoryDrawing;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class MemoryDrawingTest extends AbstractFunctional
+final class MemoryDrawingTest extends AbstractFunctional
 {
     private string $outfile = '';
 

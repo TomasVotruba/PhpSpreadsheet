@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xls;
 use PhpOffice\PhpSpreadsheet\Shared\StringHelper;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class ColourTest extends AbstractFunctional
+final class ColourTest extends AbstractFunctional
 {
     private \PhpOffice\PhpSpreadsheet\Spreadsheet $spreadsheet;
 

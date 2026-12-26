@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Functions;
 use PhpOffice\PhpSpreadsheet\Settings;
 use PHPUnit\Framework\TestCase;
 
-class TranslationTest extends TestCase
+final class TranslationTest extends TestCase
 {
     private string $compatibilityMode;
 

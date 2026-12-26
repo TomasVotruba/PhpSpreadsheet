@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Xls as XlsWriter;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class SstTruncatedTest extends TestCase
+final class SstTruncatedTest extends TestCase
 {
     public function testSplitSstFixedHeaderIsRejected(): void
     {

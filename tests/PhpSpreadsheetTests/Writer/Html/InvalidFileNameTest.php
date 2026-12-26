@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Html;
 use PhpOffice\PhpSpreadsheet\Writer\Pdf\Mpdf;
 use PhpOffice\PhpSpreadsheetTests\Functional;
 
-class InvalidFileNameTest extends Functional\AbstractFunctional
+final class InvalidFileNameTest extends Functional\AbstractFunctional
 {
     public function testEmptyFileName(): void
     {

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 
-class PiTest extends AllSetupTeardown
+final class PiTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerPI')]
     public function testPI(mixed $expectedResult, mixed $number = 'omitted'): void

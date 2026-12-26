@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xlsx as XlsxReader;
 use PhpOffice\PhpSpreadsheet\Writer\Html as HtmlWriter;
 use PHPUnit\Framework\TestCase;
 
-class BadHyperlinkBaseTest extends TestCase
+final class BadHyperlinkBaseTest extends TestCase
 {
     public function testBadHyperlinkBase(): void
     {

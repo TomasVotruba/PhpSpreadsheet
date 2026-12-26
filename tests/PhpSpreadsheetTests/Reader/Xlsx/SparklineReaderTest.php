@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xlsx as XlsxReader;
 use PhpOffice\PhpSpreadsheet\Worksheet\Sparkline\SparklineType;
 use PHPUnit\Framework\TestCase;
 
-class SparklineReaderTest extends TestCase
+final class SparklineReaderTest extends TestCase
 {
     private const FILENAME = 'tests/data/Reader/XLSX/sparklineEdgeCases.xlsx';
 

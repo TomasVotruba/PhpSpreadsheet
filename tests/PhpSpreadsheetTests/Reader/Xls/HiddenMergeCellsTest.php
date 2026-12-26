@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xls;
 use PhpOffice\PhpSpreadsheet\Reader\Xls;
 use PHPUnit\Framework\TestCase;
 
-class HiddenMergeCellsTest extends TestCase
+final class HiddenMergeCellsTest extends TestCase
 {
     private const FILENAME = 'tests/data/Reader/XLS/HiddenMergeCellsTest.xls';
 

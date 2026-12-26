@@ -15,7 +15,7 @@ use PhpOffice\PhpSpreadsheet\Style\Font;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class Issue4201Test extends AbstractFunctional
+final class Issue4201Test extends AbstractFunctional
 {
     public function readCharts(XlsxReader $reader): void
     {

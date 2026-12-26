@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Shared\File;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class DefinedNameConfusedForCellTest extends TestCase
+final class DefinedNameConfusedForCellTest extends TestCase
 {
     public function testDefinedName(): void
     {

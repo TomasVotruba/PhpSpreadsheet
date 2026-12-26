@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
-class VarTest extends AllSetupTeardown
+final class VarTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerVAR')]
     public function testVAR(mixed $expectedResult, mixed ...$args): void

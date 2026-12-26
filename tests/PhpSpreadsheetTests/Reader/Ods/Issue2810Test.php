@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Ods;
 use PhpOffice\PhpSpreadsheet\Reader\Ods;
 use PHPUnit\Framework\TestCase;
 
-class Issue2810Test extends TestCase
+final class Issue2810Test extends TestCase
 {
     public function testIssue2810(): void
     {

@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\TestCase;
 use SimpleXMLElement;
 
-class AutoFilterTest extends TestCase
+final class AutoFilterTest extends TestCase
 {
     private function getXMLInstance(string $ref): SimpleXMLElement
     {

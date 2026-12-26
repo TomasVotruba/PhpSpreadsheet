@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Shared\Trend\LinearBestFit;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class LinearBestFitTest extends TestCase
+final class LinearBestFitTest extends TestCase
 {
     const LBF_PRECISION = 1.0E-8;
 

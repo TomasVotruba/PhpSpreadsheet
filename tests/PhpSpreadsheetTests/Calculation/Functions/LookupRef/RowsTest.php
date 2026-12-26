@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\LookupRef;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class RowsTest extends TestCase
+final class RowsTest extends TestCase
 {
     /** @param null|mixed[]|string $arg */
     #[DataProvider('providerROWS')]

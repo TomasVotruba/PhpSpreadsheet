@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class MinuteTest extends TestCase
+final class MinuteTest extends TestCase
 {
     #[DataProvider('providerMINUTE')]
     public function testDirectCallToMINUTE(mixed $expectedResult, mixed ...$args): void

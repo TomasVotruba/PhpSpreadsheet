@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 
-class ProductTest extends AllSetupTeardown
+final class ProductTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerPRODUCT')]
     public function testPRODUCT(mixed $expectedResult, mixed ...$args): void

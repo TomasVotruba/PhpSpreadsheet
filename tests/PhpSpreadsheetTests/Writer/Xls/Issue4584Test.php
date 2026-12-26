@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Writer\Xls;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class Issue4584Test extends AbstractFunctional
+final class Issue4584Test extends AbstractFunctional
 {
     public function testWriteAndReadRowDimension(): void
     {

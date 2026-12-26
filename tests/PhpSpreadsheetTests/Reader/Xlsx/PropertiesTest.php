@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\Shared\Date;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class PropertiesTest extends AbstractFunctional
+final class PropertiesTest extends AbstractFunctional
 {
     public function testLoadXlsxWorkbookProperties(): void
     {

@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class MdeTermTest extends AllSetupTeardown
+final class MdeTermTest extends AllSetupTeardown
 {
     /** @param array<mixed>|float|int|string $matrix */
     #[DataProvider('providerMDETERM')]

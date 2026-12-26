@@ -17,7 +17,7 @@ use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 /**
  * Xlsx file with an EMF image drawn by EMR_SETDIBITSTODEVICE records, converted to Xls.
  */
-class Issue274Test extends AbstractFunctional
+final class Issue274Test extends AbstractFunctional
 {
     private static string $testbook = 'tests/data/Reader/XLSX/issue.274.xlsx';
 

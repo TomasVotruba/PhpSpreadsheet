@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\NamedRange;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class NamedRange2Test extends TestCase
+final class NamedRange2Test extends TestCase
 {
     private ?Spreadsheet $spreadsheet = null;
 

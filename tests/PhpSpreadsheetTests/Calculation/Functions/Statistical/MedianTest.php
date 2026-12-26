@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
-class MedianTest extends AllSetupTeardown
+final class MedianTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerMEDIAN')]
     public function testMEDIAN(mixed $expectedResult, mixed ...$args): void

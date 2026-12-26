@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Shared\Date;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class MicrosecondsTest extends AbstractFunctional
+final class MicrosecondsTest extends AbstractFunctional
 {
     /**
      * Test save and load XLSX file for round-trip DateTime.

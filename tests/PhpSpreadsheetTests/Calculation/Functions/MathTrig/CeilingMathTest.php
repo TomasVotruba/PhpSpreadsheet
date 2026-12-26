@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class CeilingMathTest extends AllSetupTeardown
+final class CeilingMathTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerCEILINGMATH')]
     public function testCEILINGMATH(mixed $expectedResult, string $formula): void

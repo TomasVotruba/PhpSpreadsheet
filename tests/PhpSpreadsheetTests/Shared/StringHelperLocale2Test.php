@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class StringHelperLocale2Test extends TestCase
+final class StringHelperLocale2Test extends TestCase
 {
     private Spreadsheet $spreadsheet;
 

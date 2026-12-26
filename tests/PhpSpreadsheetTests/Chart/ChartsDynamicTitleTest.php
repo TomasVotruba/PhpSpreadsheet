@@ -17,7 +17,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Html;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class ChartsDynamicTitleTest extends AbstractFunctional
+final class ChartsDynamicTitleTest extends AbstractFunctional
 {
     protected function tearDown(): void
     {

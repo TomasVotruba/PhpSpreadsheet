@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PhpOffice\PhpSpreadsheet\Settings;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class ProperTest extends AllSetupTeardown
+final class ProperTest extends AllSetupTeardown
 {
     #[DataProvider('providerPROPER')]
     public function testPROPER(mixed $expectedResult, mixed $str = 'omitted'): void

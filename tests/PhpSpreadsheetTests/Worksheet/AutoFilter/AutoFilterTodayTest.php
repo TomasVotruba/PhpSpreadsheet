@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\AutoFilter\Column;
 use PhpOffice\PhpSpreadsheet\Worksheet\AutoFilter\Column\Rule;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class AutoFilterTodayTest extends SetupTeardown
+final class AutoFilterTodayTest extends SetupTeardown
 {
     public static function providerYesterdayTodayTomorrow(): array
     {

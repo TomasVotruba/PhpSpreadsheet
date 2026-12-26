@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\MemoryDrawing;
 use PhpOffice\PhpSpreadsheet\Writer\Html as HtmlWriter;
 use PHPUnit\Framework\TestCase;
 
-class TransparentDrawingsTest extends TestCase
+final class TransparentDrawingsTest extends TestCase
 {
     public function testHtmlTransparentDrawing(): void
     {

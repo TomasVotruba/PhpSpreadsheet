@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xls;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class SheetProtectionTest extends AbstractFunctional
+final class SheetProtectionTest extends AbstractFunctional
 {
     public function testSheetProtection(): void
     {

@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Drawing;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class URLImageTest extends TestCase
+final class URLImageTest extends TestCase
 {
     public function testDefault(): void
     {

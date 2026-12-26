@@ -13,7 +13,7 @@ use PhpOffice\PhpSpreadsheet\Style\ConditionalFormatting\ConditionalFormatValueO
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\TestCase;
 
-class ConditionalFormattingDataBarXlsxTest extends TestCase
+final class ConditionalFormattingDataBarXlsxTest extends TestCase
 {
     public function testLoadXlsxConditionalFormattingDataBar(): void
     {

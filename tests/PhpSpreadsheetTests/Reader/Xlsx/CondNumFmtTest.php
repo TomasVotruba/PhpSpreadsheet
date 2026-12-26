@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\Style\Conditional;
 use PHPUnit\Framework\TestCase;
 
-class CondNumFmtTest extends TestCase
+final class CondNumFmtTest extends TestCase
 {
     public function testLoadCondNumFmt(): void
     {

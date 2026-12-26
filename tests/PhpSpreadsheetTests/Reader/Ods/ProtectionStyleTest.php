@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Style\Protection;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class ProtectionStyleTest extends AbstractFunctional
+final class ProtectionStyleTest extends AbstractFunctional
 {
     public function testReadProtectionStyles(): void
     {

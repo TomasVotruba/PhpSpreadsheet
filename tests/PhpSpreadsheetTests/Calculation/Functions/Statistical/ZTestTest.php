@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class ZTestTest extends AllSetupTeardown
+final class ZTestTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerZTEST')]
     public function testZTEST(mixed $expectedResult, mixed ...$args): void

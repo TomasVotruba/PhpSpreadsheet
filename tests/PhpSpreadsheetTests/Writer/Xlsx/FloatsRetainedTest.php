@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Xlsx as Writer;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class FloatsRetainedTest extends TestCase
+final class FloatsRetainedTest extends TestCase
 {
     #[DataProvider('providerIntyFloatsRetainedByWriter')]
     public function testIntyFloatsRetainedByWriter(float|int $value, mixed $expected = null): void

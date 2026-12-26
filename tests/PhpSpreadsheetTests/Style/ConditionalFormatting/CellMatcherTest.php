@@ -13,7 +13,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class CellMatcherTest extends TestCase
+final class CellMatcherTest extends TestCase
 {
     protected ?Spreadsheet $spreadsheet = null;
 

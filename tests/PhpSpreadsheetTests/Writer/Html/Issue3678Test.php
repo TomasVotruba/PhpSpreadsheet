@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Style\Fill;
 use PhpOffice\PhpSpreadsheet\Writer\Html;
 use PHPUnit\Framework\TestCase;
 
-class Issue3678Test extends TestCase
+final class Issue3678Test extends TestCase
 {
     public function testInlineAndNot(): void
     {

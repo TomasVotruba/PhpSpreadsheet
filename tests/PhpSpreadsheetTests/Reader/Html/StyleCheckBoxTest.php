@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Html as HtmlWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class StyleCheckBoxTest extends AbstractFunctional
+final class StyleCheckBoxTest extends AbstractFunctional
 {
     public function testStyleCheckBox(): void
     {

@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class ReferenceHelperDVTest extends TestCase
+final class ReferenceHelperDVTest extends TestCase
 {
     public function testInsertRowsWithDataValidation(): void
     {

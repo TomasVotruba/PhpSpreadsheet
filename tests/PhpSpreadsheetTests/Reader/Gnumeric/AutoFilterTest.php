@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Gnumeric;
 use PhpOffice\PhpSpreadsheet\Reader\Gnumeric;
 use PHPUnit\Framework\TestCase;
 
-class AutoFilterTest extends TestCase
+final class AutoFilterTest extends TestCase
 {
     public function testAutoFilterRange(): void
     {

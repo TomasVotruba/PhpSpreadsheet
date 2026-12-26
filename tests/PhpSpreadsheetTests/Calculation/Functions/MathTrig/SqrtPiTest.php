@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class SqrtPiTest extends AllSetupTeardown
+final class SqrtPiTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerSQRTPI')]
     public function testSQRTPI(mixed $expectedResult, mixed $number): void

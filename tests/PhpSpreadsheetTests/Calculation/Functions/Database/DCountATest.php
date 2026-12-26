@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Database\DCountA;
 use PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class DCountATest extends SetupTeardownDatabases
+final class DCountATest extends SetupTeardownDatabases
 {
     /**
      * @param mixed[] $database

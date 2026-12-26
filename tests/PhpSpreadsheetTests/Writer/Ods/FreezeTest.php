@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Ods as OdsWriter;
 use PHPUnit\Framework\TestCase;
 
-class FreezeTest extends TestCase
+final class FreezeTest extends TestCase
 {
     public static function testFreeze(): void
     {

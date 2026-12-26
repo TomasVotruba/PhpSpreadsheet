@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Table\TableStyle;
 use PhpOffice\PhpSpreadsheet\Writer\Html as HtmlWriter;
 use PHPUnit\Framework\TestCase;
 
-class HtmlTableFormatTest extends TestCase
+final class HtmlTableFormatTest extends TestCase
 {
     private string $data = '';
 

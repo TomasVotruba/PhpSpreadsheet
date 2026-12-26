@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Chart\GridLines;
 use PhpOffice\PhpSpreadsheet\Chart\Properties;
 use PHPUnit\Framework\TestCase;
 
-class LineStylesTest extends TestCase
+final class LineStylesTest extends TestCase
 {
     public function testLineStyles(): void
     {

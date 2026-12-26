@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class ConfidenceTest extends AllSetupTeardown
+final class ConfidenceTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerCONFIDENCE')]
     public function testCONFIDENCE(mixed $expectedResult, mixed ...$args): void

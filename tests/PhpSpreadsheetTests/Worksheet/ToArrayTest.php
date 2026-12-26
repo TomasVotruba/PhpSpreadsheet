@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Worksheet;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class ToArrayTest extends TestCase
+final class ToArrayTest extends TestCase
 {
     public static function testToArray(): void
     {

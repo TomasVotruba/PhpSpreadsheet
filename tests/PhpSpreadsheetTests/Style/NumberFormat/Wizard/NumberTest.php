@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Style\NumberFormat\Wizard\Number;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class NumberTest extends TestCase
+final class NumberTest extends TestCase
 {
     protected function tearDown(): void
     {

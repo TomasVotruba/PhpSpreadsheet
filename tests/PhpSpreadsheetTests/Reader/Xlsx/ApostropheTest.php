@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\NamedRange;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class ApostropheTest extends AbstractFunctional
+final class ApostropheTest extends AbstractFunctional
 {
     public function testApostropheInSheetName(): void
     {

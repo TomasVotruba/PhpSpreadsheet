@@ -11,7 +11,7 @@ use PHPUnit\Framework\TestCase;
 /**
  * MDETERM and MINVERSE must not need a time which grows with the factorial of the size.
  */
-class MatrixSizeTest extends TestCase
+final class MatrixSizeTest extends TestCase
 {
     /**
      * A matrix of integers with determinant 1.

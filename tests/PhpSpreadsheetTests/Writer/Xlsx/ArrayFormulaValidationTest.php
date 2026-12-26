@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\TestCase;
 
-class ArrayFormulaValidationTest extends TestCase
+final class ArrayFormulaValidationTest extends TestCase
 {
     private string $outputFile = '';
 

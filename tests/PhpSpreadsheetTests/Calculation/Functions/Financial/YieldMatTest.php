@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Financial;
 
-class YieldMatTest extends AllSetupTeardown
+final class YieldMatTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerYIELDMAT')]
     public function testYIELDMAT(mixed $expectedResult, mixed ...$args): void

@@ -10,7 +10,7 @@ use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 use TypeError;
 
-class CoordinateTest extends TestCase
+final class CoordinateTest extends TestCase
 {
     #[DataProvider('providerColumnString')]
     public function testColumnIndexFromString(mixed $expectedResult, string $string): void

@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Shared\OLE;
 use PhpOffice\PhpSpreadsheet\Shared\OLERead;
 use PHPUnit\Framework\TestCase;
 
-class OLEReadTest extends TestCase
+final class OLEReadTest extends TestCase
 {
     public function testReadOleStreams(): void
     {

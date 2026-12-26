@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Style\NumberFormat;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class DurationTest extends AbstractFunctional
+final class DurationTest extends AbstractFunctional
 {
     public function testDuration(): void
     {

@@ -15,7 +15,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Exception as WriterException;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\TestCase;
 
-class Issue3994Test extends TestCase
+final class Issue3994Test extends TestCase
 {
     public function testSeparateBarChartGroups(): void
     {

@@ -19,7 +19,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class DataSeriesColorTest extends AbstractFunctional
+final class DataSeriesColorTest extends AbstractFunctional
 {
     // based on 33_Char_create_scatter2
     public function readCharts(XlsxReader $reader): void

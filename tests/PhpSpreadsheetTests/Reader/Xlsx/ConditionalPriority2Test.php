@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\IOFactory;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class ConditionalPriority2Test extends AbstractFunctional
+final class ConditionalPriority2Test extends AbstractFunctional
 {
     public function testConditionalPriority(): void
     {

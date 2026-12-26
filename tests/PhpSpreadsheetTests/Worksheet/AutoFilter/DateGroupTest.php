@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\AutoFilter\Column;
 use PhpOffice\PhpSpreadsheet\Worksheet\AutoFilter\Column\Rule;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 
-class DateGroupTest extends SetupTeardown
+final class DateGroupTest extends SetupTeardown
 {
     protected function initSheet(int $year): Worksheet
     {

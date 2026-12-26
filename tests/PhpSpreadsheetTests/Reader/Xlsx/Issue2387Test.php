@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\IOFactory;
 use PhpOffice\PhpSpreadsheet\Style\Fill;
 use PHPUnit\Framework\TestCase;
 
-class Issue2387Test extends TestCase
+final class Issue2387Test extends TestCase
 {
     public function testIssue2387(): void
     {

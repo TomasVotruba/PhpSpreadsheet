@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\LookupRef\Matrix;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class MatrixHelperFunctionsTest extends TestCase
+final class MatrixHelperFunctionsTest extends TestCase
 {
     /** @param mixed[] $array */
     #[DataProvider('columnVectorProvider')]

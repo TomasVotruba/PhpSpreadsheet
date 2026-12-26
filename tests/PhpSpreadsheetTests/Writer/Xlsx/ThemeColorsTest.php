@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Style\Style;
 use PhpOffice\PhpSpreadsheet\Theme as SpreadsheetTheme;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class ThemeColorsTest extends AbstractFunctional
+final class ThemeColorsTest extends AbstractFunctional
 {
     private const COLOR_SCHEME_2013_PLUS_NAME = 'Office 2013+';
 

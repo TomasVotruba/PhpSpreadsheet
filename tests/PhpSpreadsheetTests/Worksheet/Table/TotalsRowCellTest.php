@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xlsx as XlsxReader;
 use PhpOffice\PhpSpreadsheet\Worksheet\Table;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class TotalsRowCellTest extends SetupTeardown
+final class TotalsRowCellTest extends SetupTeardown
 {
     private function createTable(bool $showTotalsRow = true): Table
     {

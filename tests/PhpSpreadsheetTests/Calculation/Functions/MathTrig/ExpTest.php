@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class ExpTest extends AllSetupTeardown
+final class ExpTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerEXP')]
     public function testEXP(mixed $expectedResult, mixed $number = 'omitted'): void

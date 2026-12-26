@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Cell\DataValidation;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class DataValidator3Test extends TestCase
+final class DataValidator3Test extends TestCase
 {
     public function testArrayFunctionAsList(): void
     {

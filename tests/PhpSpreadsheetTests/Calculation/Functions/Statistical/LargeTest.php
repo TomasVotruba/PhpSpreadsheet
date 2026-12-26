@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
-class LargeTest extends AllSetupTeardown
+final class LargeTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerLARGE')]
     public function testLARGE(mixed $expectedResult, mixed ...$args): void

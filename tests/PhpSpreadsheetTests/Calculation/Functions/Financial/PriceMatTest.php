@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Financial;
 
-class PriceMatTest extends AllSetupTeardown
+final class PriceMatTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerPRICEMAT')]
     public function testPRICEMAT(mixed $expectedResult, mixed ...$args): void

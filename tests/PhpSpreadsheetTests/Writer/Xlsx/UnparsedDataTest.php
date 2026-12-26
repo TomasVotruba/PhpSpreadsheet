@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Shared\File;
 use PHPUnit\Framework\TestCase;
 use ZipArchive;
 
-class UnparsedDataTest extends TestCase
+final class UnparsedDataTest extends TestCase
 {
     /**
      * Test load and save Xlsx file with unparsed data (form elements, protected sheets, alternate contents, printer settings,..).

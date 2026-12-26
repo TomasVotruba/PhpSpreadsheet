@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Information\Value;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class IsOddTest extends TestCase
+final class IsOddTest extends TestCase
 {
     public function testIsOddNoArgument(): void
     {

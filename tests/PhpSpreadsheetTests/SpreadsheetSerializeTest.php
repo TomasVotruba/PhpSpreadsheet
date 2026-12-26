@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\NamedRange;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class SpreadsheetSerializeTest extends TestCase
+final class SpreadsheetSerializeTest extends TestCase
 {
     private ?Spreadsheet $spreadsheet = null;
 

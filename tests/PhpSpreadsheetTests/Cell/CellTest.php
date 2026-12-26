@@ -18,7 +18,7 @@ use PhpOffice\PhpSpreadsheet\Style\Style;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class CellTest extends TestCase
+final class CellTest extends TestCase
 {
     private ?Spreadsheet $spreadsheet = null;
 

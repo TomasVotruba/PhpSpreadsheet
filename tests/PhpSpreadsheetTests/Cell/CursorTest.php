@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Cell\AddressRange;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class CursorTest extends TestCase
+final class CursorTest extends TestCase
 {
     public function testCursor(): void
     {

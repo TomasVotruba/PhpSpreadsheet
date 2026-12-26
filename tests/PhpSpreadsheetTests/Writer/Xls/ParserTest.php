@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Xls\Parser;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class ParserTest extends TestCase
+final class ParserTest extends TestCase
 {
     private ?Spreadsheet $spreadsheet = null;
 

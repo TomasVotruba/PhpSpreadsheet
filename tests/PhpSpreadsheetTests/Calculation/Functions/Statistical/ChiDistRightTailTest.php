@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class ChiDistRightTailTest extends AllSetupTeardown
+final class ChiDistRightTailTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerCHIDIST')]
     public function testCHIDIST(mixed $expectedResult, mixed ...$args): void

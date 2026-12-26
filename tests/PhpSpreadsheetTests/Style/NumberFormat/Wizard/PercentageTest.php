@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Exception;
 use PhpOffice\PhpSpreadsheet\Style\NumberFormat\Wizard\Percentage;
 use PHPUnit\Framework\TestCase;
 
-class PercentageTest extends TestCase
+final class PercentageTest extends TestCase
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerPercentage')]
     public function testPercentage(string $expectedResult, int $decimals): void

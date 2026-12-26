@@ -11,7 +11,7 @@ use PHPUnit\Framework\TestCase;
 
 // All tests must run in separate process due to ini_set
 #[Attributes\RunTestsInSeparateProcesses]
-class Secf5w4Test extends TestCase
+final class Secf5w4Test extends TestCase
 {
     public function testf5w4(): void
     {

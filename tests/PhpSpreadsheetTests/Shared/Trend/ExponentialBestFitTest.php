@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Shared\Trend;
 use PhpOffice\PhpSpreadsheet\Shared\Trend\ExponentialBestFit;
 use PHPUnit\Framework\TestCase;
 
-class ExponentialBestFitTest extends TestCase
+final class ExponentialBestFitTest extends TestCase
 {
     private const EBF_PRECISION6 = 1.0E-6;
     private const EBF_PRECISION5 = 1.0E-5;

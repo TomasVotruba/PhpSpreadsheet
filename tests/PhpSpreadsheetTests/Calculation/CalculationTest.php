@@ -14,7 +14,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class CalculationTest extends TestCase
+final class CalculationTest extends TestCase
 {
     private string $compatibilityMode;
 

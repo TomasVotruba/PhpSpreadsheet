@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\TextData;
 use PhpOffice\PhpSpreadsheet\Shared\StringHelper;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class ArrayToTextTest extends AllSetupTeardown
+final class ArrayToTextTest extends AllSetupTeardown
 {
     /** @param mixed[] $testData */
     #[DataProvider('providerARRAYTOTEXT')]

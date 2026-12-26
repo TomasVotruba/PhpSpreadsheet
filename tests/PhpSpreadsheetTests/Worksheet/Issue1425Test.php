@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Style\Fill;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\TestCase;
 
-class Issue1425Test extends TestCase
+final class Issue1425Test extends TestCase
 {
     private static function setBackground(Worksheet $sheet, string $cells, string $color = 'ffffff00'): void
     {

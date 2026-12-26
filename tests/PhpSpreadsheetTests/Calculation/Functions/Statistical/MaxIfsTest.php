@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
-class MaxIfsTest extends AllSetupTeardown
+final class MaxIfsTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerMAXIFS')]
     public function testMAXIFS(mixed $expectedResult, mixed ...$args): void

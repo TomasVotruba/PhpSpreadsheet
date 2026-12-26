@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\IOFactory;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class DefinedNamesCalculationTest extends TestCase
+final class DefinedNamesCalculationTest extends TestCase
 {
     #[DataProvider('namedRangeCalculationProvider1')]
     public function testNamedRangeCalculations1(string $cellAddress, float $expectedValue): void

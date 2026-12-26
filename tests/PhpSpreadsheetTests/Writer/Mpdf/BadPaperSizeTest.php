@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\PageSetup;
 use PhpOffice\PhpSpreadsheet\Writer\Pdf\Mpdf;
 use PHPUnit\Framework\TestCase;
 
-class BadPaperSizeTest extends TestCase
+final class BadPaperSizeTest extends TestCase
 {
     public function testGoodPaperSize(): void
     {

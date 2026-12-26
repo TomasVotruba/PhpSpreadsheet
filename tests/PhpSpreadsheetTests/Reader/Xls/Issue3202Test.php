@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xls;
 use PhpOffice\PhpSpreadsheet\Reader\Xls as XlsReader;
 use PHPUnit\Framework\TestCase;
 
-class Issue3202Test extends TestCase
+final class Issue3202Test extends TestCase
 {
     public function testSelectedCellWithConditionals(): void
     {

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
-class PercentRankTest extends AllSetupTeardown
+final class PercentRankTest extends AllSetupTeardown
 {
     /**
      * @param mixed[] $valueSet

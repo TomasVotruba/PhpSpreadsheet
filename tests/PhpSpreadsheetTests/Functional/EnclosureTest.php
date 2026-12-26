@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Functional;
 
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 
-class EnclosureTest extends AbstractFunctional
+final class EnclosureTest extends AbstractFunctional
 {
     public static function providerFormats(): array
     {

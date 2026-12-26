@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class YearTest extends TestCase
+final class YearTest extends TestCase
 {
     #[DataProvider('providerYEAR')]
     public function testDirectCallToYEAR(mixed $expectedResultExcel, mixed ...$args): void

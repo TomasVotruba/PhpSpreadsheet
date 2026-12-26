@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Exception as SpreadsheetException;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class CellFormulaTest extends TestCase
+final class CellFormulaTest extends TestCase
 {
     public function testSetFormulaExplicit(): void
     {

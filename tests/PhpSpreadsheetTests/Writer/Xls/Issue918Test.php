@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Helper\Html as HtmlHelper;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class Issue918Test extends AbstractFunctional
+final class Issue918Test extends AbstractFunctional
 {
     public function testEmptyRichText(): void
     {

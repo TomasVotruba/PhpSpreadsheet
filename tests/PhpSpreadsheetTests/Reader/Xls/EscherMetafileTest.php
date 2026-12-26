@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheet\Shared\Escher\DggContainer\BstoreContainer\BSE;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class EscherMetafileTest extends TestCase
+final class EscherMetafileTest extends TestCase
 {
     private const TEST_LIMIT = 64;
 

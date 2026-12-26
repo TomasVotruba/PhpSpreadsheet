@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PhpOffice\PhpSpreadsheetTests\Custom\ComplexAssert;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class ImExpTest extends ComplexAssert
+final class ImExpTest extends ComplexAssert
 {
     protected float $complexPrecision = (PHP_INT_SIZE > 4) ? 1E-12 : 1E-9;
 

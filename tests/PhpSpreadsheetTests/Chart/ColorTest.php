@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Chart\ChartColor;
 use PhpOffice\PhpSpreadsheet\Chart\DataSeriesValues;
 use PHPUnit\Framework\TestCase;
 
-class ColorTest extends TestCase
+final class ColorTest extends TestCase
 {
     public function testDefaultTypes(): void
     {

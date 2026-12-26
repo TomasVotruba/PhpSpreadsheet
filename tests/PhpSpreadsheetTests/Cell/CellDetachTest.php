@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Exception as SpreadsheetException;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class CellDetachTest extends TestCase
+final class CellDetachTest extends TestCase
 {
     private ?Spreadsheet $spreadsheet = null;
 

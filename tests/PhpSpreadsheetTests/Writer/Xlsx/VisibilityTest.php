@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class VisibilityTest extends AbstractFunctional
+final class VisibilityTest extends AbstractFunctional
 {
     /** @param array<int, bool> $visibleRows */
     #[DataProvider('dataProviderRowVisibility')]

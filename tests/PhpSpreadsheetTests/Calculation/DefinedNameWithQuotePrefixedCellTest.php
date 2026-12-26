@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\NamedRange;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class DefinedNameWithQuotePrefixedCellTest extends TestCase
+final class DefinedNameWithQuotePrefixedCellTest extends TestCase
 {
     public function testDefinedNameIsAlwaysEvaluated(): void
     {

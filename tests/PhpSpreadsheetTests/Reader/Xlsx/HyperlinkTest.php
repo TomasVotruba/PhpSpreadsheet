@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xlsx as XlsxReader;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class HyperlinkTest extends AbstractFunctional
+final class HyperlinkTest extends AbstractFunctional
 {
     public function testReadAndWriteHyperlinks(): void
     {

@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Style\ConditionalFormatting\Wizard;
 use PhpOffice\PhpSpreadsheet\Style\Style;
 use PHPUnit\Framework\TestCase;
 
-class TextValueWizardTest extends TestCase
+final class TextValueWizardTest extends TestCase
 {
     protected Style $style;
 

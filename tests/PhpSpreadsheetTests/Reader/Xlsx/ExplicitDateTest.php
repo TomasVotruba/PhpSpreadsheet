@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xlsx;
 
 use PhpOffice\PhpSpreadsheet\IOFactory;
 
-class ExplicitDateTest extends \PHPUnit\Framework\TestCase
+final class ExplicitDateTest extends \PHPUnit\Framework\TestCase
 {
     private static string $testbook = 'tests/data/Reader/XLSX/explicitdate.xlsx';
 

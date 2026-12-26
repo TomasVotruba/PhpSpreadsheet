@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\TestCase;
 
-class ApplyStylesTest extends TestCase
+final class ApplyStylesTest extends TestCase
 {
     public function testApplyFromArray(): void
     {

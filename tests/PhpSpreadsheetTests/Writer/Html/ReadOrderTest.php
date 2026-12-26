@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Style\Alignment;
 use PhpOffice\PhpSpreadsheet\Writer\Html as HtmlWriter;
 use PHPUnit\Framework\TestCase;
 
-class ReadOrderTest extends TestCase
+final class ReadOrderTest extends TestCase
 {
     public function testInline(): void
     {

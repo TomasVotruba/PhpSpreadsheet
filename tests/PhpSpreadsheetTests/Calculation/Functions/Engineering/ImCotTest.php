@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PhpOffice\PhpSpreadsheetTests\Custom\ComplexAssert;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class ImCotTest extends ComplexAssert
+final class ImCotTest extends ComplexAssert
 {
     #[DataProvider('providerIMCOT')]
     public function testDirectCallToIMCOT(float|string $expectedResult, string $arg): void

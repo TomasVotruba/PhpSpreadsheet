@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class WorkDayTest extends TestCase
+final class WorkDayTest extends TestCase
 {
     #[DataProvider('providerWORKDAY')]
     public function testDirectCallToWORKDAY(mixed $expectedResult, mixed ...$args): void

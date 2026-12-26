@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class CalculationLoggingTest extends TestCase
+final class CalculationLoggingTest extends TestCase
 {
     public function testFormulaWithLogging(): void
     {

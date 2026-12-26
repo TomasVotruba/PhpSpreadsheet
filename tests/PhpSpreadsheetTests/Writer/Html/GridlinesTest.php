@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Style\Color;
 use PhpOffice\PhpSpreadsheet\Writer\Html;
 use PhpOffice\PhpSpreadsheetTests\Functional;
 
-class GridlinesTest extends Functional\AbstractFunctional
+final class GridlinesTest extends Functional\AbstractFunctional
 {
     public function testGridlines(): void
     {

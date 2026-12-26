@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Financial;
 
-class CumPrincTest extends AllSetupTeardown
+final class CumPrincTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerCUMPRINC')]
     public function testCUMPRINC(mixed $expectedResult, mixed ...$args): void

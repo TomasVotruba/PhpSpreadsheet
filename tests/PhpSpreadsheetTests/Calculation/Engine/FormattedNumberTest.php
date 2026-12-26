@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Shared\StringHelper;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class FormattedNumberTest extends TestCase
+final class FormattedNumberTest extends TestCase
 {
     #[DataProvider('providerNumbers')]
     public function testNumber(mixed $expected, string $value): void

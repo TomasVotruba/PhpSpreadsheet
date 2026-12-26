@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Csv as CsvWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional;
 
-class CsvExcelCompatibilityTest extends Functional\AbstractFunctional
+final class CsvExcelCompatibilityTest extends Functional\AbstractFunctional
 {
     // Excel seems to have changed with how they handle this.
     // In particular, it does not recognize UTF-8 non-ASCII characters

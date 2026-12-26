@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Shared\Font;
 use PhpOffice\PhpSpreadsheet\Style\Font as StyleFont;
 use PHPUnit\Framework\TestCase;
 
-class Font3Test extends TestCase
+final class Font3Test extends TestCase
 {
     private string $holdDirectory;
 

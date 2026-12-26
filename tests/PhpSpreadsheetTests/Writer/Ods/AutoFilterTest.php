@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Writer\Ods;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class AutoFilterTest extends AbstractFunctional
+final class AutoFilterTest extends AbstractFunctional
 {
     public function testAutoFilterWriter(): void
     {

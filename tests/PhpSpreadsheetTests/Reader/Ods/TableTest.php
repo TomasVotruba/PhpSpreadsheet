@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Ods as OdsWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 use ZipArchive;
 
-class TableTest extends AbstractFunctional
+final class TableTest extends AbstractFunctional
 {
     public function testReadTables(): void
     {

@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Writer\Html;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class LongTitleTest extends AbstractFunctional
+final class LongTitleTest extends AbstractFunctional
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerTitles')]
     public function testLongTitle(string $expected, string $title): void

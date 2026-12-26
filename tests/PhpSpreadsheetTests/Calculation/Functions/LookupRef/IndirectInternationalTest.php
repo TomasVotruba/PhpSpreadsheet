@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\LookupRef;
 use PhpOffice\PhpSpreadsheet\Calculation\Functions;
 use PhpOffice\PhpSpreadsheet\Settings;
 
-class IndirectInternationalTest extends AllSetupTeardown
+final class IndirectInternationalTest extends AllSetupTeardown
 {
     private string $locale;
 

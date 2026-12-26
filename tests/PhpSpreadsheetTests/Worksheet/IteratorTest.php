@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Worksheet\Iterator;
 use PHPUnit\Framework\TestCase;
 
-class IteratorTest extends TestCase
+final class IteratorTest extends TestCase
 {
     public function testIteratorFullRange(): void
     {

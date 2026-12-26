@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class Issue4584Test extends AbstractFunctional
+final class Issue4584Test extends AbstractFunctional
 {
     public function testWriteRowDimensions(): void
     {

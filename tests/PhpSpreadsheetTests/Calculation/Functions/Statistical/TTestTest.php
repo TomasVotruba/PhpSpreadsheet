@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
-class TTestTest extends AllSetupTeardown
+final class TTestTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerTTEST')]
     public function testTTEST(mixed $expectedResult, mixed ...$args): void

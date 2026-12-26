@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Style\Fill;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class RemoveTest extends TestCase
+final class RemoveTest extends TestCase
 {
     public function testRemoveRow(): void
     {

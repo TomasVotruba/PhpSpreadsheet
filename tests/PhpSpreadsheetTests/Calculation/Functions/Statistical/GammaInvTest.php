@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class GammaInvTest extends AllSetupTeardown
+final class GammaInvTest extends AllSetupTeardown
 {
     private function gammaInvFormulaResult(float $probability, float $alpha, float $beta): mixed
     {

@@ -16,7 +16,7 @@ use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 use ReflectionMethod;
 
-class CurrencyTest extends TestCase
+final class CurrencyTest extends TestCase
 {
     protected function tearDown(): void
     {

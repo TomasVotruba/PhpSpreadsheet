@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class ExponDistTest extends AllSetupTeardown
+final class ExponDistTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerEXPONDIST')]
     public function testEXPONDIST(mixed $expectedResult, mixed ...$args): void

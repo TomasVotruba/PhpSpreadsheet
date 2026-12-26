@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Shared\Date;
 use PhpOffice\PhpSpreadsheet\Shared\TimeZone;
 use PHPUnit\Framework\TestCase;
 
-class TimeZoneTest extends TestCase
+final class TimeZoneTest extends TestCase
 {
     private string $tztimezone;
 

@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Writer\Xls;
 
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class Sample19Test extends AbstractFunctional
+final class Sample19Test extends AbstractFunctional
 {
     public function testSample19Xls(): void
     {

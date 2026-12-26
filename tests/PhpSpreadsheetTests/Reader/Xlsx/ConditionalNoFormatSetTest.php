@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Shared\File;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\TestCase;
 
-class ConditionalNoFormatSetTest extends TestCase
+final class ConditionalNoFormatSetTest extends TestCase
 {
     public function testNoFormatTest(): void
     {

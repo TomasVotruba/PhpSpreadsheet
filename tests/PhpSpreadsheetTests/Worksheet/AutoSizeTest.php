@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Table\TableStyle;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\TestCase;
 
-class AutoSizeTest extends TestCase
+final class AutoSizeTest extends TestCase
 {
     private Spreadsheet $spreadsheet;
 

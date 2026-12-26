@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Style;
 use PhpOffice\PhpSpreadsheet\Style\Color;
 use PHPUnit\Framework\TestCase;
 
-class ColorTest extends TestCase
+final class ColorTest extends TestCase
 {
     public function testNewColor(): void
     {

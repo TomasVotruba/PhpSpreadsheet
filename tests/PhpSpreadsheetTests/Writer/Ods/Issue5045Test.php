@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Ods as OdsWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class Issue5045Test extends AbstractFunctional
+final class Issue5045Test extends AbstractFunctional
 {
     private function spreadsheet(): Spreadsheet
     {

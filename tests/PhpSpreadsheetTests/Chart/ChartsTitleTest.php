@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Chart\Title;
 use PhpOffice\PhpSpreadsheet\IOFactory;
 use PHPUnit\Framework\TestCase;
 
-class ChartsTitleTest extends TestCase
+final class ChartsTitleTest extends TestCase
 {
     private static function getTitleText(?Title $title): string
     {

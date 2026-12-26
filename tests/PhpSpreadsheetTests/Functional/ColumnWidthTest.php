@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Functional;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class ColumnWidthTest extends AbstractFunctional
+final class ColumnWidthTest extends AbstractFunctional
 {
     public static function providerFormats(): array
     {

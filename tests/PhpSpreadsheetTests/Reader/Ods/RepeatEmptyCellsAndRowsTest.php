@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Ods;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class RepeatEmptyCellsAndRowsTest extends AbstractFunctional
+final class RepeatEmptyCellsAndRowsTest extends AbstractFunctional
 {
     public function testSaveAndLoadHyperlinks(): void
     {

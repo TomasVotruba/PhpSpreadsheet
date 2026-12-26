@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Exception;
 use PhpOffice\PhpSpreadsheet\Style\NumberFormat\Wizard\Scientific;
 use PHPUnit\Framework\TestCase;
 
-class ScientificTest extends TestCase
+final class ScientificTest extends TestCase
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerScientific')]
     public function testScientific(string $expectedResult, int $decimals): void

@@ -13,7 +13,7 @@ use PhpOffice\PhpSpreadsheet\Style\Font;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class GnumericStylesTest extends TestCase
+final class GnumericStylesTest extends TestCase
 {
     #[DataProvider('providerBorderStyle')]
     public function testBorderStyle(string $style, string $expectedResult): void

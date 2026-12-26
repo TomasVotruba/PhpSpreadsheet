@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Style\NumberFormat\Wizard;
 use PhpOffice\PhpSpreadsheet\Style\NumberFormat\Wizard\Time;
 use PHPUnit\Framework\TestCase;
 
-class TimeTest extends TestCase
+final class TimeTest extends TestCase
 {
     /**
      * @param null|string|string[] $separators

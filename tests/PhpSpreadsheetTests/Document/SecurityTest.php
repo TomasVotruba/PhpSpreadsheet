@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Protection;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class SecurityTest extends AbstractFunctional
+final class SecurityTest extends AbstractFunctional
 {
     public function testSecurity(): void
     {

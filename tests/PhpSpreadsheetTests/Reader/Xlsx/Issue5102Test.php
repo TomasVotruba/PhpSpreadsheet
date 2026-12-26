@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\Reader\Xlsx as XlsxReader;
 use PHPUnit\Framework\TestCase;
 
-class Issue5102Test extends TestCase
+final class Issue5102Test extends TestCase
 {
     private const INFILE = 'tests/data/Reader/XLSX/benign_min1_max16384.xlsx';
 

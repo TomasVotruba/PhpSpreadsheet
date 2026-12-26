@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Style\Protection;
 use PHPUnit\Framework\TestCase;
 
-class Protection2Test extends TestCase
+final class Protection2Test extends TestCase
 {
     public function testisHiddenOnFormulaBar(): void
     {

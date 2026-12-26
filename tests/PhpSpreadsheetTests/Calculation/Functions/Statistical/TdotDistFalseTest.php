@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class TdotDistFalseTest extends AllSetupTeardown
+final class TdotDistFalseTest extends AllSetupTeardown
 {
     #[DataProvider('providerTdotDistFalse')]
     public function testTdotDistFalse(mixed $expectedResult, mixed $value, mixed $degrees): void

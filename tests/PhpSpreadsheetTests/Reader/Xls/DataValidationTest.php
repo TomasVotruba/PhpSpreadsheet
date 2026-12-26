@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xls;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class DataValidationTest extends TestCase
+final class DataValidationTest extends TestCase
 {
     /** @param mixed[] $expectedRule */
     #[DataProvider('dataValidationProvider')]

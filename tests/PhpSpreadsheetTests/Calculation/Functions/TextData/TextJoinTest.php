@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\TextData;
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class TextJoinTest extends AllSetupTeardown
+final class TextJoinTest extends AllSetupTeardown
 {
     /** @param mixed[] $args */
     #[DataProvider('providerTEXTJOIN')]

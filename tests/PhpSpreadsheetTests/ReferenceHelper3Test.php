@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\NamedRange;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class ReferenceHelper3Test extends TestCase
+final class ReferenceHelper3Test extends TestCase
 {
     public function testIssue3661(): void
     {

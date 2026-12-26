@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xml;
 use PhpOffice\PhpSpreadsheet\Shared\Date;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class DataValidationsTest extends AbstractFunctional
+final class DataValidationsTest extends AbstractFunctional
 {
     private string $filename = 'tests/data/Reader/Xml/datavalidations.xml';
 

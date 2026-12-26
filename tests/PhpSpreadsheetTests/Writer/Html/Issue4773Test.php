@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Style\Alignment;
 use PhpOffice\PhpSpreadsheet\Writer\Html as HtmlWriter;
 use PHPUnit\Framework\TestCase;
 
-class Issue4773Test extends TestCase
+final class Issue4773Test extends TestCase
 {
     public static function testLineBreaks(): void
     {

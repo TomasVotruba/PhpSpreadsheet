@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\NamedRange;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class DefinedNamesTest extends AbstractFunctional
+final class DefinedNamesTest extends AbstractFunctional
 {
     public function testDefinedNamesWriter(): void
     {

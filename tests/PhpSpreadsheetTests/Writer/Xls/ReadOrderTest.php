@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Style\Alignment;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class ReadOrderTest extends AbstractFunctional
+final class ReadOrderTest extends AbstractFunctional
 {
     public function testBooleanLiteral(): void
     {

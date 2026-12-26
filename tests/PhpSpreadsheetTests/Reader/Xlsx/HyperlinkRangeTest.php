@@ -9,7 +9,7 @@ use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 use ZipArchive;
 
-class HyperlinkRangeTest extends TestCase
+final class HyperlinkRangeTest extends TestCase
 {
     private const EXTERNAL_URL = 'https://www.example.com/';
 

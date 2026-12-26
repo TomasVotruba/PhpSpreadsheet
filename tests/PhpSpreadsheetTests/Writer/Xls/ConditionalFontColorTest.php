@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Style\Conditional;
 use PhpOffice\PhpSpreadsheet\Style\Fill;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class ConditionalFontColorTest extends AbstractFunctional
+final class ConditionalFontColorTest extends AbstractFunctional
 {
     public function testConditionalFontColor(): void
     {

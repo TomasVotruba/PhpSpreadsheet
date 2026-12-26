@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 use SimpleXMLElement;
 
-class Issue3679ImgTest extends AbstractFunctional
+final class Issue3679ImgTest extends AbstractFunctional
 {
     public function testCroppedPicture(): void
     {

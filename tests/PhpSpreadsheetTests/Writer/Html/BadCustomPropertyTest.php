@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xlsx as XlsxReader;
 use PhpOffice\PhpSpreadsheet\Writer\Html as HtmlWriter;
 use PHPUnit\Framework\TestCase;
 
-class BadCustomPropertyTest extends TestCase
+final class BadCustomPropertyTest extends TestCase
 {
     public function testBadCustomProperty(): void
     {

@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xml;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class BadDateTest extends TestCase
+final class BadDateTest extends TestCase
 {
     #[DataProvider('providerXmlSpreadsheet')]
     public function testXml(string $filename): void

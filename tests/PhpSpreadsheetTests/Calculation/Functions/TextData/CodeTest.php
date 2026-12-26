@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PhpOffice\PhpSpreadsheet\Calculation\TextData\CharacterConvert as CC;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class CodeTest extends AllSetupTeardown
+final class CodeTest extends AllSetupTeardown
 {
     protected function tearDown(): void
     {

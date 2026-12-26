@@ -17,7 +17,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx;
 use PHPUnit\Framework\TestCase;
 
-class Issue3397Test extends TestCase
+final class Issue3397Test extends TestCase
 {
     public function testPreliminaries(): void
     {

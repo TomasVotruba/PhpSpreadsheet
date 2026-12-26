@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Shared\Font;
 use PhpOffice\PhpSpreadsheet\Style\Font as StyleFont;
 use PHPUnit\Framework\TestCase;
 
-class FontTest extends TestCase
+final class FontTest extends TestCase
 {
     const FONT_PRECISION = 1.0E-12;
 

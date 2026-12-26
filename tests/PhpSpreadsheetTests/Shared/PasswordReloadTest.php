@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Shared\PasswordHasher;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class PasswordReloadTest extends AbstractFunctional
+final class PasswordReloadTest extends AbstractFunctional
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerPasswords')]
     public function testPasswordReload(string $format, string $algorithm, bool $supported = true): void

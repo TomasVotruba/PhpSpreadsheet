@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class TextSplitTest extends AllSetupTeardown
+final class TextSplitTest extends AllSetupTeardown
 {
     /** @param mixed[] $argument */
     private function setDelimiterArgument(array $argument, string $column): string

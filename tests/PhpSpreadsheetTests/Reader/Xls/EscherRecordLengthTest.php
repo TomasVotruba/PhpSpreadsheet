@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Shared\Escher as SharedEscher;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class EscherRecordLengthTest extends TestCase
+final class EscherRecordLengthTest extends TestCase
 {
     /** @return array<string, array{int}> */
     public static function invalidLengths(): array

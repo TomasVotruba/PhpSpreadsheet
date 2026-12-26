@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Html;
 use PHPUnit\Framework\TestCase;
 
-class NoJavascriptLinksTest extends TestCase
+final class NoJavascriptLinksTest extends TestCase
 {
     public function testNoJavascriptLinks(): void
     {

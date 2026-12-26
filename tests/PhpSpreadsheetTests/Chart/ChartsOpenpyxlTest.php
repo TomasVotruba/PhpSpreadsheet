@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Chart;
 use PhpOffice\PhpSpreadsheet\Reader\Xlsx as XlsxReader;
 use PHPUnit\Framework\TestCase;
 
-class ChartsOpenpyxlTest extends TestCase
+final class ChartsOpenpyxlTest extends TestCase
 {
     private const DIRECTORY = 'samples' . DIRECTORY_SEPARATOR . 'templates' . DIRECTORY_SEPARATOR;
 

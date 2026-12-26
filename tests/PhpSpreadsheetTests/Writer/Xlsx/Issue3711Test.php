@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Cell\DataType;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class Issue3711Test extends AbstractFunctional
+final class Issue3711Test extends AbstractFunctional
 {
     public function testIssue3711(): void
     {

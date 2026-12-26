@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PhpOffice\PhpSpreadsheet\NamedRange;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class DropTest extends AllSetupTeardown
+final class DropTest extends AllSetupTeardown
 {
     #[DataProvider('providerDrop')]
     public function testDrop(mixed $expectedResult, string $formula): void

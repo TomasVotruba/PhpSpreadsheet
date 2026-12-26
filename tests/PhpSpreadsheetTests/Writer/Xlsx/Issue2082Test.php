@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as Writer;
 use PHPUnit\Framework\TestCase;
 
-class Issue2082Test extends TestCase
+final class Issue2082Test extends TestCase
 {
     public function testBoolWrite(): void
     {

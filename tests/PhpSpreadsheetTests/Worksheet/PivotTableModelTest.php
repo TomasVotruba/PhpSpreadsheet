@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\PivotTable\PivotFieldGroup;
 use PhpOffice\PhpSpreadsheet\Worksheet\PivotTable\PivotTable;
 use PHPUnit\Framework\TestCase;
 
-class PivotTableModelTest extends TestCase
+final class PivotTableModelTest extends TestCase
 {
     public function testNumericFieldGroupAccessors(): void
     {

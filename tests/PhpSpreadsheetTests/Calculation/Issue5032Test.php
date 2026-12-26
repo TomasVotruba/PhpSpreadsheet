@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class Issue5032Test extends TestCase
+final class Issue5032Test extends TestCase
 {
     public function testMissingSheet(): void
     {

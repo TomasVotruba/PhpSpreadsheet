@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class Issue3552Test extends AbstractFunctional
+final class Issue3552Test extends AbstractFunctional
 {
     private static string $testbook = 'tests/data/Reader/XLSX/issue.3552.xlsx';
 

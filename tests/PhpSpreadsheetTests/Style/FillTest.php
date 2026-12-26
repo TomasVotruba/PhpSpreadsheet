@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Style\Color;
 use PhpOffice\PhpSpreadsheet\Style\Fill;
 use PHPUnit\Framework\TestCase;
 
-class FillTest extends TestCase
+final class FillTest extends TestCase
 {
     public function testNonSupervisorColor(): void
     {

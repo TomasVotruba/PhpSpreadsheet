@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PhpOffice\PhpSpreadsheetTests\Custom\ComplexAssert;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class ImLog10Test extends ComplexAssert
+final class ImLog10Test extends ComplexAssert
 {
     #[DataProvider('providerIMLOG10')]
     public function testDirectCallToIMLOG10(string $expectedResult, string $arg): void

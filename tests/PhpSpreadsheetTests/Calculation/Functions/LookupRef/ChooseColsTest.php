@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PhpOffice\PhpSpreadsheet\NamedRange;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class ChooseColsTest extends AllSetupTeardown
+final class ChooseColsTest extends AllSetupTeardown
 {
     #[DataProvider('providerChooseCols')]
     public function testChooseCols(mixed $expectedResult, string $formula): void

@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class TinvTest extends AllSetupTeardown
+final class TinvTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerTINV')]
     public function testTINV(mixed $expectedResult, mixed $probability, mixed $degrees): void

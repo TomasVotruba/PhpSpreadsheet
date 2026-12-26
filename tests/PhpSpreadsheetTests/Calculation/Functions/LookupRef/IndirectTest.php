@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\NamedRange;
 use PhpOffice\PhpSpreadsheet\Reader\Xlsx as ReaderXlsx;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class IndirectTest extends AllSetupTeardown
+final class IndirectTest extends AllSetupTeardown
 {
     #[DataProvider('providerINDIRECT')]
     public function testINDIRECT(mixed $expectedResult, mixed $cellReference = 'omitted', mixed $a1 = 'omitted'): void

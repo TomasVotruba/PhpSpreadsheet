@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PhpOffice\PhpSpreadsheetTests\Custom\ComplexAssert;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class ImSinhTest extends ComplexAssert
+final class ImSinhTest extends ComplexAssert
 {
     #[DataProvider('providerIMSINH')]
     public function testDirectCallToIMSINH(string $expectedResult, string $arg): void

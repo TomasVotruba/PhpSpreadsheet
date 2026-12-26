@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheet\Shared\Date;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class XmlLoadTest extends TestCase
+final class XmlLoadTest extends TestCase
 {
     private ?Spreadsheet $spreadsheet = null;
 

@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\IOFactory;
 use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 use PHPUnit\Framework\TestCase;
 
-class DirectorySeparatorTest extends TestCase
+final class DirectorySeparatorTest extends TestCase
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerDirectorySeparator')]
     public function testDirectorySeparatorIdentify(string $fileName): void

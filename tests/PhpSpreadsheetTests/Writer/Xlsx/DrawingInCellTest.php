@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Drawing;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class DrawingInCellTest extends AbstractFunctional
+final class DrawingInCellTest extends AbstractFunctional
 {
     public function testCreateFileWithPictureInCell(): void
     {

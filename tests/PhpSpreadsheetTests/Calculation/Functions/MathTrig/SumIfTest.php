@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 use PhpOffice\PhpSpreadsheet\Calculation\Exception as CalcException;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class SumIfTest extends AllSetupTeardown
+final class SumIfTest extends AllSetupTeardown
 {
     /**
      * @param mixed[] $array1

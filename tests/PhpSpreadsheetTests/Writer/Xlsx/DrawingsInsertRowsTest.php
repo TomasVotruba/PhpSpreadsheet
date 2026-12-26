@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Writer\Xlsx;
 use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class DrawingsInsertRowsTest extends AbstractFunctional
+final class DrawingsInsertRowsTest extends AbstractFunctional
 {
     /**
      * Test save and load XLSX file with drawing on 2nd worksheet.

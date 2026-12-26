@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Style\Alignment;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class CommentAlignmentTest extends AbstractFunctional
+final class CommentAlignmentTest extends AbstractFunctional
 {
     public function testIssue4004(): void
     {

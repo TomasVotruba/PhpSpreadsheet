@@ -14,7 +14,7 @@ use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class EDateTest extends TestCase
+final class EDateTest extends TestCase
 {
     private string $returnDateType;
 

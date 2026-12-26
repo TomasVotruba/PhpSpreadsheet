@@ -12,7 +12,7 @@ use PHPUnit\Framework\TestCase;
 
 // All tests must run in separate process due to ini_set
 #[Attributes\RunTestsInSeparateProcesses]
-class Sec36jjTest extends TestCase
+final class Sec36jjTest extends TestCase
 {
     private const XLSX_FILE = 'tests/data/Reader/XLSX/sec36jj.bomb-rels.xlsx';
 

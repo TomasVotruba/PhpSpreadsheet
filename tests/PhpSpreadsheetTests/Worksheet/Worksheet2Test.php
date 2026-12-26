@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\TestCase;
 
-class Worksheet2Test extends TestCase
+final class Worksheet2Test extends TestCase
 {
     public function testMiscellaneous(): void
     {

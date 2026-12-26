@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\TestCase;
 
-class DefinedNameTest extends TestCase
+final class DefinedNameTest extends TestCase
 {
     private Spreadsheet $spreadsheet;
 

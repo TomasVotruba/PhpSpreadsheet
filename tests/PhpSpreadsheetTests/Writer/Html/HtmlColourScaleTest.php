@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xlsx as XlsxReader;
 use PhpOffice\PhpSpreadsheet\Writer\Html as HtmlWriter;
 use PHPUnit\Framework\TestCase;
 
-class HtmlColourScaleTest extends TestCase
+final class HtmlColourScaleTest extends TestCase
 {
     private string $data = '';
 

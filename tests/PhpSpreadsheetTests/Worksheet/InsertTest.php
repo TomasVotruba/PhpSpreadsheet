@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Worksheet;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class InsertTest extends TestCase
+final class InsertTest extends TestCase
 {
     public function testInsertRow(): void
     {

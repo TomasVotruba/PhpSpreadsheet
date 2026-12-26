@@ -15,7 +15,7 @@ use PhpOffice\PhpSpreadsheet\Shared\OLERead;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class OLEValidationTest extends TestCase
+final class OLEValidationTest extends TestCase
 {
     /** @param Closure(string): void $assertion */
     private static function withTempFile(string $data, Closure $assertion): void

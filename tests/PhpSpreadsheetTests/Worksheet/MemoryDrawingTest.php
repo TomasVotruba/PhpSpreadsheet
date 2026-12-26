@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Exception;
 use PhpOffice\PhpSpreadsheet\Worksheet\MemoryDrawing;
 use PHPUnit\Framework\TestCase;
 
-class MemoryDrawingTest extends TestCase
+final class MemoryDrawingTest extends TestCase
 {
     public function testMemoryDrawing(): void
     {

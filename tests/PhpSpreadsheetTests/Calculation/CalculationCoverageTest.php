@@ -13,7 +13,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\Attributes;
 use PHPUnit\Framework\TestCase;
 
-class CalculationCoverageTest extends TestCase
+final class CalculationCoverageTest extends TestCase
 {
     public function testClone(): void
     {

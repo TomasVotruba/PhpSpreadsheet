@@ -13,7 +13,7 @@ use PHPUnit\Framework\TestCase;
 /**
  * LOG10 is a function, but it is also a valid cell address (column LOG, row 10).
  */
-class FunctionNameLikeCellReferenceTest extends TestCase
+final class FunctionNameLikeCellReferenceTest extends TestCase
 {
     public function testInsertRow(): void
     {

@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Chart\Properties;
 use PhpOffice\PhpSpreadsheet\Exception;
 use PHPUnit\Framework\TestCase;
 
-class DataSeriesValuesTest extends TestCase
+final class DataSeriesValuesTest extends TestCase
 {
     public function testSetDataType(): void
     {

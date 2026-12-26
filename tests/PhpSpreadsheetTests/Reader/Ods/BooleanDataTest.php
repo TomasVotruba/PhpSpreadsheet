@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Ods as OdsWriter;
 use PHPUnit\Framework\TestCase;
 
-class BooleanDataTest extends TestCase
+final class BooleanDataTest extends TestCase
 {
     private string $tempfile = '';
 

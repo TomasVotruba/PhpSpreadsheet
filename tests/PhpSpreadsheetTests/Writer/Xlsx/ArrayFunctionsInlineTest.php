@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class ArrayFunctionsInlineTest extends AbstractFunctional
+final class ArrayFunctionsInlineTest extends AbstractFunctional
 {
     public function testInlineArrays(): void
     {

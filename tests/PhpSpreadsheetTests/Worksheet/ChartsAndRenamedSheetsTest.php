@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\TestCase;
 
-class ChartsAndRenamedSheetsTest extends TestCase
+final class ChartsAndRenamedSheetsTest extends TestCase
 {
     public function testRenameSheet(): void
     {

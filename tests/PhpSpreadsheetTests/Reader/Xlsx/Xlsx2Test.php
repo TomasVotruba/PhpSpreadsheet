@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Style\Conditional;
 use PhpOffice\PhpSpreadsheet\Style\Fill;
 use PHPUnit\Framework\TestCase;
 
-class Xlsx2Test extends TestCase
+final class Xlsx2Test extends TestCase
 {
     public function testLoadXlsxConditionalFormatting2(): void
     {

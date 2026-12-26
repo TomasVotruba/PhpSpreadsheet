@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\LookupRef\Sort;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class SortByTest extends TestCase
+final class SortByTest extends TestCase
 {
     public function testSortOnScalar(): void
     {

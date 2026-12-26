@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class CloneTest extends TestCase
+final class CloneTest extends TestCase
 {
     #[DataProvider('providerCopyClone')]
     public function testUnattachedIndex(string $type): void

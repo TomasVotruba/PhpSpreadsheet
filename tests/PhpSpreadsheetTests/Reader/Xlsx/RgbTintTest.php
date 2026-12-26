@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\IOFactory;
 use PHPUnit\Framework\TestCase;
 
-class RgbTintTest extends TestCase
+final class RgbTintTest extends TestCase
 {
     public static function compareColors(string $style, string $text): string
     {

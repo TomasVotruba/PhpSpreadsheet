@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Style\NumberFormat;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class LocaleFloatsTest extends AbstractFunctional
+final class LocaleFloatsTest extends AbstractFunctional
 {
     private false|string $currentPhpLocale;
 

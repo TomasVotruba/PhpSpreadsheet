@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Html;
 use PhpOffice\PhpSpreadsheet\Reader\Html as HtmlReader;
 use PHPUnit\Framework\TestCase;
 
-class BorderTest extends TestCase
+final class BorderTest extends TestCase
 {
     public function testNormalBorders(): void
     {

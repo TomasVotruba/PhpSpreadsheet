@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\RichText\RichText;
 use PHPUnit\Framework\TestCase;
 use ZipArchive;
 
-class Issue2362Test extends TestCase
+final class Issue2362Test extends TestCase
 {
     public function testPreliminaries(): void
     {

@@ -6,7 +6,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xls;
 use PhpOffice\PhpSpreadsheet\Shared\Date;
 use PHPUnit\Framework\TestCase;
 
-class DateReaderTest extends TestCase
+final class DateReaderTest extends TestCase
 {
     protected function tearDown(): void
     {

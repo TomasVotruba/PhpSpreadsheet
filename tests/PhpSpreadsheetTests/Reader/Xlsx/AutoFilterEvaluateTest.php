@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\AutoFilter\Column\Rule;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class AutoFilterEvaluateTest extends AbstractFunctional
+final class AutoFilterEvaluateTest extends AbstractFunctional
 {
     /** @return int[] */
     private function getVisibleSheet(Worksheet $sheet): array

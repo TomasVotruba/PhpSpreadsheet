@@ -18,7 +18,7 @@ use Stringable;
 /**
  * Tests for DefaultValueBinder::dataTypeForValue().
  */
-class DefaultValueBinderTest extends TestCase
+final class DefaultValueBinderTest extends TestCase
 {
     /**
      * Test data type detection for various value types.

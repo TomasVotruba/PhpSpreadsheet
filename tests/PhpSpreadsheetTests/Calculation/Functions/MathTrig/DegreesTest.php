@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class DegreesTest extends AllSetupTeardown
+final class DegreesTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerDEGREES')]
     public function testDegrees(mixed $expectedResult, mixed $number = 'omitted'): void

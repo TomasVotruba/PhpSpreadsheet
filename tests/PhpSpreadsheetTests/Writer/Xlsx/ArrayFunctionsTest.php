@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\TestCase;
 
-class ArrayFunctionsTest extends TestCase
+final class ArrayFunctionsTest extends TestCase
 {
     private string $outputFile = '';
 

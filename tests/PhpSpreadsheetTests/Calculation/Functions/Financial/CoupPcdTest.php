@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Financial;
 
-class CoupPcdTest extends AllSetupTeardown
+final class CoupPcdTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerCOUPPCD')]
     public function testCOUPPCD(mixed $expectedResult, mixed ...$args): void

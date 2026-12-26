@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Worksheet\Table;
 use PHPUnit\Framework\TestCase;
 
-class StructuredReferenceTest extends TestCase
+final class StructuredReferenceTest extends TestCase
 {
     protected Spreadsheet $spreadSheet;
 

@@ -16,7 +16,7 @@ use PhpOffice\PhpSpreadsheet\Style\Fill;
 use PhpOffice\PhpSpreadsheet\Style\Font;
 use PHPUnit\Framework\TestCase;
 
-class GnumericLoadTest extends TestCase
+final class GnumericLoadTest extends TestCase
 {
     public function testLoad(): void
     {

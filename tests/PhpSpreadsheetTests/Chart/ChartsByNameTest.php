@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheet\Exception as SpreadsheetException;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class ChartsByNameTest extends TestCase
+final class ChartsByNameTest extends TestCase
 {
     public function testChartByName(): void
     {

@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xls;
 use PHPUnit\Framework\TestCase;
 
-class Issue642Test extends TestCase
+final class Issue642Test extends TestCase
 {
     public function testCharOutsideBMP(): void
     {

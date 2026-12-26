@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\RichText\RichText;
 use PHPUnit\Framework\TestCase;
 
-class XlsxRootZipFilesTest extends TestCase
+final class XlsxRootZipFilesTest extends TestCase
 {
     private static string $testbook = 'tests/data/Reader/XLSX/rootZipFiles.xlsx';
 

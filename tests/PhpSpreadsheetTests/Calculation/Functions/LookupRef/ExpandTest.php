@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PhpOffice\PhpSpreadsheet\NamedRange;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class ExpandTest extends AllSetupTeardown
+final class ExpandTest extends AllSetupTeardown
 {
     #[DataProvider('providerExpand')]
     public function testExpand(mixed $expectedResult, string $formula): void

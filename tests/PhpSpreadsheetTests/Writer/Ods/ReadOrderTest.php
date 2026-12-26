@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Ods;
 use PhpOffice\PhpSpreadsheet\Writer\Ods\Content;
 use PHPUnit\Framework\TestCase;
 
-class ReadOrderTest extends TestCase
+final class ReadOrderTest extends TestCase
 {
     public function testReadOrder(): void
     {

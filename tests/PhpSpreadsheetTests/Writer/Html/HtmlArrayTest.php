@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class HtmlArrayTest extends AbstractFunctional
+final class HtmlArrayTest extends AbstractFunctional
 {
     public function testArray(): void
     {

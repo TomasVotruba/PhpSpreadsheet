@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Cell\DataType;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class SetValueExplicitQuotePrefixPerfTest extends TestCase
+final class SetValueExplicitQuotePrefixPerfTest extends TestCase
 {
     public function testQuotePrefixAppliedForLeadingEqualsString(): void
     {

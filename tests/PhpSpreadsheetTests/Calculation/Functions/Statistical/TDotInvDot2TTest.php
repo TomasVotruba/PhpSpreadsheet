@@ -9,7 +9,7 @@ use PHPUnit\Framework\Attributes\DataProvider;
 
 // Note that TINV and T.INV.2T should return same results,
 // so this member just borrows the TINV data.
-class TDotInvDot2TTest extends AllSetupTeardown
+final class TDotInvDot2TTest extends AllSetupTeardown
 {
     #[DataProvider('providerTINV')]
     public function testTdotINV(mixed $expectedResult, mixed $probability, mixed $degrees): void

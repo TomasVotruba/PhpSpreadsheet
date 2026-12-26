@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
-class AveDevTest extends AllSetupTeardown
+final class AveDevTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerAVEDEV')]
     public function testAVEDEV(mixed $expectedResult, mixed ...$args): void

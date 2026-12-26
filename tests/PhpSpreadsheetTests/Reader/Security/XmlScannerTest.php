@@ -13,7 +13,7 @@ use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 use XMLReader;
 
-class XmlScannerTest extends TestCase
+final class XmlScannerTest extends TestCase
 {
     #[DataProvider('providerValidXML')]
     public function testValidXML(string $filename, string $expectedResult): void

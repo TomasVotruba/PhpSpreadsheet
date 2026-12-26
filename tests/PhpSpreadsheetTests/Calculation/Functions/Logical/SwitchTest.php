@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Logical;
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class SwitchTest extends AllSetupTeardown
+final class SwitchTest extends AllSetupTeardown
 {
     #[DataProvider('providerSwitch')]
     public function testSWITCH(mixed $expectedResult, mixed ...$args): void

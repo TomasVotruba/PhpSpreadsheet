@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Style\Conditional;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class ConditionalFormattingExpressionTest extends TestCase
+final class ConditionalFormattingExpressionTest extends TestCase
 {
     /** @param mixed[][] $expectedRule */
     #[DataProvider('conditionalFormattingProvider')]

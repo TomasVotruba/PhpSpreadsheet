@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Functions;
 use PhpOffice\PhpSpreadsheet\Calculation\LookupRef;
 use PHPUnit\Framework\TestCase;
 
-class TransposeTest extends TestCase
+final class TransposeTest extends TestCase
 {
     protected function setUp(): void
     {

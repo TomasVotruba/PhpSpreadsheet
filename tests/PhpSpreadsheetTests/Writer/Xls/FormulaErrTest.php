@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Exception as WriterException;
 use PhpOffice\PhpSpreadsheet\Writer\Xls\Worksheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class FormulaErrTest extends AbstractFunctional
+final class FormulaErrTest extends AbstractFunctional
 {
     private ?Spreadsheet $spreadsheet = null;
 

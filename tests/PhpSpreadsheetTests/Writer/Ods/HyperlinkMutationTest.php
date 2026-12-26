@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\TestCase;
 use ZipArchive;
 
-class HyperlinkMutationTest extends TestCase
+final class HyperlinkMutationTest extends TestCase
 {
     public function testSaveLeavesHyperlinksAlone(): void
     {

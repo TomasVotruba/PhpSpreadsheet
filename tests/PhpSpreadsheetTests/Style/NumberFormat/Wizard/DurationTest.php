@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Style\NumberFormat\Wizard\Duration;
 use PHPUnit\Framework\TestCase;
 use ReflectionMethod;
 
-class DurationTest extends TestCase
+final class DurationTest extends TestCase
 {
     /**
      * @param null|string|string[] $separators

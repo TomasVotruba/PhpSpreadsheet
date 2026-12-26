@@ -13,7 +13,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PhpOffice\PhpSpreadsheetBenchmarks\XlsxStreamingReadClass as Xlsx2;
 use PHPUnit\Framework\TestCase;
 
-class XlsxStreamingReadTest extends TestCase
+final class XlsxStreamingReadTest extends TestCase
 {
     private string $tempFile = '';
 

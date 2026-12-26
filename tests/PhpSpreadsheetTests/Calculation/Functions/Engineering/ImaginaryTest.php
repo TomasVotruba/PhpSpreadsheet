@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Exception as CalculationException;
 use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class ImaginaryTest extends AllSetupTeardown
+final class ImaginaryTest extends AllSetupTeardown
 {
     const COMPLEX_PRECISION = 1E-12;
 

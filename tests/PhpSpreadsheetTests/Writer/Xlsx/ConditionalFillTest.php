@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Style\Fill;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\TestCase;
 
-class ConditionalFillTest extends TestCase
+final class ConditionalFillTest extends TestCase
 {
     public function testFill(): void
     {

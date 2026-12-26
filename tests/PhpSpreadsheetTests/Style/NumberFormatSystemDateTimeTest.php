@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Style\NumberFormat;
 use PHPUnit\Framework\TestCase;
 
-class NumberFormatSystemDateTimeTest extends TestCase
+final class NumberFormatSystemDateTimeTest extends TestCase
 {
     private string $shortDateFormat;
 

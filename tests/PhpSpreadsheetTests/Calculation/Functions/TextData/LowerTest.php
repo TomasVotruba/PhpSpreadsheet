@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PhpOffice\PhpSpreadsheet\Settings;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class LowerTest extends AllSetupTeardown
+final class LowerTest extends AllSetupTeardown
 {
     #[DataProvider('providerLOWER')]
     public function testLOWER(mixed $expectedResult, mixed $str = 'omitted'): void

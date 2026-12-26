@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class TrimMeanTest extends AllSetupTeardown
+final class TrimMeanTest extends AllSetupTeardown
 {
     /** @param mixed[] $args */
     #[DataProvider('providerTRIMMEAN')]

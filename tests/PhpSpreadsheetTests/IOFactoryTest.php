@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheet\Writer;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class IOFactoryTest extends TestCase
+final class IOFactoryTest extends TestCase
 {
     #[DataProvider('providerCreateWriter')]
     public function testCreateWriter(string $name, string $expected): void

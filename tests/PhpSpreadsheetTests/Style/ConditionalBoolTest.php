@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheet\Style\Fill;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\TestCase;
 
-class ConditionalBoolTest extends TestCase
+final class ConditionalBoolTest extends TestCase
 {
     private string $outfile = '';
 

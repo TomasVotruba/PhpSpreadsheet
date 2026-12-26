@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
-class InterceptTest extends AllSetupTeardown
+final class InterceptTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerINTERCEPT')]
     public function testINTERCEPT(mixed $expectedResult, mixed ...$args): void

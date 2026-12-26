@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xml;
 use PhpOffice\PhpSpreadsheet\Style\Border;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class XmlIssue4002Test extends AbstractFunctional
+final class XmlIssue4002Test extends AbstractFunctional
 {
     private const XML_DATA = <<< 'EOT'
         <?xml version="1.0"?>

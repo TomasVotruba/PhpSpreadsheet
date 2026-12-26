@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Exception as ReaderException;
 use PhpOffice\PhpSpreadsheet\Shared\OLE;
 use PHPUnit\Framework\TestCase;
 
-class OLETest extends TestCase
+final class OLETest extends TestCase
 {
     public function testReadNotOle(): void
     {

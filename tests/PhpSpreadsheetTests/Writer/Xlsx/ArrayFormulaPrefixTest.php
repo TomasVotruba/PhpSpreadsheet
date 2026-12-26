@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class ArrayFormulaPrefixTest extends AbstractFunctional
+final class ArrayFormulaPrefixTest extends AbstractFunctional
 {
     /**
      * Test to ensure that xlfn prefix is being added to functions

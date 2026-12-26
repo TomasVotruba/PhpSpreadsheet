@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Financial;
 
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class PpmtTest extends AllSetupTeardown
+final class PpmtTest extends AllSetupTeardown
 {
     /** @param mixed[] $args */
     #[DataProvider('providerPPMT')]

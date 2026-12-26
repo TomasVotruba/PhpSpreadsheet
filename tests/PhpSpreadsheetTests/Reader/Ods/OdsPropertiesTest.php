@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Ods;
 use PhpOffice\PhpSpreadsheet\Shared\Date;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class OdsPropertiesTest extends AbstractFunctional
+final class OdsPropertiesTest extends AbstractFunctional
 {
     private string $timeZone;
 

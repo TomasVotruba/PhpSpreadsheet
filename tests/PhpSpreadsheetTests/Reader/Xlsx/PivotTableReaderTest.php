@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\TestCase;
 use ZipArchive;
 
-class PivotTableReaderTest extends TestCase
+final class PivotTableReaderTest extends TestCase
 {
     private const FILENAME = 'tests/data/Reader/XLSX/PivotTableSimple.xlsx';
 

@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Writer\Ods;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class MergeRangeTest extends AbstractFunctional
+final class MergeRangeTest extends AbstractFunctional
 {
     public function testMergeRangeWriter(): void
     {

@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Worksheet;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class ShrinkRangeToFitTest extends TestCase
+final class ShrinkRangeToFitTest extends TestCase
 {
     public static function testToArray(): void
     {

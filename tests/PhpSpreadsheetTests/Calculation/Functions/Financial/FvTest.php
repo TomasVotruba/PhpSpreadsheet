@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Financial;
 
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class FvTest extends AllSetupTeardown
+final class FvTest extends AllSetupTeardown
 {
     /** @param mixed[] $args */
     #[DataProvider('providerFV')]

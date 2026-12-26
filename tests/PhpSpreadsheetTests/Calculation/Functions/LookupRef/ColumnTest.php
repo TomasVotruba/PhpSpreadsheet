@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\LookupRef;
 use PhpOffice\PhpSpreadsheet\Calculation\LookupRef;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class ColumnTest extends AllSetupTeardown
+final class ColumnTest extends AllSetupTeardown
 {
     /** @param null|mixed[]|string $cellReference */
     #[DataProvider('providerCOLUMN')]

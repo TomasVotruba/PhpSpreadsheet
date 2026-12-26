@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xml;
 use PhpOffice\PhpSpreadsheet\Reader\Xml;
 use PHPUnit\Framework\TestCase;
 
-class XmlFreezePanesTest extends TestCase
+final class XmlFreezePanesTest extends TestCase
 {
     public function testColSpan(): void
     {

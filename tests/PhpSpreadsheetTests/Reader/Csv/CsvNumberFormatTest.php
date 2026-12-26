@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Cell\DataType;
 use PhpOffice\PhpSpreadsheet\Reader\Csv;
 use PHPUnit\Framework\TestCase;
 
-class CsvNumberFormatTest extends TestCase
+final class CsvNumberFormatTest extends TestCase
 {
     protected string $filename;
 

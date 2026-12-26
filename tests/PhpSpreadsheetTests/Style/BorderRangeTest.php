@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Style\Border;
 use PhpOffice\PhpSpreadsheet\Style\Color;
 use PHPUnit\Framework\TestCase;
 
-class BorderRangeTest extends TestCase
+final class BorderRangeTest extends TestCase
 {
     public function testBorderRangeInAction(): void
     {

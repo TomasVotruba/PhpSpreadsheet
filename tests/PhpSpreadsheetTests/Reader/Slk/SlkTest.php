@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Style\Border;
 use PhpOffice\PhpSpreadsheet\Style\Fill;
 use PhpOffice\PhpSpreadsheet\Style\Font;
 
-class SlkTest extends \PHPUnit\Framework\TestCase
+final class SlkTest extends \PHPUnit\Framework\TestCase
 {
     private static string $testbook = __DIR__ . '/../../../../samples/templates/SylkTest.slk';
 

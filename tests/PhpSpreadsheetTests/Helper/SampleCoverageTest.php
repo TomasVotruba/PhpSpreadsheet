@@ -9,7 +9,7 @@ use PHPUnit\Framework\TestCase;
 use RuntimeException;
 
 #[\PHPUnit\Framework\Attributes\CoversClass(Sample::class)]
-class SampleCoverageTest extends TestCase
+final class SampleCoverageTest extends TestCase
 {
     public function testSample(): void
     {

@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PhpOffice\PhpSpreadsheetTests\Custom\ComplexAssert;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class ImLnTest extends ComplexAssert
+final class ImLnTest extends ComplexAssert
 {
     #[DataProvider('providerIMLN')]
     public function testDirectCallToIMLN(string $expectedResult, string $arg): void

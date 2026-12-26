@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation;
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PHPUnit\Framework\TestCase;
 
-class CustomFunctionTest extends TestCase
+final class CustomFunctionTest extends TestCase
 {
     public static function testCustomFunction(): void
     {

@@ -8,7 +8,7 @@ use DOMElement;
 use PhpOffice\PhpSpreadsheet\Helper\Html;
 use PHPUnit\Framework\TestCase;
 
-class HtmlTest extends TestCase
+final class HtmlTest extends TestCase
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerUtf8EncodingSupport')]
     public function testUtf8EncodingSupport(string $expected, string $input): void

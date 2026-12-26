@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class SortBetterTest extends TestCase
+final class SortBetterTest extends TestCase
 {
     private Spreadsheet $spreadsheet;
 

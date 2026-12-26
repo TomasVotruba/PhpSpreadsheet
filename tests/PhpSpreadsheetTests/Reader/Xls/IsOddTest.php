@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xls;
 use PhpOffice\PhpSpreadsheet\Reader\Xls;
 use PHPUnit\Framework\TestCase;
 
-class IsOddTest extends TestCase
+final class IsOddTest extends TestCase
 {
     public function testIsOdd(): void
     {

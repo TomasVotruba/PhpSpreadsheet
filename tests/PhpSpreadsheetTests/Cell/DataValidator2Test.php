@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\Style\Conditional;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class DataValidator2Test extends AbstractFunctional
+final class DataValidator2Test extends AbstractFunctional
 {
     public function testList(): void
     {

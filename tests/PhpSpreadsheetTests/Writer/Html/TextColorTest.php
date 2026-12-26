@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Html;
 use PHPUnit\Framework\TestCase;
 
-class TextColorTest extends TestCase
+final class TextColorTest extends TestCase
 {
     public function testTextRotation(): void
     {

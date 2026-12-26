@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 use PhpOffice\PhpSpreadsheet\Calculation\MathTrig;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class MMultTest extends AllSetupTeardown
+final class MMultTest extends AllSetupTeardown
 {
     #[DataProvider('providerMMULT')]
     public function testMMULT(mixed $expectedResult, mixed ...$args): void

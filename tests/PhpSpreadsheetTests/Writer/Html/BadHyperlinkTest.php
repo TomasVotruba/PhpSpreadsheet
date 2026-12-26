@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xml as XmlReader;
 use PhpOffice\PhpSpreadsheet\Writer\Html as HtmlWriter;
 use PHPUnit\Framework\TestCase;
 
-class BadHyperlinkTest extends TestCase
+final class BadHyperlinkTest extends TestCase
 {
     public function testBadHyperlink(): void
     {

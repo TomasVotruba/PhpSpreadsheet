@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Html;
 use PhpOffice\PhpSpreadsheetTests\Functional;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class HtmlCommentsTest extends Functional\AbstractFunctional
+final class HtmlCommentsTest extends Functional\AbstractFunctional
 {
     public static function providerCommentRichText(): array
     {

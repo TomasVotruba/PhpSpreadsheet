@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Exception as ReaderException;
 use PhpOffice\PhpSpreadsheet\Reader\Gnumeric;
 use PHPUnit\Framework\TestCase;
 
-class LargeDecompressionTest extends TestCase
+final class LargeDecompressionTest extends TestCase
 {
     private const FILENAME = 'tests/data/Reader/Gnumeric/gzbomb.gnumeric';
 

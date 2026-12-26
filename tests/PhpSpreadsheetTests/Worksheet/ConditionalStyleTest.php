@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Style\Color;
 use PhpOffice\PhpSpreadsheet\Style\Conditional;
 use PHPUnit\Framework\TestCase;
 
-class ConditionalStyleTest extends TestCase
+final class ConditionalStyleTest extends TestCase
 {
     protected Spreadsheet $spreadsheet;
 

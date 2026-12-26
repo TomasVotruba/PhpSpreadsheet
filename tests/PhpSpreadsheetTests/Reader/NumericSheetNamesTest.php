@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class NumericSheetNamesTest extends AbstractFunctional
+final class NumericSheetNamesTest extends AbstractFunctional
 {
     private const SHEET_NAMES = ['1.1', '1.10', '0', '2024'];
 

@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Information;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class InfoTest extends TestCase
+final class InfoTest extends TestCase
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerINFO')]
     public function testINFO(mixed $expectedResult, string $typeText): void

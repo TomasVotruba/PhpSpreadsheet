@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Ods as OdsWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class RightToLeftTest extends AbstractFunctional
+final class RightToLeftTest extends AbstractFunctional
 {
     public function testReadRightToLeft(): void
     {

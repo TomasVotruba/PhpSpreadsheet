@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Cell\Cell;
 use PhpOffice\PhpSpreadsheet\Reader\Xls as XlsReader;
 use PHPUnit\Framework\TestCase;
 
-class Pr607Test extends TestCase
+final class Pr607Test extends TestCase
 {
     /**
      * Test file with cell range expressed in unexpected manner.

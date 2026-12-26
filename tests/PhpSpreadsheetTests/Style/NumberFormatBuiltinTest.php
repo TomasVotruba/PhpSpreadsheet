@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Style\NumberFormat;
 use PHPUnit\Framework\TestCase;
 
-class NumberFormatBuiltinTest extends TestCase
+final class NumberFormatBuiltinTest extends TestCase
 {
     public function testBuiltinCodes(): void
     {

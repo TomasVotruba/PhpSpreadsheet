@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\AutoFilter\Column\Rule;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class AutoFilterWeekTest extends SetupTeardown
+final class AutoFilterWeekTest extends SetupTeardown
 {
     public static function providerWeek(): array
     {

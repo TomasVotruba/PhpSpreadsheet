@@ -11,7 +11,7 @@ use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 use ZipArchive;
 
-class MetadataBoundsTest extends TestCase
+final class MetadataBoundsTest extends TestCase
 {
     private const STYLE_LOCATIONS = ['styles', 'styles-automatic', 'content'];
 

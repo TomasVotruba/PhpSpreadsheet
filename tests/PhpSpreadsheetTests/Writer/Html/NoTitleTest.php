@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Style\Border;
 use PhpOffice\PhpSpreadsheet\Writer\Html;
 use PHPUnit\Framework\TestCase;
 
-class NoTitleTest extends TestCase
+final class NoTitleTest extends TestCase
 {
     public function testNoTitle(): void
     {

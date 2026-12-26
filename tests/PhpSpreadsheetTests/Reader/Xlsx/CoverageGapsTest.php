@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Style\Borders;
 use PhpOffice\PhpSpreadsheet\Style\Protection;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class CoverageGapsTest extends AbstractFunctional
+final class CoverageGapsTest extends AbstractFunctional
 {
     public function testCoverageGaps(): void
     {

@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PhpOffice\PhpSpreadsheetTests\Custom\ComplexAssert;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class ImProductTest extends ComplexAssert
+final class ImProductTest extends ComplexAssert
 {
     /**
      * @param string ...$args variadic arguments

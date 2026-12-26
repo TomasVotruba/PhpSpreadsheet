@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\RichText\RichText;
 use PhpOffice\PhpSpreadsheet\RichText\Run;
 use PHPUnit\Framework\TestCase;
 
-class XmlRichTextTest extends TestCase
+final class XmlRichTextTest extends TestCase
 {
     public function testBreakTag(): void
     {

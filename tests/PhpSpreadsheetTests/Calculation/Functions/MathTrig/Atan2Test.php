@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class Atan2Test extends AllSetupTeardown
+final class Atan2Test extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerATAN2')]
     public function testATAN2(mixed $expectedResult, string $formula): void

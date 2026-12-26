@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class YearFracTest extends TestCase
+final class YearFracTest extends TestCase
 {
     #[DataProvider('providerYEARFRAC')]
     public function testDirectCallToYEARFRAC(mixed $expectedResult, mixed ...$args): void

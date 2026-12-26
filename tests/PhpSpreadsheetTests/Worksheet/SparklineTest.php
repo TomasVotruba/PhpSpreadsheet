@@ -11,7 +11,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Sparkline\SparklineGroup;
 use PhpOffice\PhpSpreadsheet\Worksheet\Sparkline\SparklineType;
 use PHPUnit\Framework\TestCase;
 
-class SparklineTest extends TestCase
+final class SparklineTest extends TestCase
 {
     public function testSparklineDefaults(): void
     {

@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class TDotInvTest extends AllSetupTeardown
+final class TDotInvTest extends AllSetupTeardown
 {
     /**
      * @var false|string

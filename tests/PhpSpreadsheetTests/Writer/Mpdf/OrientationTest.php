@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\PageSetup;
 use PhpOffice\PhpSpreadsheet\Writer\Pdf\Mpdf;
 use PHPUnit\Framework\TestCase;
 
-class OrientationTest extends TestCase
+final class OrientationTest extends TestCase
 {
     private const INITARRAY = [
         [1, 2, 3, 4, 5],

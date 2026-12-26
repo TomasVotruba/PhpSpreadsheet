@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class ToArrayOldCalculatedValueTest extends AbstractFunctional
+final class ToArrayOldCalculatedValueTest extends AbstractFunctional
 {
     public function testOldCalculatedValue(): void
     {

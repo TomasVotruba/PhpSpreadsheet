@@ -14,7 +14,7 @@ use PHPUnit\Framework\Attributes\DataProvider;
  * Named ranges whose value has no leading '=' (which is how the Xlsx reader loads them)
  * must be adjusted like those that have one: absolute parts move, relative parts do not.
  */
-class ReferenceHelperNamedRangeTest extends AbstractFunctional
+final class ReferenceHelperNamedRangeTest extends AbstractFunctional
 {
     public static function providerInsertRows(): array
     {

@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader;
 use PhpOffice\PhpSpreadsheet\Exception as SpreadsheetException;
 use PHPUnit\Framework\TestCase;
 
-class BaseNoLoadTest extends TestCase
+final class BaseNoLoadTest extends TestCase
 {
     public function testBaseNoLoad(): void
     {

@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class CeilingPreciseTest extends AllSetupTeardown
+final class CeilingPreciseTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerFLOORPRECISE')]
     public function testCEILINGPRECISE(mixed $expectedResult, string $formula): void

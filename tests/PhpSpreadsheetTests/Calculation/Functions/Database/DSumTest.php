@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Database\DSum;
 use PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class DSumTest extends SetupTeardownDatabases
+final class DSumTest extends SetupTeardownDatabases
 {
     /**
      * @param mixed[] $database

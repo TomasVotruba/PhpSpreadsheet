@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheetTests\Calculation\Functions\FormulaArguments;
 use PhpOffice\PhpSpreadsheetTests\Custom\ComplexAssert;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class ImLog2Test extends ComplexAssert
+final class ImLog2Test extends ComplexAssert
 {
     protected float $complexPrecision = 1E-8;
 

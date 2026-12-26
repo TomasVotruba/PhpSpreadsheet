@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
-class GeoMeanTest extends AllSetupTeardown
+final class GeoMeanTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerGEOMEAN')]
     public function testGEOMEAN(mixed $expectedResult, mixed ...$args): void

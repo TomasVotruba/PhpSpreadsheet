@@ -15,7 +15,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PHPUnit\Framework\TestCase;
 use ZipArchive;
 
-class ChartDescriptionTest extends TestCase
+final class ChartDescriptionTest extends TestCase
 {
     public function testDescriptionAndNameOfEveryAnchor(): void
     {

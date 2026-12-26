@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Exception as WriterException;
 use PhpOffice\PhpSpreadsheet\Writer\Ods as OdsWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class ControlCharactersTest extends AbstractFunctional
+final class ControlCharactersTest extends AbstractFunctional
 {
     public function testControlCharactersAreLeftOut(): void
     {

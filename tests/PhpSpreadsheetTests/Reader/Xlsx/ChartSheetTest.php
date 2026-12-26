@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 use PHPUnit\Framework\TestCase;
 
-class ChartSheetTest extends TestCase
+final class ChartSheetTest extends TestCase
 {
     public function testLoadChartSheetWithCharts(): void
     {

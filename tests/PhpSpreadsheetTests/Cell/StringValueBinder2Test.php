@@ -13,7 +13,7 @@ use PhpOffice\PhpSpreadsheet\RichText\RichText;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class StringValueBinder2Test extends TestCase
+final class StringValueBinder2Test extends TestCase
 {
     private IValueBinder $valueBinder;
 

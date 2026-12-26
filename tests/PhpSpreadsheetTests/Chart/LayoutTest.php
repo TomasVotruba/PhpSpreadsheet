@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Chart\ChartColor;
 use PhpOffice\PhpSpreadsheet\Chart\Layout;
 use PHPUnit\Framework\TestCase;
 
-class LayoutTest extends TestCase
+final class LayoutTest extends TestCase
 {
     public function testSetLayoutTarget(): void
     {

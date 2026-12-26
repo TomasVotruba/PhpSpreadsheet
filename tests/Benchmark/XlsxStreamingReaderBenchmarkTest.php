@@ -16,7 +16,7 @@ use PHPUnit\Framework\TestCase;
 /**
  * @codeCoverageIgnore
  */
-class XlsxStreamingReaderBenchmarkTest extends TestCase
+final class XlsxStreamingReaderBenchmarkTest extends TestCase
 {
     private const ROW_COUNT = 2000;
 

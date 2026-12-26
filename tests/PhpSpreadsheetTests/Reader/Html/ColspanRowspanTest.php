@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Html;
 use PhpOffice\PhpSpreadsheet\Reader\Html as HtmlReader;
 use PHPUnit\Framework\TestCase;
 
-class ColspanRowspanTest extends TestCase
+final class ColspanRowspanTest extends TestCase
 {
     public function testTooLargeColspan(): void
     {

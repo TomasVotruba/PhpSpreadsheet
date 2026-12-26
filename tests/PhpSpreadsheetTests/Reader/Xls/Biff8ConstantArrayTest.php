@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xls;
 use PhpOffice\PhpSpreadsheet\Reader\Exception as ReaderException;
 use PHPUnit\Framework\TestCase;
 
-class Biff8ConstantArrayTest extends TestCase
+final class Biff8ConstantArrayTest extends TestCase
 {
     private static function numberConstant(float $value): string
     {

@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Exception as PhpSpreadsheetException;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class DataType2Test extends TestCase
+final class DataType2Test extends TestCase
 {
     public function testSetDataType(): void
     {

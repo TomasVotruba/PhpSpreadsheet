@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\Worksheet\Drawing;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class WmfTest extends AbstractFunctional
+final class WmfTest extends AbstractFunctional
 {
     /**
      * Test save and load XLSX file with wmf image.

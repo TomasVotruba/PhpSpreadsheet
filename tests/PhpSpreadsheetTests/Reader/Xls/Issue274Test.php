@@ -11,7 +11,7 @@ use PHPUnit\Framework\TestCase;
 /**
  * Xls file (issue.274.xlsx converted by LibreOffice) with a compressed EMF picture.
  */
-class Issue274Test extends TestCase
+final class Issue274Test extends TestCase
 {
     private static string $testbook = 'tests/data/Reader/XLS/issue.274.xls';
 

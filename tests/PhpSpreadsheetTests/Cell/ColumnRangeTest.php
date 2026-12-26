@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Cell\ColumnRange;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class ColumnRangeTest extends TestCase
+final class ColumnRangeTest extends TestCase
 {
     public function testCreateColumnRange(): void
     {

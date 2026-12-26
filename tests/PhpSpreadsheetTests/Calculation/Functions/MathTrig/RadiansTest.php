@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class RadiansTest extends AllSetupTeardown
+final class RadiansTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerRADIANS')]
     public function testRADIANS(mixed $expectedResult, mixed $number = 'omitted'): void

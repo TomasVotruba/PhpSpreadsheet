@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\TextData;
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PhpOffice\PhpSpreadsheet\Calculation\Functions;
 
-class ConcatenateRangeTest extends AllSetupTeardown
+final class ConcatenateRangeTest extends AllSetupTeardown
 {
     public function testIssue4061(): void
     {

@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Functions;
 
-class SumProductTest extends AllSetupTeardown
+final class SumProductTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerSUMPRODUCT')]
     public function testSUMPRODUCT(mixed $expectedResult, mixed ...$args): void

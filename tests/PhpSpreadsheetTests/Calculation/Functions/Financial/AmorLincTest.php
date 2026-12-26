@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Financial;
 
-class AmorLincTest extends AllSetupTeardown
+final class AmorLincTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerAMORLINC')]
     public function testAMORLINC(mixed $expectedResult, mixed ...$args): void

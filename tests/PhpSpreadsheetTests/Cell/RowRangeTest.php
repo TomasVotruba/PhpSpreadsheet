@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Cell\RowRange;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class RowRangeTest extends TestCase
+final class RowRangeTest extends TestCase
 {
     public function testCreateRowRange(): void
     {

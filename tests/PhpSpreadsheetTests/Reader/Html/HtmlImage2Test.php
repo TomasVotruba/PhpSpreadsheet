@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\Drawing;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class HtmlImage2Test extends TestCase
+final class HtmlImage2Test extends TestCase
 {
     public function testDefault(): void
     {

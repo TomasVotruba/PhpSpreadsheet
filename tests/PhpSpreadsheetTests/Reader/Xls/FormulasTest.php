@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xls as WriterXls;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class FormulasTest extends AbstractFunctional
+final class FormulasTest extends AbstractFunctional
 {
     public function testFormulas(): void
     {

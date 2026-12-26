@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Worksheet\Table;
 use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 use PHPUnit\Framework\TestCase;
 
-class FormulaTest extends TestCase
+final class FormulaTest extends TestCase
 {
     public function testCellFormulaUpdateOnTableNameChange(): void
     {

@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Style\Font as StyleFont;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class Font2Test extends TestCase
+final class Font2Test extends TestCase
 {
     #[DataProvider('providerCharsetFromFontName')]
     public function testCharsetFromFontName(string $fontName, int $expectedResult): void

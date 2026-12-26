@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xls;
 use PhpOffice\PhpSpreadsheet\Reader\Xls;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class NumberFormatGeneralTest extends AbstractFunctional
+final class NumberFormatGeneralTest extends AbstractFunctional
 {
     public function testGeneral(): void
     {

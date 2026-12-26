@@ -18,7 +18,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class GridlinesShadowGlowTest extends AbstractFunctional
+final class GridlinesShadowGlowTest extends AbstractFunctional
 {
     public function readCharts(XlsxReader $reader): void
     {

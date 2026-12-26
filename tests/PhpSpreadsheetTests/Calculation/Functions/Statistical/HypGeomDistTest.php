@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class HypGeomDistTest extends AllSetupTeardown
+final class HypGeomDistTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerHYPGEOMDIST')]
     public function testHYPGEOMDIST(mixed $expectedResult, mixed ...$args): void

@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Exception as ReaderException;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 
-class Php9Test extends TestCase
+final class Php9Test extends TestCase
 {
     #[DataProvider('providerVersion')]
     public function testAffectedByPhp9(int $version): void

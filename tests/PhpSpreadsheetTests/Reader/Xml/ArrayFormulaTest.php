@@ -6,7 +6,7 @@ use PhpOffice\PhpSpreadsheet\Cell\DataType;
 use PhpOffice\PhpSpreadsheet\Reader\Xml;
 use PHPUnit\Framework\TestCase;
 
-class ArrayFormulaTest extends TestCase
+final class ArrayFormulaTest extends TestCase
 {
     public function testArrayFormulaReader(): void
     {

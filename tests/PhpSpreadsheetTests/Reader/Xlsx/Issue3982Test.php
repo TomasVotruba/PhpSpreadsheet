@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Reader\IReader;
 use PhpOffice\PhpSpreadsheet\Reader\Xlsx as XlsxReader;
 use PHPUnit\Framework\TestCase;
 
-class Issue3982Test extends TestCase
+final class Issue3982Test extends TestCase
 {
     private static string $testbook = 'tests/data/Reader/XLSX/issue.3982.xlsx';
 

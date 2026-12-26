@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\TestCase;
 
-class HiddenWorksheetTest extends TestCase
+final class HiddenWorksheetTest extends TestCase
 {
     public function testPageSetup(): void
     {

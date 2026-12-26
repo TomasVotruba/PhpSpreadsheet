@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Xlsx as XlsxReader;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class Issue3833Test extends AbstractFunctional
+final class Issue3833Test extends AbstractFunctional
 {
     // based on 33_Char_create_scatter2
     public function readCharts(XlsxReader $reader): void

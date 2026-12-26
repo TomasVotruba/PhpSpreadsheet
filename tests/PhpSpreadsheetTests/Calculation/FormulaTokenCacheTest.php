@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class FormulaTokenCacheTest extends TestCase
+final class FormulaTokenCacheTest extends TestCase
 {
     private Spreadsheet $spreadsheet;
 

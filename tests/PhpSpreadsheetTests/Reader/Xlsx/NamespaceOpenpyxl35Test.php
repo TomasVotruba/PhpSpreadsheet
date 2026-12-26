@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 
-class NamespaceOpenpyxl35Test extends \PHPUnit\Framework\TestCase
+final class NamespaceOpenpyxl35Test extends \PHPUnit\Framework\TestCase
 {
     private static string $testbook = 'tests/data/Reader/XLSX/namespaces.openpyxl35.xlsx';
 

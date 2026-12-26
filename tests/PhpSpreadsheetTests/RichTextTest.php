@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\RichText\TextElement;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class RichTextTest extends TestCase
+final class RichTextTest extends TestCase
 {
     public function testConstructorSpecifyingCell(): void
     {

@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\TextData;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\TestCase;
 
-class BahtTest extends TestCase
+final class BahtTest extends TestCase
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerBAHTTEXT')]
     public function testBAHTTEXT(mixed $expectedResult, bool|string|float|int $number): void

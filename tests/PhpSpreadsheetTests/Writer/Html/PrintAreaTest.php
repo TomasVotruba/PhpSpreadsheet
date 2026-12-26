@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Html as HtmlWriter;
 use PHPUnit\Framework\TestCase;
 
-class PrintAreaTest extends TestCase
+final class PrintAreaTest extends TestCase
 {
     public function testPrintArea(): void
     {

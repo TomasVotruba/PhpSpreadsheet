@@ -14,7 +14,7 @@ use PhpOffice\PhpSpreadsheet\Style\Font;
 use PhpOffice\PhpSpreadsheet\Style\Protection;
 use PHPUnit\Framework\TestCase;
 
-class ExportArrayTest extends TestCase
+final class ExportArrayTest extends TestCase
 {
     public function testStyleCopy(): void
     {

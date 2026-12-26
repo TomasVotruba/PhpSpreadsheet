@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Style\Conditional;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class ConditionalUnionTest extends AbstractFunctional
+final class ConditionalUnionTest extends AbstractFunctional
 {
     public function testConditionalUnion(): void
     {

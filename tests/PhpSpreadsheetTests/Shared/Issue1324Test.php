@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Csv as CsvWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class Issue1324Test extends AbstractFunctional
+final class Issue1324Test extends AbstractFunctional
 {
     public function testPrecision(): void
     {

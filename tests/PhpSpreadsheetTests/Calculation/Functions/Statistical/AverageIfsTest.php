@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Exception as CalcException;
 
-class AverageIfsTest extends AllSetupTeardown
+final class AverageIfsTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerAVERAGEIFS')]
     public function testAVERAGEIFS(mixed $expectedResult, mixed ...$args): void

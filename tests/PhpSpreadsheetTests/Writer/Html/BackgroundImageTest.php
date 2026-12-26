@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Html;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class BackgroundImageTest extends AbstractFunctional
+final class BackgroundImageTest extends AbstractFunctional
 {
     public function testBackgroundImage(): void
     {

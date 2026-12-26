@@ -12,7 +12,7 @@ use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 use ZipArchive;
 
-class Issue792Test extends AbstractFunctional
+final class Issue792Test extends AbstractFunctional
 {
     private string $outputFile = '';
 

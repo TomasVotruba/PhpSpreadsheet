@@ -12,7 +12,7 @@ use PHPUnit\Framework\TestCase;
 /**
  * @codeCoverageIgnore
  */
-class CsvStreamingEncodingBenchmarkTest extends TestCase
+final class CsvStreamingEncodingBenchmarkTest extends TestCase
 {
     private string $whichCsv = 'CsvChunk';
     //private string $whichCsv = 'CsvIconv2';

@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
 use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PHPUnit\Framework\Attributes\DataProvider;
 
-class SumTest extends AllSetupTeardown
+final class SumTest extends AllSetupTeardown
 {
     #[DataProvider('providerSUM')]
     public function testSUM(mixed $expectedResult, mixed ...$args): void

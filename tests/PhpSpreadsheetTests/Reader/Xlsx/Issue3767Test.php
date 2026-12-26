@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Shared\File;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class Issue3767Test extends AbstractFunctional
+final class Issue3767Test extends AbstractFunctional
 {
     // some weirdness with this file, including the fact that it has a
     // title ('Chart Title') which I cannot find anywhere in the xml.

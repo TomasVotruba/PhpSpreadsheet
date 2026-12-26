@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Worksheet\RowIterator;
 use PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use PHPUnit\Framework\TestCase;
 
-class RowIteratorTest extends TestCase
+final class RowIteratorTest extends TestCase
 {
     private const CELL_VALUES
         = [

@@ -16,7 +16,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class AxisShadowTest extends AbstractFunctional
+final class AxisShadowTest extends AbstractFunctional
 {
     public function readCharts(XlsxReader $reader): void
     {

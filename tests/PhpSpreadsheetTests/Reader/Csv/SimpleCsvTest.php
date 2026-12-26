@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Csv;
 
 use PHPUnit\Framework\TestCase;
 
-class SimpleCsvTest extends TestCase
+final class SimpleCsvTest extends TestCase
 {
     public static function testSimpleCsv(): void
     {

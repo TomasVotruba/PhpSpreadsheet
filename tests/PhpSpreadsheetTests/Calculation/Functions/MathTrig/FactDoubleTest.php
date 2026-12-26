@@ -6,7 +6,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\MathTrig;
 
 use PhpOffice\PhpSpreadsheet\Calculation\Calculation;
 
-class FactDoubleTest extends AllSetupTeardown
+final class FactDoubleTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerFACTDOUBLE')]
     public function testFACTDOUBLE(mixed $expectedResult, mixed $value): void

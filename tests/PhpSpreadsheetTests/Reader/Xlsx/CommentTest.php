@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Xlsx;
 use PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 use PHPUnit\Framework\TestCase;
 
-class CommentTest extends TestCase
+final class CommentTest extends TestCase
 {
     public function testIssue2316(): void
     {

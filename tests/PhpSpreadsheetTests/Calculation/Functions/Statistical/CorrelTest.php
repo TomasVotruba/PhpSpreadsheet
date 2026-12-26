@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 use PhpOffice\PhpSpreadsheet\Calculation\Statistical;
 use PHPUnit\Framework\TestCase;
 
-class CorrelTest extends TestCase
+final class CorrelTest extends TestCase
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerCORREL')]
     public function testCORREL(mixed $expectedResult, mixed $xargs, mixed $yargs): void

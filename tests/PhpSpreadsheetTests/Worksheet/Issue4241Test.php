@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Worksheet\Drawing;
 use PHPUnit\Framework\TestCase;
 
-class Issue4241Test extends TestCase
+final class Issue4241Test extends TestCase
 {
     public function testIssue4241(): void
     {

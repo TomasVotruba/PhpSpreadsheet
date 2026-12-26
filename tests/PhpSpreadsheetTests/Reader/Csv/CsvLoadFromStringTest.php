@@ -7,7 +7,7 @@ namespace PhpOffice\PhpSpreadsheetTests\Reader\Csv;
 use PhpOffice\PhpSpreadsheet\Reader\Csv;
 use PHPUnit\Framework\TestCase;
 
-class CsvLoadFromStringTest extends TestCase
+final class CsvLoadFromStringTest extends TestCase
 {
     public function testLoadFromString(): void
     {

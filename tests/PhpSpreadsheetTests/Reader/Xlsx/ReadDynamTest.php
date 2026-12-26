@@ -9,7 +9,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Xlsx as XlsxWriter;
 use PhpOffice\PhpSpreadsheetTests\Functional\AbstractFunctional;
 
-class ReadDynamTest extends AbstractFunctional
+final class ReadDynamTest extends AbstractFunctional
 {
     public function writeCse(XlsxWriter $writer): void
     {

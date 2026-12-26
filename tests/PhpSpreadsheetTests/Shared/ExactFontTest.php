@@ -10,7 +10,7 @@ use PhpOffice\PhpSpreadsheet\Shared\Font;
 use PhpOffice\PhpSpreadsheet\Style\Font as StyleFont;
 use PHPUnit\Framework\TestCase;
 
-class ExactFontTest extends TestCase
+final class ExactFontTest extends TestCase
 {
     // Results from this test are not necessarily portable between
     //   systems and Php Releases.

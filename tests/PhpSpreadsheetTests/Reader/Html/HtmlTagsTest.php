@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Reader\Html;
 use PhpOffice\PhpSpreadsheet\Style\Border;
 use PHPUnit\Framework\TestCase;
 
-class HtmlTagsTest extends TestCase
+final class HtmlTagsTest extends TestCase
 {
     public function testTags(): void
     {

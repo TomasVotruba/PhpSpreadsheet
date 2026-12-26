@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace PhpOffice\PhpSpreadsheetTests\Calculation\Functions\Statistical;
 
-class DevSqTest extends AllSetupTeardown
+final class DevSqTest extends AllSetupTeardown
 {
     #[\PHPUnit\Framework\Attributes\DataProvider('providerDEVSQ')]
     public function testDEVSQ(mixed $expectedResult, mixed ...$args): void

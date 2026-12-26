@@ -8,7 +8,7 @@ use PhpOffice\PhpSpreadsheet\Spreadsheet;
 use PhpOffice\PhpSpreadsheet\Writer\Html;
 use PHPUnit\Framework\TestCase;
 
-class DirectionTest extends TestCase
+final class DirectionTest extends TestCase
 {
     public function testMixedRtlAndLtr(): void
     {
