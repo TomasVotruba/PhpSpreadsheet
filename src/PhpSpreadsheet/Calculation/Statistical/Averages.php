@@ -60,8 +60,6 @@ class Averages extends AggregateBase
     }
 
     /**
-     * AVERAGE.
-     *
      * Returns the average (arithmetic mean) of the arguments
      *
      * Excel Function:
@@ -100,8 +98,6 @@ class Averages extends AggregateBase
     }
 
     /**
-     * AVERAGEA.
-     *
      * Returns the average of its arguments, including numbers, text, and logical values
      *
      * Excel Function:
@@ -149,8 +145,6 @@ class Averages extends AggregateBase
     }
 
     /**
-     * MEDIAN.
-     *
      * Returns the median of the given numbers. The median is the number in the middle of a set of numbers.
      *
      * Excel Function:
@@ -185,8 +179,6 @@ class Averages extends AggregateBase
     }
 
     /**
-     * MODE.
-     *
      * Returns the most frequently occurring, or repetitive, value in an array or range of data
      *
      * Excel Function:

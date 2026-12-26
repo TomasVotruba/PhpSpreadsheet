@@ -12,8 +12,6 @@ class Confidence
     use ArrayEnabled;
 
     /**
-     * CONFIDENCE.
-     *
      * Returns the confidence interval for a population mean
      *
      * @param mixed $alpha As a float

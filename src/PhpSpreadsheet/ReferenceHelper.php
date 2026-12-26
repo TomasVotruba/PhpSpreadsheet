@@ -1066,8 +1066,6 @@ class ReferenceHelper
     }
 
     /**
-     * Update cell reference.
-     *
      * @param string $cellReference Cell address or range of addresses
      *
      * @return string Updated cell range
@@ -1165,8 +1163,6 @@ class ReferenceHelper
     }
 
     /**
-     * Update cell range.
-     *
      * @param string $cellRange Cell range    (e.g. 'B2:D4', 'B:C' or '2:3')
      *
      * @return string Updated cell range

@@ -8,8 +8,6 @@ use PhpOffice\PhpSpreadsheet\Calculation\Functions;
 class Counts extends AggregateBase
 {
     /**
-     * COUNT.
-     *
      * Counts the number of cells that contain numbers within the list of arguments
      *
      * Excel Function:
@@ -37,8 +35,6 @@ class Counts extends AggregateBase
     }
 
     /**
-     * COUNTA.
-     *
      * Counts the number of cells that are not empty within the list of arguments
      *
      * Excel Function:
@@ -63,8 +59,6 @@ class Counts extends AggregateBase
     }
 
     /**
-     * COUNTBLANK.
-     *
      * Counts the number of empty cells within the list of arguments
      *
      * Excel Function:

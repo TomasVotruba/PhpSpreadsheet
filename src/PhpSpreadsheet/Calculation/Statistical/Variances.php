@@ -8,8 +8,6 @@ use PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
 class Variances extends VarianceBase
 {
     /**
-     * VAR.
-     *
      * Estimates variance based on a sample.
      *
      * Excel Function:
@@ -50,8 +48,6 @@ class Variances extends VarianceBase
     }
 
     /**
-     * VARA.
-     *
      * Estimates variance based on a sample, including numbers, text, and logical values
      *
      * Excel Function:
@@ -96,8 +92,6 @@ class Variances extends VarianceBase
     }
 
     /**
-     * VARP.
-     *
      * Calculates variance based on the entire population
      *
      * Excel Function:
@@ -139,8 +133,6 @@ class Variances extends VarianceBase
     }
 
     /**
-     * VARPA.
-     *
      * Calculates variance based on the entire population, including numbers, text, and logical values
      *
      * Excel Function:

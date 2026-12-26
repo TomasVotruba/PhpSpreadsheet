@@ -11,8 +11,6 @@ class BesselI
     use ArrayEnabled;
 
     /**
-     * BESSELI.
-     *
      *    Returns the modified Bessel function In(x), which is equivalent to the Bessel function evaluated
      *        for purely imaginary arguments
      *

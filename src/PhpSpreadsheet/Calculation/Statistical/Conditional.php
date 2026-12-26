@@ -20,8 +20,6 @@ class Conditional
     private const CONDITIONAL_COLUMN_NAME = 'CONDITIONAL %d';
 
     /**
-     * AVERAGEIF.
-     *
      * Returns the average value from a range of cells that contain numbers within the list of arguments
      *
      * Excel Function:
@@ -52,8 +50,6 @@ class Conditional
     }
 
     /**
-     * AVERAGEIFS.
-     *
      * Counts the number of cells that contain numbers within the list of arguments
      *
      * Excel Function:
@@ -82,8 +78,6 @@ class Conditional
     }
 
     /**
-     * COUNTIF.
-     *
      * Counts the number of cells that contain numbers within the list of arguments
      *
      * Excel Function:
@@ -121,8 +115,6 @@ class Conditional
     }
 
     /**
-     * COUNTIFS.
-     *
      * Counts the number of cells that contain numbers within the list of arguments
      *
      * Excel Function:
@@ -145,8 +137,6 @@ class Conditional
     }
 
     /**
-     * MAXIFS.
-     *
      * Returns the maximum value within a range of cells that contain numbers within the list of arguments
      *
      * Excel Function:
@@ -167,8 +157,6 @@ class Conditional
     }
 
     /**
-     * MINIFS.
-     *
      * Returns the minimum value within a range of cells that contain numbers within the list of arguments
      *
      * Excel Function:
@@ -189,8 +177,6 @@ class Conditional
     }
 
     /**
-     * SUMIF.
-     *
      * Totals the values of cells that contain numbers within the list of arguments
      *
      * Excel Function:
@@ -222,8 +208,6 @@ class Conditional
     }
 
     /**
-     * SUMIFS.
-     *
      * Counts the number of cells that contain numbers within the list of arguments
      *
      * Excel Function:

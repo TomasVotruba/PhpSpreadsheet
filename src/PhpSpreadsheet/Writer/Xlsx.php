@@ -51,9 +51,6 @@ class Xlsx extends BaseWriter
 
     private int $encryptionSpinCount = 100000;
 
-    /**
-     * Office2003 compatibility.
-     */
     private bool $office2003compatibility = false;
 
     /**
@@ -819,8 +816,6 @@ class Xlsx extends BaseWriter
     }
 
     /**
-     * Get string table.
-     *
      * @return string[]
      */
     public function getStringTable(): array
@@ -829,8 +824,6 @@ class Xlsx extends BaseWriter
     }
 
     /**
-     * Get Style HashTable.
-     *
      * @return HashTable<\PhpOffice\PhpSpreadsheet\Style\Style>
      */
     public function getStyleHashTable(): HashTable
@@ -849,8 +842,6 @@ class Xlsx extends BaseWriter
     }
 
     /**
-     * Get Fill HashTable.
-     *
      * @return HashTable<Fill>
      */
     public function getFillHashTable(): HashTable
@@ -869,8 +860,6 @@ class Xlsx extends BaseWriter
     }
 
     /**
-     * Get Borders HashTable.
-     *
      * @return HashTable<Borders>
      */
     public function getBordersHashTable(): HashTable
@@ -898,17 +887,12 @@ class Xlsx extends BaseWriter
         return $this->drawingHashTable;
     }
 
-    /**
-     * Get Office2003 compatibility.
-     */
     public function getOffice2003Compatibility(): bool
     {
         return $this->office2003compatibility;
     }
 
     /**
-     * Set Office2003 compatibility.
-     *
      * @param bool $office2003compatibility Office2003 compatibility?
      *
      * @return $this

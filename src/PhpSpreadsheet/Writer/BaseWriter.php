@@ -28,9 +28,6 @@ abstract class BaseWriter implements IWriter
      */
     private bool $useDiskCaching = false;
 
-    /**
-     * Disk caching directory.
-     */
     private string $diskCachingDirectory = './';
 
     /**
@@ -128,8 +125,6 @@ abstract class BaseWriter implements IWriter
     }
 
     /**
-     * Open file handle.
-     *
      * @param resource|string $filename
      */
     public function openFileHandle($filename): void

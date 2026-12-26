@@ -130,8 +130,6 @@ class Concatenate
     }
 
     /**
-     * TEXTJOIN.
-     *
      * @param null|string|string[] $delimiter The delimiter to use between the joined arguments
      *                         Or can be an array of values
      * @param null|bool|bool[] $ignoreEmpty true/false Flag indicating whether empty arguments should be skipped

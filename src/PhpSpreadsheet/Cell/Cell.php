@@ -793,8 +793,6 @@ class Cell implements Stringable
     }
 
     /**
-     * Get Hyperlink.
-     *
      * @throws SpreadsheetException
      */
     public function getHyperlink(): Hyperlink
@@ -808,8 +806,6 @@ class Cell implements Stringable
     }
 
     /**
-     * Set Hyperlink.
-     *
      * @throws SpreadsheetException
      */
     public function setHyperlink(?Hyperlink $hyperlink = null): self
@@ -930,9 +926,6 @@ class Cell implements Stringable
         return $matcher->matchConditions($this->getWorksheet()->getConditionalStyles($this->getCoordinate()));
     }
 
-    /**
-     * Re-bind parent.
-     */
     public function rebindParent(Worksheet $parent): self
     {
         $this->parent = $parent->getCellCollection();
@@ -1046,8 +1039,6 @@ class Cell implements Stringable
     }
 
     /**
-     * Set the formula attributes.
-     *
      * @param null|array<string, string> $attributes
      */
     public function setFormulaAttributes(?array $attributes): self
@@ -1058,8 +1049,6 @@ class Cell implements Stringable
     }
 
     /**
-     * Get the formula attributes.
-     *
      * @return null|array<string, string>
      */
     public function getFormulaAttributes(): mixed

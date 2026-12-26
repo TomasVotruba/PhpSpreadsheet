@@ -12,8 +12,6 @@ class Operations
     use ArrayEnabled;
 
     /**
-     * MOD.
-     *
      * @param mixed $dividend Dividend
      *                      Or can be an array of values
      * @param mixed $divisor Divisor
@@ -48,8 +46,6 @@ class Operations
     }
 
     /**
-     * POWER.
-     *
      * Computes x raised to the power y.
      *
      * @param null|array<mixed>|bool|float|int|string $x Or can be an array of values
@@ -87,8 +83,6 @@ class Operations
     }
 
     /**
-     * PRODUCT.
-     *
      * PRODUCT returns the product of all the values and cells referenced in the argument list.
      *
      * Excel Function:
@@ -120,8 +114,6 @@ class Operations
     }
 
     /**
-     * QUOTIENT.
-     *
      * QUOTIENT function returns the integer portion of a division. Numerator is the divided number
      *        and denominator is the divisor.
      *
