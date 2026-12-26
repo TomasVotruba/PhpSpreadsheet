@@ -757,7 +757,7 @@ class Html extends BaseWriter
             $opacity = '';
             $opacityValue = $drawing->getOpacity();
             if ($opacityValue !== null) {
-                $opacityValue = $opacityValue / 100000;
+                $opacityValue /= 100000;
                 if ($opacityValue >= 0.0 && $opacityValue <= 1.0) {
                     $opacity = "opacity:$opacityValue; ";
                 }
@@ -2196,10 +2196,10 @@ class Html extends BaseWriter
                 $last = $cells[1];
 
                 [$fc, $fr] = Coordinate::indexesFromString($first);
-                $fc = $fc - 1;
+                $fc -= 1;
 
                 [$lc, $lr] = Coordinate::indexesFromString($last);
-                $lc = $lc - 1;
+                $lc -= 1;
 
                 // loop through the individual cells in the individual merge
                 $r = $fr - 1;
