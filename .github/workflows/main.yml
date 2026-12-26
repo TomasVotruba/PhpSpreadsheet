@@ -5,6 +5,9 @@ permissions:
 jobs:
   coverage:
     runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        run: [without-1, without-2, with-1, with-2]
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -38,13 +41,10 @@ jobs:
       - name: Install dependencies
         run: composer install --no-progress --prefer-dist --optimize-autoloader
 
-      - name: Coverage without cache
-        run: ./vendor/bin/phpunit --coverage-clover build/without.xml
-
-      - name: Coverage with cache
-        run: ./vendor/bin/phpunit --cache-directory build/phpunit --coverage-clover build/with.xml
+      - name: Coverage
+        run: ./vendor/bin/phpunit ${{ startsWith(matrix.run, 'with-') && '--cache-directory build/phpunit' || '' }} --coverage-clover build/clover.xml --log-junit build/junit.xml
 
       - uses: actions/upload-artifact@v7
         with:
-          name: clover
+          name: ${{ matrix.run }}
           path: build/*.xml
