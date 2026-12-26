@@ -254,7 +254,7 @@ class Functions
         $flattened = [];
         $stack = array_values($array);
 
-        while (!empty($stack)) {
+        while ($stack !== []) {
             $value = array_shift($stack);
 
             if (is_array($value)) {
@@ -280,7 +280,7 @@ class Functions
         $flattened = [];
         $stack = array_values($array);
 
-        while (!empty($stack)) {
+        while ($stack !== []) {
             $value = array_shift($stack);
 
             if (is_array($value)) {
