@@ -2196,10 +2196,10 @@ class Html extends BaseWriter
                 $last = $cells[1];
 
                 [$fc, $fr] = Coordinate::indexesFromString($first);
-                $fc -= 1;
+                --$fc;
 
                 [$lc, $lr] = Coordinate::indexesFromString($last);
-                $lc -= 1;
+                --$lc;
 
                 // loop through the individual cells in the individual merge
                 $r = $fr - 1;
